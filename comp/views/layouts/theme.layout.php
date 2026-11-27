@@ -6,16 +6,22 @@
 * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/layouts/theme.layout.php
 * @Project: home.pixelated.io
 
-* Picks the theme before the first paint: the saved choice, else the system setting.
+* Picks the look before the first paint, from what this browser remembers ( no flash of the wrong one ):
+*   home-style  which look: kitchen ( the default ), or one of the themes
+*   home-theme  dark ( the default ) or light
 
 ------------------------------------------------------------------------------*/
 
 ?>
 <script>
     (function () {
-        var t = null;
-        try { t = localStorage.getItem('home-theme'); } catch (e) {}
-        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', t);
+        var root = document.documentElement, style = 'kitchen', theme = 'dark';
+        try {
+            style = localStorage.getItem('home-style') || style;
+            theme = localStorage.getItem('home-theme') || theme;
+        } catch (e) {}
+        if (!/^[a-z-]{1,20}$/.test(style)) style = 'kitchen';
+        root.setAttribute('data-style', style);
+        root.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
     })();
 </script>

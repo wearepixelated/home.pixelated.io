@@ -50,7 +50,7 @@ class MealPlan extends DbModel
      */
     public static function between(int $family_id, string $from, string $to): array
     {
-        $statement = self::prepare("SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image
+        $statement = self::prepare("SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image, recipes.image_credit AS recipe_credit, recipes.diet AS recipe_diet
                                     FROM meal_plan
                                     LEFT JOIN recipes ON recipes.id = meal_plan.recipe_id
                                     WHERE meal_plan.family_id = :family_id AND meal_plan.plan_date BETWEEN :from_date AND :to_date
@@ -91,16 +91,27 @@ class MealPlan extends DbModel
     }
 
     /**
-     * Flip the lock on a slot that holds a recipe
+     * Lock a day's meals, or unlock them if they are all locked already. Only a slot that holds a recipe can be locked.
+     *
+     * @return     bool  true when the day ended up locked
      */
-    public static function toggleLock(int $family_id, string $date, string $slot): bool
+    public static function toggleDayLock(int $family_id, string $date): bool
     {
-        $statement = self::prepare("UPDATE meal_plan SET locked = 1 - locked
-                                    WHERE family_id = :family_id AND plan_date = :plan_date AND slot = :slot AND recipe_id IS NOT NULL");
+        $statement = self::prepare("SELECT COUNT(*) AS planned, COALESCE(SUM(locked), 0) AS locked_count FROM meal_plan
+                                    WHERE family_id = :family_id AND plan_date = :plan_date AND recipe_id IS NOT NULL");
         $statement->bindValue(':family_id', $family_id);
         $statement->bindValue(':plan_date', $date);
-        $statement->bindValue(':slot', $slot);
-        return $statement->execute();
+        $statement->execute();
+        $row = $statement->fetch(\PDO::FETCH_ASSOC);
+        $lock = (int) $row['planned'] > 0 && (int) $row['locked_count'] < (int) $row['planned'];
+
+        $update = self::prepare("UPDATE meal_plan SET locked = :locked
+                                 WHERE family_id = :family_id AND plan_date = :plan_date AND recipe_id IS NOT NULL");
+        $update->bindValue(':locked', (int) $lock);
+        $update->bindValue(':family_id', $family_id);
+        $update->bindValue(':plan_date', $date);
+        $update->execute();
+        return $lock;
     }
 
     /**

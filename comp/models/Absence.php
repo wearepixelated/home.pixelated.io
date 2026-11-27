@@ -102,7 +102,7 @@ class Absence extends DbModel
     public static function upcoming(int $family_id): array
     {
         $statement = self::prepare("SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note,
-                                           people.name AS person_name, people.hue
+                                           people.name AS person_name, people.hue, people.photo
                                     FROM absences
                                     JOIN people ON people.id = absences.person_id
                                     WHERE people.family_id = :family_id AND absences.end_date >= CURDATE()

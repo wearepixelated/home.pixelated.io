@@ -12,6 +12,7 @@
 
 namespace homeadmin\cont;
 
+use homeadmin\models\Family;
 use homeadmin\models\Ingredient;
 use homeadmin\models\Recipe;
 
@@ -20,25 +21,80 @@ class RecipesController extends HomeController
     /** Blank ingredient rows offered under the ones a recipe has, so a few can be added in one go with no JavaScript */
     private const SPARE_ROWS = 5;
 
+    /** Recipes shown before "Show more" */
+    private const PAGE_SIZE = 48;
+
     public function index(): string
     {
         $term = $this->text('q', 60);
-        $diet = isset(Recipe::FILTERS[$this->text('diet', 20)]) ? $this->text('diet', 20) : null;
+        // toggles that combine: favourites, and any of gluten free / garlic free / low FODMAP ( none = everything )
+        $needs = $this->needs('needs', []);
         $favourites = $this->text('fav', 1) === '1';
+        $limit = max(self::PAGE_SIZE, min(300, $this->int('n') ?: self::PAGE_SIZE));
+        $all = Recipe::find($this->family(), $term, $needs, $favourites);
+
         return $this->render('recipes/recipes', [
-            'recipes' => Recipe::find($this->family(), $term, $diet, $favourites),
+            'recipes' => array_slice($all, 0, $limit),
+            'total' => count($all),
+            'limit' => $limit,
             'term' => $term,
-            'diet' => $diet,
+            'needs' => $needs,
             'favourites' => $favourites,
+            'household' => Family::current()->needs(),
         ]);
     }
 
-    public function get(): string
+    /**
+     * The recipe to cook from: photo, ingredients, numbered steps
+     */
+    public function show(): string
+    {
+        $recipe = $this->owned(Recipe::class, $this->int('id'));
+        if (!$recipe) {
+            return $this->missing('/recipes', 'recipe');
+        }
+
+        $lines = Recipe::lines((int) $recipe->id);
+        return $this->render('recipes/recipe', [
+            'recipe' => $recipe,
+            'lines' => $lines,
+            'steps' => Recipe::steps($recipe->method),
+            'has_garlic' => Recipe::hasGarlic($lines),
+        ]);
+    }
+
+    /**
+     * Put a recipe in the plan: the next two weeks, lunch and dinner, one tap
+     */
+    public function plan(): string
+    {
+        $recipe = $this->owned(Recipe::class, $this->int('id'));
+        if (!$recipe) {
+            return $this->missing('/recipes', 'recipe');
+        }
+
+        $today = date('Y-m-d');
+        $days = [];
+        foreach (range(0, 13) as $offset) {
+            $date = date('Y-m-d', strtotime("$today +$offset days"));
+            $days[$date] = $date;
+        }
+        return $this->render('recipes/recipe.plan', [
+            'recipe' => $recipe,
+            'days' => $days,
+            'plan' => \homeadmin\models\MealPlan::between($this->family(), $today, end($days)),
+        ]);
+    }
+
+    /**
+     * The form: a new recipe, or the one in ?id=
+     */
+    public function edit(): string
     {
         $id = $this->int('id');
-        $recipe = $id ? Recipe::get(['id' => $id, 'family_id' => $this->family()]) : new Recipe();
+        $recipe = $this->ownedOrNew(Recipe::class, $id);
         if (!$recipe) {
-            return $this->go('/recipes', null, 'That recipe could not be found');
+            return $this->missing('/recipes', 'recipe');
         }
 
         return $this->form($recipe, $id ? Recipe::lines($id) : []);
@@ -48,15 +104,21 @@ class RecipesController extends HomeController
     {
         $this->guard();
         $id = $this->int('id');
-        $recipe = $id ? Recipe::get(['id' => $id, 'family_id' => $this->family()]) : new Recipe();
+        $recipe = $this->ownedOrNew(Recipe::class, $id);
         if (!$recipe) {
-            return $this->go('/recipes', null, 'That recipe could not be found');
+            return $this->missing('/recipes', 'recipe');
         }
 
         $recipe->family_id = $this->family();
         $recipe->name = $this->text('name', 120);
         $recipe->meal = isset(Recipe::MEALS[$this->text('meal', 6)]) ? $this->text('meal', 6) : 'dinner';
-        $recipe->method = $this->text('method', 8000) ?: null;
+        // one step per line: tidy blank lines and stray spaces, keep the order
+        $steps = Recipe::steps(str_replace("\r", '', (string) ($_POST['method'] ?? '')));
+        $recipe->method = $steps ? implode("\n", array_map(fn($s) => mb_substr($s, 0, 600), array_slice($steps, 0, 30))) : null;
+        $recipe->prep_minutes = $this->minutes('prep_minutes');
+        $recipe->cook_minutes = $this->minutes('cook_minutes');
+        $recipe->tip = $this->text('tip', 240) ?: null;
+        $recipe->source = $this->text('source', 200) ?: null;
         $recipe->diet = isset(Recipe::DIETS[$this->text('diet', 20)]) ? $this->text('diet', 20) : 'vegan';
         $recipe->favourite = (int) isset($_POST['favourite']);
         $recipe->active = (int) isset($_POST['active']);
@@ -74,11 +136,12 @@ class RecipesController extends HomeController
             $id = $recipe->create();
         }
         $errors = Recipe::saveLines((int) $id, $this->family(), $rows);
+        Recipe::refreshFlags($this->family(), (int) $id);
 
         if ($errors) {
-            return $this->go('/recipe?id=' . $id, null, 'Recipe saved, but ' . implode(', ', $errors));
+            return $this->go('/recipe/edit?id=' . $id, null, 'Recipe saved, but ' . implode(', ', $errors));
         }
-        return $this->go('/recipe?id=' . $id, 'Saved ' . $recipe->name);
+        return $this->go('/recipe?id=' . $id, 'Saved ' . Recipe::title($recipe->name));
     }
 
     public function favourite(): string
@@ -99,9 +162,18 @@ class RecipesController extends HomeController
         return $this->go('/recipes', 'Recipe removed');
     }
 
+    /**
+     * Whole minutes from a form field, or null when blank
+     */
+    private function minutes(string $key): ?int
+    {
+        $value = $this->text($key, 4);
+        return $value === '' ? null : max(0, min(1440, (int) $value));
+    }
+
     private function form(Recipe $recipe, array $lines): string
     {
-        return $this->render('recipes/recipe', [
+        return $this->render('recipes/recipe.edit', [
             'recipe' => $recipe,
             'lines' => array_merge($lines, array_fill(0, self::SPARE_ROWS, ['name' => '', 'quantity' => '', 'unit' => ''])),
             'ingredient_names' => array_column(Ingredient::forFamily($this->family()), 'name'),

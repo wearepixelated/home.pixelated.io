@@ -12,6 +12,7 @@
 use homeadmin\core\Application;
 use homeadmin\core\Tools;
 use homeadmin\models\Ingredient;
+use homeadmin\core\Ui;
 
 $this->title = 'Ingredients';
 $page_title = 'Ingredients';
@@ -20,7 +21,7 @@ include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
 
 ?>
 <form class="panel" method="post" action="/ingredients">
-    <?= Application::$app->controller->csrfField(); ?>
+    <?= Ui::csrf(); ?>
     <?php if (!$ingredients) { ?>
         <p class="muted">Ingredients appear here as you add them to recipes.</p>
     <?php } else { ?>

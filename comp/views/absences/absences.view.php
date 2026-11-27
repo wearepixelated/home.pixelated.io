@@ -3,71 +3,75 @@
 
  * @Author:  Scott Alexander
  * @Email:   scott@pixelated.io
- * @Date:    2026-11-28 00:10:00
+ * @Date:    2026-11-28 00:15:00
  * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/absences/absences.view.php
  * @Project: home.pixelated.io
 
+ * Away: who is missing which meals over the next ten days, the list, and a quick form.
+ * Needs: $people, $dates, $eating, $absences, $today, $pick_person, $pick_meal.
+
 ------------------------------------------------------------------------------*/
 
-use homeadmin\core\Application;
-use homeadmin\core\Dates;
-use homeadmin\core\Tools;
+use homeadmin\core\Ui;
 use homeadmin\models\Absence;
 
 $this->title = 'Away';
-$page_title = 'Away';
-$page_sub = 'A fast or a trip. The planner and the shopping list leave them out.';
-include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
-
-$csrf = Application::$app->controller->csrfField();
+$csrf = Ui::csrf();
+$range = fn(array $a) => $a['start_date'] === $a['end_date'] ? Ui::nice($a['start_date']) : date('j', strtotime($a['start_date'])) . ' to ' . Ui::nice($a['end_date']);
+$default_person = $pick_person ?: (int) ($people[0]['id'] ?? 0);
 
 ?>
-<div class="layout-2">
-    <section class="panel">
-        <h3>Coming up</h3>
-        <?php if (!$absences) { ?>
-            <p class="muted">Nobody is away. Everyone is on the shopping list.</p>
-        <?php } else { ?>
-            <div class="table-wrap">
-                <table>
-                    <thead><tr><th>Who</th><th>When</th><th>Meals</th><th>Note</th><th></th></tr></thead>
-                    <tbody>
-                        <?php foreach ($absences as $absence) { ?>
-                            <tr>
-                                <td><span class="pill <?= Tools::e($absence['hue']); ?>"><?= Tools::e($absence['person_name']); ?></span></td>
-                                <td><?= Dates::format($absence['start_date']); ?><?= $absence['end_date'] !== $absence['start_date'] ? ' to ' . Dates::format($absence['end_date']) : ''; ?></td>
-                                <td><?= Tools::e(Absence::SLOTS[$absence['slot']]); ?></td>
-                                <td><?= Tools::e($absence['note']); ?></td>
-                                <td>
-                                    <form method="post" action="/absence/delete">
-                                        <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $absence['id']; ?>">
-                                        <button class="btn ghost small" type="submit">Remove</button>
-                                    </form>
-                                </td>
-                            </tr>
-                        <?php } ?>
-                    </tbody>
-                </table>
-            </div>
-        <?php } ?>
-    </section>
-
-    <form class="panel side-card" method="post" action="/absence">
-        <?= $csrf; ?>
-        <h3>Add</h3>
-        <div class="field">
-            <label class="lbl" for="a-person">Who</label>
-            <select class="input" id="a-person" name="person_id" required>
-                <?php foreach ($people as $person) { ?><option value="<?= (int) $person['id']; ?>"><?= Tools::e($person['name']); ?></option><?php } ?>
-            </select>
-        </div>
-        <div class="field"><label class="lbl" for="a-from">From</label><input class="input" type="date" id="a-from" name="start_date" value="<?= $today; ?>" required></div>
-        <div class="field"><label class="lbl" for="a-to">To</label><input class="input" type="date" id="a-to" name="end_date" value="<?= $today; ?>" required></div>
-        <div class="field">
-            <label class="lbl" for="a-slot">Meals missed</label>
-            <select class="input" id="a-slot" name="slot"><?php foreach (Absence::SLOTS as $value => $label) { ?><option value="<?= $value; ?>"><?= $label; ?></option><?php } ?></select>
-        </div>
-        <div class="field"><label class="lbl" for="a-note">Note</label><input class="input" id="a-note" name="note" maxlength="120" placeholder="Fast, trip ..."></div>
-        <div class="form-actions"><button class="btn" type="submit">Save</button></div>
-    </form>
+<div class="page-head">
+    <div>
+        <h1>Away</h1>
+        <p>A fast or a trip. Dinner and the shopping list leave them out.</p>
+    </div>
 </div>
+
+<div class="matrix" role="table" aria-label="Who is eating, next ten days" style="grid-template-columns: 64px repeat(<?= count($dates); ?>, 1fr)">
+    <span></span>
+    <?php foreach ($dates as $date) { ?>
+        <span class="col-h<?= $date === $today ? ' today' : ''; ?>"><b><?= date('D', strtotime($date)); ?></b><?= date('j', strtotime($date)); ?></span>
+    <?php } ?>
+    <?php foreach ($people as $person) { ?>
+        <?= Ui::badge($person); ?>
+        <?php foreach ($dates as $date) { ?>
+            <span class="cell">
+                <?php foreach (['lunch', 'dinner'] as $slot) { ?><i class="pip<?= isset($eating[$date . '|' . $slot][(int) $person['id']]) ? '' : ' away'; ?>" data-hue="<?= Ui::e($person['hue']); ?>" title="<?= Ui::e($person['name']); ?>, <?= $slot; ?>"></i><?php } ?>
+            </span>
+        <?php } ?>
+    <?php } ?>
+</div>
+<p class="legend">Top dot lunch, bottom dot dinner. A dashed dot means away.</p>
+
+<div class="away-list" data-region="away">
+    <?php foreach ($absences as $absence) { ?>
+        <div class="away-card">
+            <?= Ui::badge($absence, false); ?>
+            <div class="a-main">
+                <span class="a-when"><?= Ui::e($absence['person_name']); ?>, <?= Ui::e($range($absence)); ?></span>
+                <span class="muted"><?= Ui::e(Absence::SLOTS[$absence['slot']]); ?><?= $absence['note'] !== '' ? '. ' . Ui::e($absence['note']) : ''; ?></span>
+            </div>
+            <form method="post" action="/absence/delete">
+                <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $absence['id']; ?>">
+                <button class="btn" type="submit">Back at the table</button>
+            </form>
+        </div>
+    <?php } ?>
+    <?php if (!$absences) { ?><div class="empty"><p>Nobody is away. Everyone is on the shopping list.</p></div><?php } ?>
+</div>
+
+<h2 class="sec" style="font-size: var(--t-h2); margin-top: var(--s7)">Mark someone away</h2>
+<form class="form" method="post" action="/absence">
+    <?= $csrf; ?>
+    <div><label class="lbl" for="a-person">Who</label>
+        <select class="field" id="a-person" name="person_id" required><?php foreach ($people as $person) { ?><option value="<?= (int) $person['id']; ?>"<?= (int) $person['id'] === $default_person ? ' selected' : ''; ?>><?= Ui::e($person['name']); ?></option><?php } ?></select></div>
+    <div class="grid-2">
+        <div><label class="lbl" for="a-from">From</label><input class="field" type="date" id="a-from" name="start_date" value="<?= $today; ?>" required></div>
+        <div><label class="lbl" for="a-to">To</label><input class="field" type="date" id="a-to" name="end_date" value="<?= $today; ?>" required></div>
+    </div>
+    <div><label class="lbl" for="a-slot">Meals missed</label>
+        <select class="field" id="a-slot" name="slot"><?php foreach (Absence::SLOTS as $value => $label) { ?><option value="<?= $value; ?>"<?= $value === $pick_meal ? ' selected' : ''; ?>><?= Ui::e($label); ?></option><?php } ?></select></div>
+    <div><label class="lbl" for="a-note">Note</label><input class="field" id="a-note" name="note" maxlength="120" placeholder="Fast, trip ..."></div>
+    <div class="row-actions"><button class="btn btn-primary" type="submit">Save</button></div>
+</form>

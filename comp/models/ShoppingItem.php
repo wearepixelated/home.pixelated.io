@@ -119,4 +119,18 @@ class ShoppingItem extends DbModel
         $statement->bindValue(':family_id', $family_id);
         return $statement->execute();
     }
+
+    /**
+     * How many things are on the list and how many are still to get, for the dashboard
+     *
+     * @return     array  [ total, left ]
+     */
+    public static function counts(int $family_id): array
+    {
+        $statement = self::prepare("SELECT COUNT(*) AS total, COALESCE(SUM(ticked = 0), 0) AS left_to_get FROM shopping_items WHERE family_id = :family_id");
+        $statement->bindValue(':family_id', $family_id);
+        $statement->execute();
+        $row = $statement->fetch(\PDO::FETCH_ASSOC);
+        return ['total' => (int) $row['total'], 'left' => (int) $row['left_to_get']];
+    }
 }

@@ -29,6 +29,7 @@ class Person extends DbModel
     public string $kind = 'adult';
     public string $serving = '1.00';
     public string $hue = 'sage';
+    public ?string $photo = null;
     public int $active = 1;
 
     public static function tableName(): string
@@ -38,7 +39,7 @@ class Person extends DbModel
 
     public function attributes(): array
     {
-        return ['family_id', 'user_id', 'name', 'kind', 'serving', 'hue', 'active'];
+        return ['family_id', 'user_id', 'name', 'kind', 'serving', 'hue', 'photo', 'active'];
     }
 
     public function assigners(): array
@@ -77,15 +78,27 @@ class Person extends DbModel
     }
 
     /**
-     * @return     array  rows ( id, name, kind, serving, hue, active ) for the family, active ones only unless $all
+     * @return     array  rows ( id, name, kind, serving, hue, photo, active ) for the family, active ones only unless $all
      */
     public static function forFamily(int $family_id, bool $all = false): array
     {
-        $statement = self::prepare("SELECT id, name, kind, serving, hue, active FROM people
+        $statement = self::prepare("SELECT id, user_id, name, kind, serving, hue, photo, active FROM people
                                     WHERE family_id = :family_id" . ($all ? '' : ' AND active = 1') . "
                                     ORDER BY kind ASC, id ASC LIMIT 50");
         $statement->bindValue(':family_id', $family_id);
         $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * Set or clear a person's picture ( a file name from PersonPhoto::store(), or null )
+     */
+    public static function setPhoto(int $family_id, int $id, ?string $file): bool
+    {
+        $statement = self::prepare("UPDATE people SET photo = :photo WHERE id = :id AND family_id = :family_id");
+        $statement->bindValue(':photo', $file, $file === null ? \PDO::PARAM_NULL : \PDO::PARAM_STR);
+        $statement->bindValue(':id', $id);
+        $statement->bindValue(':family_id', $family_id);
+        return $statement->execute();
     }
 }

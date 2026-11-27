@@ -13,6 +13,8 @@
 namespace homeadmin\cont;
 
 use homeadmin\models\Absence;
+use homeadmin\models\MealPlan;
+use homeadmin\models\planning\Plan;
 use homeadmin\models\Person;
 
 /**
@@ -21,14 +23,23 @@ use homeadmin\models\Person;
  */
 class AbsencesController extends HomeController
 {
+    /** Days shown in the grid */
+    private const DAYS = 10;
+
     public function index(): string
     {
         $today = date('Y-m-d');
+        $view = Plan::view($this->family(), $today, date('Y-m-d', strtotime($today . ' +' . (self::DAYS - 1) . ' days')));
+
         return $this->render('absences/absences', [
-            'people' => Person::forFamily($this->family()),
+            'people' => $view['people'],
+            'dates' => $view['dates'],
+            'eating' => $view['eating'],
             'absences' => Absence::upcoming($this->family()),
-            'absence' => new Absence(),
             'today' => $today,
+            // where a tap on a person on Today sent them: that person, that meal
+            'pick_person' => $this->int('person'),
+            'pick_meal' => isset(MealPlan::SLOTS[$this->text('meal', 6)]) ? $this->text('meal', 6) : 'both',
         ]);
     }
 

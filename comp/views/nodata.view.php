@@ -1,21 +1,20 @@
 <?php
 /*------------------------------------------------------------------------------
-
- * @Author:  Scott Alexander
- * @Email:   scott@pixelated.io
- * @Date:    2021-02-17 09:00:19
- * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/nodata.view.php
- * @Project: home.pixelated.io
- * @Last Modified by:   Scott Alexander
- * @Last Modified time: 2021-07-09 11:05:30
+* @Author:  Scott Alexander
+* @Email:   scott@pixelated.io
+* @Date:    2026-11-28 01:30:00
+* @File:    /srv/http/pixelated/home.pixelated.io/comp/views/nodata.view.php
+* @Project: home.pixelated.io
 
 ------------------------------------------------------------------------------*/
+
+use homeadmin\core\Ui;
 
 $this->title = 'Nothing here yet';
 
 ?>
-<div class="err-page">
+<div class="empty" style="margin:var(--s7) auto;max-width:640px">
     <h1>Nothing here yet</h1>
-    <p class="muted"><?= ( isset($message) && $message ) ? $message : 'There is nothing to show on this page.'; ?></p>
-    <a class="btn" href="/">Back to the dashboard</a>
+    <p><?= Ui::e($message ?? 'There is nothing to show on this page.'); ?></p>
+    <a class="btn btn-primary" href="/">Back to Today</a>
 </div>

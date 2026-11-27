@@ -3,70 +3,62 @@
 
  * @Author:  Scott Alexander
  * @Email:   scott@pixelated.io
- * @Date:    2026-11-27 23:30:00
+ * @Date:    2026-11-27 23:50:00
  * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/recipes/recipes.view.php
  * @Project: home.pixelated.io
 
+ * Recipes: cards with a photo or a plate, a heart on each, one filter at a time.
+ * Needs: $recipes, $total, $limit, $term, $filter.
+
 ------------------------------------------------------------------------------*/
 
-use homeadmin\core\Application;
-use homeadmin\core\Tools;
+use homeadmin\core\Ui;
 use homeadmin\models\Recipe;
 
 $this->title = 'Recipes';
-$page_title = 'Recipes';
-$page_sub = 'What the roll chooses from.';
-$page_actions = '<a class="btn" href="/recipe">New recipe</a>';
-$csrf = Application::$app->controller->csrfField();
-include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
+$csrf = Ui::csrf();
+$filters = ['' => 'All', 'fav' => 'Favourites'] + Recipe::FILTERS;
 
 ?>
-<div class="panel">
-    <form class="filters" role="search" method="get" action="/recipes">
-        <div class="grow">
-            <label class="sr" for="recipe-search">Search recipes</label>
-            <input class="input searchbar" id="recipe-search" name="q" type="search" value="<?= Tools::e($term); ?>" placeholder="Search recipes">
-        </div>
-        <div>
-            <label class="sr" for="recipe-diet">Diet</label>
-            <select class="input" id="recipe-diet" name="diet" data-autosubmit>
-                <option value="">Any diet</option>
-                <?php foreach (Recipe::FILTERS as $value => $label) { ?><option value="<?= $value; ?>"<?= $diet === $value ? ' selected' : ''; ?>><?= Tools::e($label); ?></option><?php } ?>
-            </select>
-        </div>
-        <label class="switch"><input type="checkbox" name="fav" value="1"<?= $favourites ? ' checked' : ''; ?> data-autosubmit><span><b>Favourites</b></span></label>
-        <button class="btn soft" type="submit">Search</button>
-    </form>
-    <?php if (!$recipes) { ?>
-        <p class="muted"><?= $term === '' ? 'No recipes yet.' : 'Nothing matches that.'; ?> <a href="/recipe">Add one</a>.</p>
-    <?php } else { ?>
-        <div class="table-wrap">
-            <table>
-                <thead><tr><th class="narrow"><span class="sr">Favourite</span></th><th>Recipe</th><th>Suits</th><th>Diet</th><th>Ingredients</th><th>In the roll</th></tr></thead>
-                <tbody>
-                    <?php foreach ($recipes as $recipe) { ?>
-                        <tr>
-                            <td class="narrow">
-                                <form method="post" action="/recipe/favourite">
-                                    <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $recipe['id']; ?>">
-                                    <button class="heart" type="submit" aria-pressed="<?= $recipe['favourite'] ? 'true' : 'false'; ?>" aria-label="<?= $recipe['favourite'] ? 'Remove' : 'Make'; ?> <?= Tools::e($recipe['name']); ?> a favourite"><svg class="i"><use href="#i-heart"/></svg></button>
-                                </form>
-                            </td>
-                            <td>
-                                <a class="cell recipe-cell" href="/recipe?id=<?= (int) $recipe['id']; ?>">
-                                    <?php if ($photo = Recipe::imageUrl($recipe['image'])) { ?><img class="thumb" src="<?= Tools::e($photo); ?>" alt="" loading="lazy" width="44" height="44">
-                                    <?php } else { ?><span class="thumb ph diet-<?= Tools::e($recipe['diet']); ?>" aria-hidden="true"><?= Tools::e(mb_strtoupper(mb_substr($recipe['name'], 0, 1))); ?></span><?php } ?>
-                                    <span><?= Tools::e(Recipe::title($recipe['name'])); ?></span>
-                                </a>
-                            </td>
-                            <td><span class="pill <?= $recipe['meal'] === 'lunch' ? 'peach' : ($recipe['meal'] === 'dinner' ? 'lilac' : 'sky'); ?>"><?= Tools::e(Recipe::MEALS[$recipe['meal']]); ?></span></td>
-                            <td><span class="pill diet-<?= Tools::e($recipe['diet']); ?>"><?= Tools::e(Recipe::DIETS[$recipe['diet']]); ?></span></td>
-                            <td><?= (int) $recipe['ingredient_count']; ?></td>
-                            <td><?= $recipe['active'] ? 'Yes' : '<span class="muted">Paused</span>'; ?></td>
-                        </tr>
-                    <?php } ?>
-                </tbody>
-            </table>
-        </div>
-    <?php } ?>
+<div class="page-head">
+    <div>
+        <h1>Recipes</h1>
+        <p><?= (int) $total; ?> <?= $total === 1 ? 'recipe' : 'recipes'; ?><?= $term !== '' ? ' matching "' . Ui::e($term) . '"' : ''; ?>. What the roll chooses from.</p>
+    </div>
+    <div class="actions"><a class="btn btn-primary" href="/recipe/edit"><?= Ui::icon('plus'); ?>Add a recipe</a></div>
 </div>
+
+<form class="toolbar" method="get" action="/recipes" role="search">
+    <label class="visually-hidden" for="recipe-q">Search recipes</label>
+    <input class="field" id="recipe-q" name="q" type="search" value="<?= Ui::e($term); ?>" placeholder="Search recipes or where they are from">
+    <div class="chips" role="group" aria-label="Filter">
+        <?php foreach ($filters as $value => $label) { ?>
+            <button class="chip" type="submit" name="f" value="<?= Ui::e($value); ?>" aria-pressed="<?= (string) $filter === (string) $value ? 'true' : 'false'; ?>"><?= Ui::e($label); ?></button>
+        <?php } ?>
+    </div>
+</form>
+
+<?php if (!$recipes) { ?>
+    <div class="empty"><p><?= $term === '' && $filter === '' ? 'No recipes yet.' : 'Nothing matches that.'; ?></p><a class="btn" href="/recipe/edit">Add a recipe</a></div>
+<?php } else { ?>
+    <div class="grid" data-region="recipes">
+        <?php foreach ($recipes as $recipe) { ?>
+            <article class="card">
+                <a href="/recipe?id=<?= (int) $recipe['id']; ?>">
+                    <?= Ui::dish($recipe, '', true); ?>
+                    <div class="c-body">
+                        <span class="c-name"><?= Ui::e(Recipe::title($recipe['name'])); ?></span>
+                        <span class="pill diet-<?= Ui::e($recipe['diet']); ?>"><?= Ui::e(Recipe::DIETS[$recipe['diet']] ?? ''); ?></span>
+                    </div>
+                </a>
+                <form method="post" action="/recipe/favourite">
+                    <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $recipe['id']; ?>">
+                    <button class="heart" type="submit" aria-pressed="<?= $recipe['favourite'] ? 'true' : 'false'; ?>" aria-label="<?= $recipe['favourite'] ? 'Remove' : 'Make'; ?> <?= Ui::e(Recipe::title($recipe['name'])); ?> a favourite"><?= Ui::icon('heart'); ?></button>
+                </form>
+            </article>
+        <?php } ?>
+    </div>
+    <?php if ($total > count($recipes)) { ?>
+        <div class="more"><a class="btn" href="/recipes?q=<?= urlencode($term); ?>&f=<?= urlencode($filter); ?>&n=<?= $limit + 48; ?>">Show more</a></div>
+    <?php } ?>
+<?php } ?>

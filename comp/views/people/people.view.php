@@ -12,13 +12,14 @@
 use homeadmin\core\Application;
 use homeadmin\core\Tools;
 use homeadmin\models\Person;
+use homeadmin\core\Ui;
 
 $this->title = 'People';
 $page_title = 'People';
 $page_sub = 'The family, and who eats. A person is not a login: the child has none.';
 include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
 
-$csrf = Application::$app->controller->csrfField();
+$csrf = Ui::csrf();
 
 // one person's fields, shared by the add form and every edit form
 $fields = function (Person|array $p, string $id) { $p = (object) (is_array($p) ? $p : get_object_vars($p)); ?>

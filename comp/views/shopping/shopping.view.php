@@ -7,96 +7,82 @@
  * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/shopping/shopping.view.php
  * @Project: home.pixelated.io
 
+ * The shopping list: big tap targets, by aisle, what is left first and what is in the trolley below.
+ * Needs: $items, $from, $to, $aisles.
+
 ------------------------------------------------------------------------------*/
 
-use homeadmin\core\Application;
-use homeadmin\core\Tools;
+use homeadmin\core\Ui;
 use homeadmin\models\planning\Units;
 
 $this->title = 'Shopping';
-$page_title = 'Shopping';
-$page_sub = 'Built from the plan, scaled by who is eating each meal. Staples are left off.';
-include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
-
-$csrf = Application::$app->controller->csrfField();
-$to_buy = array_filter($items, fn($item) => !$item['ticked']);
+$csrf = Ui::csrf();
+$to_get = array_filter($items, fn($item) => !$item['ticked']);
 $in_trolley = array_filter($items, fn($item) => $item['ticked']);
 $by_aisle = [];
-foreach ($to_buy as $item) {
+foreach ($to_get as $item) {
     $by_aisle[$item['aisle']][] = $item;
 }
+$percent = $items ? (int) round(100 * count($in_trolley) / count($items)) : 0;
 
-// one list row: a tick button, the amount and name, and a remove for extras
+/** One row: the whole row ticks it, a small x removes it */
 $row = function (array $item) use ($csrf) { ?>
-    <li class="shop-item<?= $item['ticked'] ? ' is-ticked' : ''; ?>">
-        <form method="post" action="/shopping/tick">
+    <li class="item<?= $item['ticked'] ? ' done' : ''; ?>">
+        <form method="post" action="/shopping/tick" class="tick-form">
             <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $item['id']; ?>">
-            <button class="tick" type="submit" aria-pressed="<?= $item['ticked'] ? 'true' : 'false'; ?>" aria-label="<?= $item['ticked'] ? 'Put back' : 'Tick off'; ?> <?= Tools::e($item['name']); ?>"></button>
+            <button type="submit" aria-pressed="<?= $item['ticked'] ? 'true' : 'false'; ?>">
+                <span class="box"><?= Ui::icon('check'); ?></span>
+                <span class="nm"><?= Ui::e($item['name']); ?></span>
+                <?php if ((float) $item['quantity'] > 0) { ?><span class="qty"><?= Ui::e(Units::display((float) $item['quantity'], $item['unit'])); ?></span><?php } ?>
+            </button>
         </form>
-        <span class="shop-name"><?= Tools::e($item['name']); ?></span>
-        <?php if ((float) $item['quantity'] > 0) { ?><span class="shop-qty"><?= Tools::e(Units::display((float) $item['quantity'], $item['unit'])); ?></span><?php } ?>
-        <?php if ($item['source'] === 'manual') { ?><span class="pill sky">extra</span><?php } ?>
-        <form class="shop-remove" method="post" action="/shopping/remove">
+        <form method="post" action="/shopping/remove" class="rm-form">
             <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $item['id']; ?>">
-            <button class="btn ghost small" type="submit" aria-label="Remove <?= Tools::e($item['name']); ?>">Remove</button>
+            <button class="rm" type="submit" aria-label="Remove <?= Ui::e($item['name']); ?>"><?= Ui::icon('close'); ?></button>
         </form>
     </li>
 <?php };
 
 ?>
-<div class="layout-2">
+<div class="page-head">
     <div>
-        <?php if (!$items) { ?>
-            <div class="panel"><p class="muted">Nothing on the list yet. Pick the days to shop for and build it from the plan, or add an extra.</p></div>
-        <?php } ?>
-
-        <?php foreach ($by_aisle as $aisle => $aisle_items) { ?>
-            <section class="panel shop-aisle" aria-labelledby="aisle-<?= Tools::slug($aisle); ?>">
-                <h2 id="aisle-<?= Tools::slug($aisle); ?>"><?= Tools::e($aisle); ?></h2>
-                <ul class="shop-list"><?php foreach ($aisle_items as $item) { $row($item); } ?></ul>
-            </section>
-        <?php } ?>
-
+        <h1>Shopping</h1>
+        <p><?= $items ? count($to_get) . ' to get, ' . count($in_trolley) . ' in the trolley.' : 'Nothing on the list yet. Build it from the plan.'; ?></p>
+    </div>
+    <div class="actions">
+        <details class="roll-options">
+            <summary class="btn btn-primary"><?= Ui::icon('planner'); ?>Build from the plan</summary>
+            <form class="roll-panel" method="post" action="/shopping/build">
+                <?= $csrf; ?>
+                <label class="lbl" for="b-from">From</label><input class="field" type="date" id="b-from" name="from" value="<?= Ui::e($from); ?>">
+                <label class="lbl" for="b-to">To</label><input class="field" type="date" id="b-to" name="to" value="<?= Ui::e($to); ?>">
+                <p class="hint">Scaled for who is eating each meal, staples left off. Rebuilding keeps what you have ticked. Up to 31 days.</p>
+                <button class="btn btn-primary" type="submit">Build the list</button>
+            </form>
+        </details>
         <?php if ($in_trolley) { ?>
-            <section class="panel shop-aisle shop-done" aria-labelledby="trolley">
-                <h2 id="trolley">In the trolley</h2>
-                <ul class="shop-list"><?php foreach ($in_trolley as $item) { $row($item); } ?></ul>
-                <form method="post" action="/shopping/clear"><?= $csrf; ?><input type="hidden" name="what" value="ticked"><button class="btn soft" type="submit">Clear what is ticked</button></form>
-            </section>
+            <form method="post" action="/shopping/clear"><?= $csrf; ?><input type="hidden" name="what" value="ticked"><button class="btn" type="submit">Clear what is ticked</button></form>
         <?php } ?>
     </div>
+</div>
 
-    <aside>
-        <form class="panel side-card" method="post" action="/shopping/build">
-            <?= $csrf; ?>
-            <h3>Build from the plan</h3>
-            <div class="field"><label class="lbl" for="from">From</label><input class="input" type="date" id="from" name="from" value="<?= Tools::e($from); ?>"></div>
-            <div class="field"><label class="lbl" for="to">To</label><input class="input" type="date" id="to" name="to" value="<?= Tools::e($to); ?>"></div>
-            <p class="hint">Rebuilding keeps what you have already ticked. Up to 31 days.</p>
-            <div class="form-actions"><button class="btn" type="submit">Build the list</button></div>
-        </form>
+<?php if ($items) { ?><div class="progress" role="progressbar" aria-valuenow="<?= $percent; ?>" aria-valuemin="0" aria-valuemax="100" aria-label="In the trolley"><i style="width:<?= $percent; ?>%"></i></div><?php } ?>
 
-        <form class="panel side-card" method="post" action="/shopping/add">
-            <?= $csrf; ?>
-            <h3>Add an extra</h3>
-            <div class="field"><label class="lbl" for="x-name">What</label><input class="input" id="x-name" name="name" maxlength="100" required></div>
-            <div class="field-row">
-                <div class="field"><label class="lbl" for="x-qty">Qty</label><input class="input" id="x-qty" name="quantity" inputmode="decimal"></div>
-                <div class="field"><label class="lbl" for="x-unit">Unit</label><input class="input" id="x-unit" name="unit" maxlength="12" list="x-units"></div>
-            </div>
-            <datalist id="x-units"><?php foreach (Units::CHOICES as $unit) { if ($unit !== '') { ?><option value="<?= $unit; ?>"><?php } } ?></datalist>
-            <div class="field">
-                <label class="lbl" for="x-aisle">Aisle</label>
-                <select class="input" id="x-aisle" name="aisle"><?php foreach ($aisles as $aisle) { ?><option<?= $aisle === 'Other' ? ' selected' : ''; ?>><?= Tools::e($aisle); ?></option><?php } ?></select>
-            </div>
-            <div class="form-actions"><button class="btn soft" type="submit">Add</button></div>
-        </form>
+<form class="add" method="post" action="/shopping/add">
+    <?= $csrf; ?>
+    <label class="visually-hidden" for="add-name">Add something</label>
+    <input class="field" id="add-name" name="name" maxlength="100" placeholder="Add something" required>
+    <button class="btn btn-primary" type="submit"><?= Ui::icon('plus'); ?>Add</button>
+</form>
 
-        <?php if ($items) { ?>
-            <form class="side-card" method="post" action="/shopping/clear" onsubmit="return confirm('Remove everything that was built from the plan? Your extras stay.');">
-                <?= $csrf; ?><input type="hidden" name="what" value="all">
-                <button class="btn ghost" type="submit">Clear the built list</button>
-            </form>
+<div data-region="list">
+    <?php if ($items && !$to_get) { ?><p class="all-done show">Everything is in the trolley.</p><?php } ?>
+    <div class="aisles">
+        <?php foreach ($by_aisle as $aisle => $aisle_items) { ?>
+            <section class="aisle"><h2><?= Ui::e($aisle); ?></h2><ul class="items"><?php foreach ($aisle_items as $item) { $row($item); } ?></ul></section>
         <?php } ?>
-    </aside>
+    </div>
+    <?php if ($in_trolley) { ?>
+        <section class="trolley"><h2 class="count">In the trolley</h2><ul class="items"><?php foreach ($in_trolley as $item) { $row($item); } ?></ul></section>
+    <?php } ?>
 </div>

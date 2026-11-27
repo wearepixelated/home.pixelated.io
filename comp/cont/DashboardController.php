@@ -13,6 +13,7 @@
 namespace homeadmin\cont;
 
 use homeadmin\models\Absence;
+use homeadmin\models\ShoppingItem;
 use homeadmin\models\planning\Plan;
 
 class DashboardController extends HomeController
@@ -27,6 +28,9 @@ class DashboardController extends HomeController
             'tomorrow' => $tomorrow,
             // not 'absences': Plan::view() already returns that key ( rows without names ) and the left side of + wins
             'away' => Absence::upcoming($this->family()),
+            'shop' => ShoppingItem::counts($this->family()),
+            'times' => \homeadmin\models\Family::current()->mealTimes(),
+            'now' => new \DateTimeImmutable('now'),
         ]);
     }
 }

@@ -16,9 +16,10 @@ It started as a copy of the `admin.islington.works` framework with the Crouch En
 6. [Recipes, diets and photos](#recipes-diets-and-photos)
 7. [Design](#design)
 8. [Hosting and deploy](#hosting-and-deploy)
-9. [File map](#file-map)
-10. [Things that have bitten us](#things-that-have-bitten-us)
-11. [Known gaps](#known-gaps)
+9. [Engineering rules](#engineering-rules)
+10. [File map](#file-map)
+11. [Things that have bitten us](#things-that-have-bitten-us)
+12. [Known gaps](#known-gaps)
 
 ## What it does
 
@@ -191,6 +192,15 @@ The full rules, including the spacing scale and what not to do, are in **`.claud
 **Deploy.** `dev/deploy/deploy-local-live-home.sh` is a `dialog` menu over `rsync`: a dry run first, then the real run only if you type `yes`. It deploys the site ( minus `dev/`, `.env`, `node_modules`, `storage/`, uploaded images, see `dev/deploy/excludelist` ) and, separately, the live env file.
 **Set `REMOTE` at the top before first use**: it refuses to run while it is the placeholder, and refuses if `comp/vendor` or the built CSS and JS are missing.
 
+## Engineering rules
+
+Everything here is built **SOLID and DRY from the first draft**, not tidied later. The rules, with this project's own examples and the list of known debt, are in **`CLAUDE.md`** ( loaded automatically in every Claude Code session ). In short:
+
+- **One source of truth** for every fact ( slots, diets, hues, units, aisles, colours, spacing ). Where a copy is unavoidable ( a SQL enum, a PHP constant, a CSS class ), each copy names the others in a comment.
+- **One job per class.** Controllers read input and call models; models are one table's data access; `comp/models/planning/*` is pure logic with no database; views only present; `Ui` draws the repeated pieces.
+- **Extend by adding** ( a theme is a file, a diet is one entry, a unit is one line ), subclasses keep their parent's contract, small interfaces ( plain arrays into pure logic ), and the clock and randomness are passed in so logic is testable.
+- **Check the content, not the status.** The app answers HTTP 200 even on an error page.
+
 ## File map
 
 ```
@@ -218,11 +228,13 @@ dev/nginx/                    the vhost
 - **`array + array` keeps the left side.** `Plan::view()` returns an `absences` key, so adding a different `absences` on the right was silently dropped. The dashboard's list is `away`.
 - **`backdrop-filter` traps `position: fixed`.** A fixed child of an element with `backdrop-filter` is fixed to that element, not the screen. The phone tab bar broke on it ( `_responsive.scss` removes the blur on phones ).
 - **Hidden inputs are siblings.** "Margin between siblings" spacing pushed the first heading down in every form because of the CSRF input. Panels are `display: grid; gap` instead.
+- **Spacing rules that match too much.** A rule for "things stacked in an aside" also matched an aside that was itself a card, so every gap inside it doubled; a negative margin on the breadcrumb replaced the page gap and pulled it over the title. See the spacing section of the design skill.
 - **Schema and code out of step** gives `Column not found`. Run `dev/bin/bring-up-dev.sh root`.
 
 ## Known gaps
 
 - **Sign in has no rate limiting or login CSRF** ( inherited from the framework ). Add it before the site is reachable from outside.
+- **One dish, several versions.** A dish that exists as a vegan and a gluten free ( or low FODMAP ) recipe is stored as separate recipes, so the list, the roll and the planner treat them as different dishes ( the roll can put both in one week ). Planned: link them as versions of one dish ( `recipes.variant_of` ), show one card with a version switch, and make the repeat gap count them as the same dish.
 - **Breakfast** is not a slot. The planner is two meals a day ( lunch, dinner ). A third slot touches the planner, absences, the roll and the shopping maths, and needs breakfast recipes.
 - The **phone layout** ( bottom tab bar, stacked planner ) is built but has not been checked on a real phone since the last changes.
 - Recipe **photos can't be uploaded** yet, only fetched. There is no source field for cookbook recipes.

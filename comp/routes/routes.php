@@ -33,6 +33,7 @@ $app->router->get('/fourofour', [FourofourController::class, 'index']);
 
 // Planner
 $app->router->get('/planner', [PlannerController::class, 'index']);
+$app->router->get('/planner/change', [PlannerController::class, 'change']);
 $app->router->post('/planner/roll', [PlannerController::class, 'roll']);
 $app->router->post('/planner/reroll', [PlannerController::class, 'reroll']);
 $app->router->post('/planner/set', [PlannerController::class, 'set']);
@@ -41,7 +42,9 @@ $app->router->post('/planner/clear', [PlannerController::class, 'clear']);
 
 // Recipes and ingredients
 $app->router->get('/recipes', [RecipesController::class, 'index']);
-$app->router->get('/recipe', [RecipesController::class, 'get']);
+$app->router->get('/recipe', [RecipesController::class, 'show']);
+$app->router->get('/recipe/edit', [RecipesController::class, 'edit']);
+$app->router->get('/recipe/plan', [RecipesController::class, 'plan']);
 $app->router->post('/recipe', [RecipesController::class, 'save']);
 $app->router->post('/recipe/favourite', [RecipesController::class, 'favourite']);
 $app->router->post('/recipe/delete', [RecipesController::class, 'delete']);

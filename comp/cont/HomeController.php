@@ -14,6 +14,7 @@ namespace homeadmin\cont;
 
 use homeadmin\core\Application;
 use homeadmin\core\Controller;
+use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
 
 /**
@@ -25,6 +26,32 @@ abstract class HomeController extends Controller
     protected function family(): int
     {
         return Family::id();
+    }
+
+    /**
+     * The family's own record with this id, or null. Someone else's row is never returned, whatever id was sent.
+     *
+     * @param      class-string  $model  a DbModel with an id and a family_id
+     */
+    protected function owned(string $model, int $id): ?object
+    {
+        return $id > 0 ? ($model::get(['id' => $id, 'family_id' => $this->family()]) ?: null) : null;
+    }
+
+    /**
+     * The family's own record when an id was sent, or a new empty one when it was not ( a form that adds or edits )
+     */
+    protected function ownedOrNew(string $model, int $id): ?object
+    {
+        return $id ? $this->owned($model, $id) : new $model();
+    }
+
+    /**
+     * Send the person back with "That <what> could not be found"
+     */
+    protected function missing(string $url, string $what): string
+    {
+        return $this->go($url, null, 'That ' . $what . ' could not be found');
     }
 
     /**
@@ -57,6 +84,18 @@ abstract class HomeController extends Controller
     protected function list(string $key): array
     {
         return is_array($_POST[$key] ?? null) ? $_POST[$key] : [];
+    }
+
+    /**
+     * The diet needs the person asked for: the key's list when it was sent ( even empty: they switched everything off ),
+     * else the given default ( the household's needs, or none )
+     *
+     * @param      string[]  $default  what to use when the request did not say
+     */
+    protected function needs(string $key, array $default): array
+    {
+        $sent = $_POST[$key] ?? $_GET[$key] ?? null;
+        return $sent === null ? $default : DietNeeds::clean($sent);
     }
 
     /**

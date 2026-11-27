@@ -3,7 +3,7 @@
   "name": "Hummus and salad wrap",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Spread the hummus over the wrap. Layer with spinach, grated carrot and sliced cucumber. Squeeze over lemon juice and season. Roll up tightly and cut in half.",
+  "method": "Wash the baby spinach and spin or pat it dry, as wet leaves make a wrap soggy. Peel the carrot and grate it on the coarse side of the grater.\nCut the cucumber in half lengthways and slice it into thin half-moons. Pat the slices with kitchen paper to take off any extra water.\nWarm the wholemeal wraps in a dry frying pan for about 20 seconds on each side, or in the microwave for 10 seconds, so they turn soft and bendy and do not crack when rolled.\nLay each wrap flat and spread the hummus over it in an even layer, leaving a 2cm border all the way round so it does not squeeze out.\nPile the spinach down the middle, then add the carrot and cucumber on top. Squeeze over a little lemon juice and grind over plenty of black pepper.\nFold in the two sides, then roll up tightly from the bottom, tucking the filling in as you go. Cut each wrap in half on the diagonal and serve straight away.",
   "ingredients": [
    {
     "name": "Wholemeal wrap",
@@ -54,13 +54,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 0,
+  "tip": "Wrap tightly in baking paper and it will travel in a lunchbox without falling apart."
  },
  {
   "name": "Coronation chickpea sandwich",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Roughly mash the chickpeas with a fork. Stir in the vegan mayonnaise, curry powder, mango chutney and raisins. Season with salt and pepper. Pile onto the bread with salad leaves.",
+  "method": "Drain the chickpeas, rinse them under cold water and tip into a large bowl. Press them lightly with a potato masher or the back of a fork so about half are crushed and the rest stay whole.\nIn a small bowl, stir the vegan mayonnaise with the curry powder until no dry streaks remain. Add the mango chutney and stir again, chopping any large lumps of fruit with the spoon.\nRoughly chop the raisins and fold them into the chickpeas, then pour over the curried vegan mayonnaise. Mix well until every chickpea is coated and the filling looks creamy and golden.\nTaste and add a pinch of salt. If it seems too sweet, add a little more curry powder; if too dry, loosen it with a spoonful of vegan mayonnaise.\nToast the sourdough lightly if you like a bit of crunch, then let it cool for a minute so it does not melt the filling.\nPile the chickpea mixture onto half the slices, top with a handful of mixed salad leaves and close with the remaining bread. Press down gently, cut in half and serve.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -118,13 +121,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 0,
+  "tip": "The filling tastes better after an hour in the fridge, and keeps for two days in a covered tub."
  },
  {
   "name": "Tomato and basil soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Soften the chopped onion in olive oil for 5 minutes. Add the garlic, chopped tomatoes, stock and a pinch of salt. Simmer for 15 minutes, add the basil and blend until smooth. Serve with a bread roll.",
+  "method": "Peel and finely chop the onion, and peel and crush or finely chop the garlic. Pick the basil leaves from the stalks and keep the stalks, which have lots of flavour.\nWarm the olive oil in a large saucepan over a medium heat. Add the onion with a pinch of salt and cook gently for 8 minutes, stirring now and then, until soft and translucent but not browned.\nStir in the garlic and cook for 1 minute until fragrant, taking care it does not catch and turn bitter.\nPour in the chopped tomatoes and the vegetable stock, add the basil stalks and bring to the boil. Lower the heat and simmer, partly covered, for 15 minutes.\nRemove the basil stalks. Add most of the basil leaves, then blend with a stick blender until completely smooth, or cool slightly and blend in batches in a jug blender.\nReturn to a low heat, taste and season with salt. Add a splash of water if it is thicker than you like.\nWarm the bread rolls in a hot oven for 5 minutes until crusty. Ladle the soup into bowls, scatter over the remaining basil leaves and serve with the rolls for dunking.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -182,13 +188,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 30,
+  "tip": "If the soup tastes sharp, simmer it for another 5 minutes to mellow the tomatoes."
  },
  {
   "name": "Carrot and coriander soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Fry the onion in oil for 5 minutes, then add the carrots, ground coriander and stock. Simmer for 20 minutes until the carrots are very soft. Add fresh coriander and blend until smooth. Season to taste.",
+  "method": "Peel the onion and chop it finely. Scrub or peel the carrots and cut them into 1cm slices so they cook evenly. Separate the fresh coriander leaves from the stalks and chop the stalks finely.\nHeat the vegetable oil in a large saucepan over a medium heat. Add the onion and a pinch of salt and cook for 6 to 8 minutes, stirring, until soft and golden at the edges.\nAdd the ground coriander and cook for 30 seconds, stirring constantly, until it smells warm and toasty. Do not let it burn.\nTip in the carrots and coriander stalks and stir to coat in the spiced onion. Pour in the vegetable stock, bring to the boil, then reduce to a steady simmer and cover.\nCook for 20 to 25 minutes, until a knife slides into the carrots with no resistance. Stir in about half the coriander leaves.\nBlend the soup with a stick blender until silky. Add a splash of boiling water if it is too thick, then season well with salt and black pepper.\nLadle into warm bowls and scatter over the rest of the chopped coriander leaves. Serve with crusty bread if you have it.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -246,13 +255,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Stir the chopped coriander stalks into the soup as it simmers and save only the leaves for the top."
  },
  {
   "name": "Minestrone soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Soften the onion, carrot and celery in oil for 8 minutes. Add the garlic, chopped tomatoes, stock and mixed herbs and simmer for 10 minutes. Add the macaroni and butter beans and cook for 10 minutes more until the pasta is tender.",
+  "method": "Peel and dice the onion and carrot into small 1cm pieces. Trim and dice the celery to match, and peel and finely chop the garlic. Drain and rinse the butter beans.\nHeat the olive oil in a large pot over a medium heat. Add the onion, carrot and celery with a pinch of salt and cook for 8 to 10 minutes, stirring often, until softened and just starting to colour.\nAdd the garlic and mixed herbs and stir for 1 minute until the kitchen smells fragrant.\nPour in the chopped tomatoes and vegetable stock, scraping any stuck bits from the bottom of the pot. Bring to the boil, then simmer gently for 15 minutes with the lid half on.\nStir in the macaroni and the butter beans. Cook for 8 to 10 minutes, or according to the pasta packet, stirring occasionally so it does not stick, until the macaroni is tender.\nTaste and season with salt and black pepper. Add a little more water if the soup is more stew than soup.\nLadle into deep bowls and serve hot, with extra pepper and olive oil drizzled over if you like.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -324,13 +336,16 @@
     "aisle": "Tins & dry",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "The soup thickens as the pasta sits, so add a splash of hot water when reheating leftovers."
  },
  {
   "name": "Jacket potato with baked beans",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Prick the potato and bake at 200C for 60 minutes until the skin is crisp. Split open and mash in the vegan butter. Heat the baked beans and spoon over, then top with grated vegan cheese.",
+  "method": "Heat the oven to 200C fan. Scrub the potatoes under the tap, dry them well and prick each one a few times with a fork so steam can escape.\nRub the skins with a little oil and a good pinch of salt, then set them directly on the oven shelf with a tray underneath to catch drips.\nBake for 60 to 70 minutes, until the skins are crisp and tight and the potato squeezes soft when pressed with an oven glove.\nAbout 10 minutes before the potatoes are ready, tip the baked beans into a small saucepan and warm over a medium-low heat, stirring now and then, until bubbling gently.\nCut a deep cross into the top of each potato and squeeze the ends to open it up. Add the vegan butter and let it melt into the fluffy middle, seasoning with a little more salt.\nSpoon the hot beans over the potatoes and scatter over the grated vegan cheese. Return to the oven for 3 to 5 minutes if you want the cheese melted, then serve.",
   "ingredients": [
    {
     "name": "Potato",
@@ -367,13 +382,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 5,
+  "cook": 70,
+  "tip": "Prick, rub with a little oil and salt, and the skins come out extra crisp. Microwave for 8 minutes first to save 30 minutes of oven time."
  },
  {
   "name": "Jacket potato with black bean chilli",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Bake the pricked potato at 200C for 60 minutes. Meanwhile fry the onion and cumin in oil for 5 minutes, then add the black beans, passata and smoked paprika. Simmer for 10 minutes, then spoon over the split potato.",
+  "method": "Heat the oven to 200C fan. Scrub the potatoes, prick them all over with a fork and rub with a little vegetable oil and salt. Bake directly on the oven shelf for 60 to 70 minutes until the skin is crisp and the middle soft.\nWhile the potatoes bake, peel and finely chop the onion. Drain and rinse the black beans.\nHeat a splash of vegetable oil in a saucepan over a medium heat. Cook the onion for 7 minutes until soft and golden, stirring occasionally.\nAdd the ground cumin and smoked paprika and stir for 30 seconds until fragrant and the onion is coated in red-brown spice.\nAdd the black beans and the passata, plus a splash of water to rinse out the passata container. Simmer over a low heat for 15 to 20 minutes, stirring now and then, until thick and glossy.\nMash a few beans against the side of the pan to thicken the sauce, then taste and season with salt and black pepper.\nSplit the potatoes open and fluff the insides with a fork. Spoon over the chilli and finish with a dollop of soya yoghurt, which cools the spice nicely.",
   "ingredients": [
    {
     "name": "Potato",
@@ -431,13 +449,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 70,
+  "tip": "The chilli freezes well in portions, so make a double batch and keep some for a fast dinner."
  },
  {
   "name": "Falafel pitta with tahini",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Warm the falafel mix: mash the chickpeas with cumin, parsley, garlic and flour, shape into 4 patties and fry in oil for 3 minutes each side. Stir the lemon juice into the tahini with a splash of water. Stuff the pitta with salad, falafel and tahini sauce.",
+  "method": "Drain and rinse the chickpeas and pat them very dry on kitchen paper. Peel the garlic and roughly chop the parsley, stalks included.\nAdd the chickpeas, garlic, parsley and ground cumin to a food processor and pulse in short bursts until you have a coarse crumbly mixture that sticks when pinched. Stop before it turns to a paste.\nTip the mixture into a bowl, add a good pinch of salt and the plain flour, and mix with your hands. Shape into small patties about 4cm wide and press firmly so they hold together.\nMake the sauce by stirring the tahini with the juice of the lemon and a splash of cold water until smooth and pourable like runny paste. Season with salt.\nHeat a shallow layer of vegetable oil in a large frying pan over a medium-high heat. Fry the falafel for 3 to 4 minutes on each side until deep golden and crisp, working in batches so the pan is not crowded.\nDrain on kitchen paper. Slice the cucumber, and warm the pitta in a toaster or dry pan, then split open to make a pocket.\nStuff the pittas with falafel and cucumber, then drizzle generously with the tahini sauce and serve straight away.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -509,13 +530,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 15,
+  "tip": "If the mixture falls apart in the pan, chill it for 20 minutes or add a spoonful more flour."
  },
  {
   "name": "Peanut noodle salad",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Cook the noodles as per the packet, drain and rinse in cold water. Whisk the peanut butter, soy sauce, lime juice and a little water into a sauce. Toss with the noodles, shredded carrot and cucumber, and scatter with spring onions.",
+  "method": "Bring a large pan of water to the boil. Cook the rice noodles following the packet instructions, usually 4 to 6 minutes, until tender but still a little springy.\nDrain into a colander and rinse under cold running water to stop the cooking and wash off the starch. Shake dry and leave to drain.\nFor the dressing, whisk the peanut butter with the soy sauce, the juice of the lime and enough warm water to make a smooth, pourable sauce about the thickness of a pourable sauce.\nPeel the carrot and cut into thin matchsticks, or use a peeler to make ribbons. Cut the cucumber in half, scoop out the seeds with a teaspoon and slice into thin strips.\nTrim and thinly slice the spring onions on the diagonal.\nTip the noodles into a large bowl with the carrot, cucumber and most of the spring onions. Pour over the dressing and toss with tongs until every strand is coated.\nTaste and add more lime or soy sauce if needed. Serve topped with the remaining spring onions, either at room temperature or chilled.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -573,13 +597,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 8,
+  "tip": "Dress the noodles while still slightly warm and they soak up far more flavour."
  },
  {
   "name": "Greek salad with chickpeas",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Chop the tomatoes, cucumber and red onion into chunks. Toss with the chickpeas, olive oil, red wine vinegar and oregano. Crumble the vegan cheese over the top and season.",
+  "method": "Drain the chickpeas and rinse them under cold water, then shake them dry and tip into a large salad bowl.\nCut the tomatoes into chunky wedges and cut the cucumber in half lengthways before slicing it into thick half-moons. Add both to the bowl.\nPeel the red onion, slice it as thinly as you can and drop it in. If it is very sharp, rinse the slices in cold water for a minute first.\nIn a small jar, add the olive oil, red wine vinegar, dried oregano and a good grinding of black pepper, then put the lid on and shake until it thickens slightly.\nPour the dressing over the salad and toss gently with your hands so the tomato does not break up. Taste and add salt if needed.\nCrumble or cube the vegan cheese over the top and finish with an extra pinch of oregano. Serve with bread to mop up the juices.",
   "ingredients": [
    {
     "name": "Tomato",
@@ -637,13 +664,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 0,
+  "tip": "Let the salad sit for 10 minutes before serving so the juices from the tomato mingle with the dressing."
  },
  {
   "name": "Avocado and tomato toast",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Toast the sourdough. Mash the avocado with lemon juice, salt and chilli flakes. Spread on the toast and top with sliced cherry tomatoes and a drizzle of olive oil.",
+  "method": "Halve the cherry tomatoes and put them in a bowl with a drizzle of olive oil and a pinch of salt. Leave them to sit and release their juices while you do the rest.\nToast the sourdough slices until golden and firm enough to hold a heavy topping, about 3 to 4 minutes depending on your toaster.\nHalve the avocado, remove the stone and scoop the flesh into a bowl. Add a good squeeze of lemon juice and a pinch of salt.\nMash the avocado roughly with a fork, leaving some chunks for texture. Taste and add more lemon or salt until it is bright and well seasoned.\nSpread the avocado thickly over the warm toast, right to the edges.\nSpoon the tomatoes and their juices on top, then sprinkle over chilli flakes to taste. Finish with a drizzle of olive oil and serve immediately.",
   "ingredients": [
    {
     "name": "Sourdough bread",
@@ -694,13 +724,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 5,
+  "tip": "Squeeze the lemon over the avocado straight away and it will stay green for a good half hour."
  },
  {
   "name": "Quinoa and roasted veg bowl",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Roast the diced courgette, red pepper and sweet potato in olive oil at 200C for 25 minutes. Cook the quinoa in water for 12 minutes and drain. Combine in a bowl with spinach and dress with lemon juice and tahini.",
+  "method": "Heat the oven to 200C fan. Cut the courgette, red pepper and sweet potato into 2cm chunks, making the sweet potato slightly smaller as it takes longest to cook.\nSpread the vegetables on a large baking tray, drizzle with olive oil, season with salt and black pepper, and toss with your hands. Leave space between pieces so they roast rather than steam.\nRoast for 30 to 35 minutes, turning once halfway, until the sweet potato is soft and the edges are lightly charred.\nMeanwhile, rinse the quinoa in a sieve under cold water for a minute to remove any bitterness. Put it in a pan with twice its volume of water and a pinch of salt, bring to the boil, cover and simmer for 12 to 15 minutes until the grains show a little white curl.\nTake off the heat, keep the lid on and leave to steam for 5 minutes, then fluff with a fork.\nWhisk the tahini with the juice of the lemon, a pinch of salt and enough cold water to make a pourable sauce.\nFold the baby spinach through the hot quinoa so it wilts, then divide between bowls. Top with the roasted vegetables and drizzle over the tahini dressing.",
   "ingredients": [
    {
     "name": "Quinoa",
@@ -758,13 +791,16 @@
     "aisle": "Tins & dry",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Roast extra vegetables and use them cold in wraps the next day."
  },
  {
   "name": "Tofu banh mi baguette",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Fry slices of tofu in oil with soy sauce until golden, about 8 minutes. Quickly pickle the carrot in rice vinegar with a pinch of salt. Fill the baguette with mayonnaise, tofu, pickled carrot, cucumber and coriander.",
+  "method": "Peel the carrot and cut it into fine matchsticks. Put it in a bowl with the rice vinegar and a pinch of salt, and leave to pickle for at least 15 minutes, stirring now and then.\nDrain the firm tofu, wrap it in kitchen paper and press under a heavy pan for 10 minutes to squeeze out water. Cut it into slices about 1cm thick.\nHeat a little vegetable oil in a non-stick frying pan over a medium-high heat. Fry the tofu for 3 to 4 minutes on each side until golden and crisp.\nSplash the soy sauce into the pan and turn the tofu in it for 30 seconds until it is glossy and the sauce has mostly gone. Remove from the heat.\nSlice the cucumber into long thin strips and pick the fresh coriander leaves from the stalks.\nSplit the baguette lengthways and warm in a hot oven for 3 minutes to crisp the crust. Spread the inside of both halves with vegan mayonnaise.\nLayer in the tofu, drained pickled carrot, cucumber and coriander. Press the baguette closed, cut into portions and eat while the tofu is still warm.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -829,13 +865,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 12,
+  "tip": "Quick-pickle the carrot the night before and the sandwich will taste even better."
  },
  {
   "name": "Sweetcorn fritters",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Mix the flour, oat milk, sweetcorn, chopped spring onions and smoked paprika into a thick batter. Fry spoonfuls in oil for 3 minutes each side until golden. Serve with salad leaves and a spoon of soya yoghurt.",
+  "method": "Whisk the plain flour with the smoked paprika and a pinch of salt in a mixing bowl. Make a well in the middle and gradually whisk in the oat milk to make a thick, smooth batter that drops thickly off a spoon.\nDrain the sweetcorn well, and thinly slice the spring onions. Fold both into the batter and season with black pepper.\nHeat a thin layer of vegetable oil in a large frying pan over a medium heat until a drop of batter sizzles gently.\nSpoon the mixture into the pan to make fritters about 7cm across, leaving space between them. Cook for 2 to 3 minutes until the underside is golden and bubbles appear on top.\nFlip carefully and cook for another 2 minutes until golden and cooked through. Lift onto kitchen paper and repeat with the remaining batter, adding more oil as needed.\nServe the fritters piled on plates with a handful of mixed salad leaves and a good dollop of soya yoghurt on the side.",
   "ingredients": [
    {
     "name": "Plain flour",
@@ -893,13 +932,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 15,
+  "tip": "Keep the finished fritters warm on a tray in a low oven while you fry the rest."
  },
  {
   "name": "Red lentil soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Soften the onion and carrot in oil, then stir in the cumin and turmeric. Add the red lentils and stock and simmer for 20 minutes. Blend half the soup for a creamy texture and finish with lemon juice.",
+  "method": "Peel and finely chop the onion. Peel the carrot and cut it into small dice so it softens quickly. Rinse the red lentils in a sieve under cold water until the water runs nearly clear.\nHeat the vegetable oil in a large saucepan over a medium heat. Add the onion and carrot with a pinch of salt and cook for 8 minutes, stirring, until the onion is soft.\nAdd the ground cumin and turmeric and stir for 30 seconds until fragrant and the vegetables are stained golden.\nTip in the lentils and pour over the vegetable stock. Bring to the boil, skim off any foam, then lower the heat and simmer for 20 minutes, stirring occasionally, until the lentils have collapsed.\nBlend about half the soup with a stick blender, leaving some texture. Add water if it is too thick, and season with salt and black pepper.\nSqueeze in the lemon juice to brighten it, then taste again. Ladle into bowls and serve hot.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -957,13 +999,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 30,
+  "tip": "Add a little extra water when reheating, as lentil soup thickens in the fridge."
  },
  {
   "name": "Black bean quesadilla",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Mash half the black beans and mix with the whole beans, sweetcorn and cumin. Spread over a tortilla, scatter with vegan cheese and fold. Fry in a dry pan for 3 minutes each side until crisp, then cut into wedges.",
+  "method": "Drain and rinse the black beans and drain the sweetcorn. Tip both into a bowl and mash the beans lightly with a fork so some stay whole and some become a rough paste that helps the filling stick.\nStir the ground cumin into the beans and corn with a pinch of salt, and taste for seasoning.\nLay a tortilla wrap flat and spread the bean mixture over one half. Scatter the grated vegan cheese on top, then fold the empty half over to make a half-moon.\nHeat a dry non-stick frying pan over a medium heat. Place the quesadilla in the pan and cook for 2 to 3 minutes, pressing down with a spatula, until the underside is golden and crisp.\nFlip carefully and cook for another 2 minutes until the cheese has melted and the second side is browned.\nSlide onto a board, let it rest for a minute so the filling settles, then cut into wedges with a sharp knife and serve.",
   "ingredients": [
    {
     "name": "Tortilla wrap",
@@ -1000,13 +1045,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 10,
+  "tip": "Press the quesadilla down with a spatula as it cooks so the cheese holds the layers together."
  },
  {
   "name": "Moroccan couscous salad",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Pour hot stock over the couscous, cover and leave for 5 minutes, then fluff with a fork. Stir in the chickpeas, chopped apricots, raisins, ras el hanout and lemon juice. Finish with chopped mint.",
+  "method": "Bring the vegetable stock to the boil in a small pan. Put the couscous in a large heatproof bowl and stir in the ras el hanout and a pinch of salt.\nPour the boiling stock over the couscous, stir once, cover the bowl with a plate or cling film and leave for 5 to 8 minutes until all the liquid has been absorbed.\nWhile it stands, drain and rinse the chickpeas. Chop the dried apricots into small pieces about the size of the raisins.\nFluff the couscous with a fork, breaking up any lumps and separating the grains. Let it cool for a few minutes.\nFold in the chickpeas, apricots and raisins. Squeeze in the juice of the lemon and drizzle in a little oil if it seems dry.\nPick the fresh mint leaves from the stalks, tear or chop them and stir through. Taste, season with salt and black pepper, and serve warm or cold.",
   "ingredients": [
    {
     "name": "Couscous",
@@ -1064,13 +1112,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 10,
+  "tip": "Taste before serving, as couscous soaks up seasoning and often needs a last squeeze of lemon."
  },
  {
   "name": "Pasta salad with basil dressing",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Cook the penne, drain and cool under cold water. Blitz the basil, pine nuts, garlic, olive oil and lemon juice into a dressing. Toss with the pasta, halved cherry tomatoes and baby spinach.",
+  "method": "Bring a large pan of well-salted water to the boil. Cook the penne for 10 to 12 minutes, or following the packet, until al dente. Drain and rinse under cold water, then leave to drain well.\nWhile the pasta cooks, toast the pine nuts in a dry frying pan over a medium heat for 2 to 3 minutes, shaking the pan, until golden. Tip onto a plate straight away so they do not burn.\nPut the basil leaves, garlic, most of the pine nuts, the olive oil and the juice of the lemon in a food processor or tall jug. Blend until you have a loose green dressing, then season with salt and black pepper.\nHalve the cherry tomatoes. Roughly chop the baby spinach if the leaves are large.\nTip the cooled pasta into a big bowl with the tomatoes and spinach. Pour over the dressing and toss until everything is coated and glossy.\nTaste and adjust the seasoning, then serve scattered with the remaining pine nuts.",
   "ingredients": [
    {
     "name": "Penne",
@@ -1128,13 +1179,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 12,
+  "tip": "Save a cupful of pasta water and loosen the dressing with it if the salad seems dry the next day."
  },
  {
   "name": "Edamame and rice bowl",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Cook the rice and let it cool slightly. Steam the edamame for 4 minutes. Top the rice with edamame, sliced avocado and grated carrot. Drizzle with soy sauce and sesame oil and sprinkle with sesame seeds.",
+  "method": "Rinse the brown rice in a sieve under cold water until it runs clear. Put it in a pan with a pinch of salt and about twice its volume of water, bring to the boil, then cover and cook on the lowest heat for 25 to 30 minutes.\nTake the pan off the heat and leave it covered for 5 to 10 minutes to finish steaming. Fluff with a fork.\nBoil the edamame beans in a small pan of water for 3 to 4 minutes, drain and leave to cool a little.\nPeel the carrot and cut into fine matchsticks or grate it. Halve the avocado, remove the stone and slice the flesh.\nStir the soy sauce and sesame oil together in a small bowl. Toast the sesame seeds in a dry pan over a medium heat for 1 to 2 minutes until golden and popping.\nSpoon the rice into bowls and arrange the edamame, carrot and avocado on top. Drizzle over the sesame and soy dressing and finish with the toasted seeds.",
   "ingredients": [
    {
     "name": "Brown rice",
@@ -1185,13 +1239,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 35,
+  "tip": "Cook the rice in a bigger batch and chill it quickly for lunches later in the week."
  },
  {
   "name": "Leek and potato soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Soften the sliced leek in vegan butter for 8 minutes. Add the diced potato and stock, then simmer for 20 minutes until soft. Blend until smooth and stir in the oat cream. Season well.",
+  "method": "Trim the leeks, slice them in half lengthways and rinse well under cold water to wash out any grit, then slice finely. Peel the potatoes and cut into 2cm chunks.\nMelt the vegan butter in a large saucepan over a low-medium heat. Add the leeks and a pinch of salt, cover and sweat gently for 8 to 10 minutes, stirring now and then, until soft and bright without browning.\nAdd the potatoes and stir to coat in the buttery leeks, then pour in the vegetable stock. Bring to the boil, then simmer, covered, for 15 to 20 minutes until the potatoes crumble when pressed.\nBlend the soup with a stick blender until smooth, or leave it a bit chunky if you prefer.\nStir in the oat cream over a low heat and warm through for a couple of minutes. Taste and season generously with salt and black pepper.\nLadle into warm bowls and finish with an extra grinding of pepper.",
   "ingredients": [
    {
     "name": "Vegan butter",
@@ -1242,13 +1299,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Do not boil the soup after adding the oat cream or it may separate slightly; just warm it through."
  },
  {
   "name": "Mexican bean burrito",
   "meal": "both",
   "diet": "vegan",
-  "method": "Fry the onion and cumin in oil, then add the kidney beans, sweetcorn and passata. Cook for 8 minutes until thick. Spoon onto the tortilla with rice and avocado, fold in the sides and roll up.",
+  "method": "Rinse the basmati rice until the water runs clear, then cook it in a covered pan with a pinch of salt and just over its own volume of water for 10 to 12 minutes. Leave it covered off the heat for 5 minutes, then fluff.\nPeel and finely chop the onion. Drain the kidney beans and sweetcorn.\nHeat a little vegetable oil in a large frying pan over a medium heat and cook the onion for 6 to 7 minutes until soft. Stir in the ground cumin for 30 seconds until fragrant.\nAdd the kidney beans, sweetcorn and passata. Simmer for 10 minutes, stirring, until thick enough that a spoon leaves a trail. Crush some of the beans, then season with salt and black pepper.\nHalve the avocado, remove the stone, scoop out the flesh and mash it with a pinch of salt.\nWarm the tortilla wraps in a dry pan or microwave until pliable. Spread avocado down the middle of each, then top with rice and the bean mixture.\nFold in the sides and roll up tightly from the bottom. Toast seam-side down in a dry pan for 1 to 2 minutes if you want a crisp outside, then halve and serve.",
   "ingredients": [
    {
     "name": "Tortilla wrap",
@@ -1313,13 +1373,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Wrapped burritos freeze well; reheat from frozen in a hot oven for 20 minutes."
  },
  {
   "name": "Mushrooms on toast",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Fry the sliced mushrooms in oil for 6 minutes until golden. Add the garlic, thyme and a splash of soy sauce and cook for one more minute. Pile onto toasted sourdough with chopped parsley.",
+  "method": "Wipe the mushrooms clean with damp kitchen paper rather than washing them, then slice them thickly. Peel and finely chop the garlic and chop the parsley.\nHeat a large frying pan over a high heat until very hot, then add the olive oil. Add the mushrooms in a single layer, working in batches if needed, and leave them alone for 3 minutes until browned underneath.\nStir and keep cooking for 3 to 4 minutes more, until the mushrooms have released their water and then reabsorbed it and are deep golden.\nLower the heat to medium, add the garlic and dried thyme and stir for 1 minute until fragrant.\nPour in the soy sauce and let it bubble and coat the mushrooms for 30 seconds. Season with black pepper and taste before adding any salt.\nToast the sourdough until crisp, then pile the mushrooms and all their juices on top. Scatter over the parsley and serve straight away.",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -1370,13 +1433,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 12,
+  "tip": "Do not salt the mushrooms until the end, as salt draws out water and stops them browning."
  },
  {
   "name": "Pea and mint soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Soften the onion in oil for 5 minutes. Add the frozen peas and stock and simmer for 8 minutes. Add the mint and blend until smooth. Season and swirl in a little oat cream.",
+  "method": "Peel and finely chop the onion. Pick the fresh mint leaves from the stalks and keep a few small leaves back for the top.\nHeat the olive oil in a large saucepan over a medium-low heat. Cook the onion for 8 minutes, stirring now and then, until completely soft and sweet but not coloured.\nPour in the vegetable stock and bring to the boil. Tip in the frozen peas and bring back to a simmer, then cook for just 3 to 4 minutes until tender.\nAdd the mint leaves and take off the heat. Blend with a stick blender until very smooth, adding a splash of hot water if it is too thick.\nStir in most of the oat cream and warm gently over a low heat without boiling. Season with black pepper and taste, adding salt if it needs it.\nLadle into bowls, swirl in a little more oat cream and top with the reserved mint leaves.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -1427,13 +1493,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 20,
+  "tip": "Add the peas at the last moment so the soup stays bright green rather than khaki."
  },
  {
   "name": "Tofu scramble on toast",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Crumble the tofu into a hot oiled pan with turmeric, nutritional yeast and a pinch of salt. Cook for 6 minutes, stirring, until it looks like scrambled egg. Stir in chopped tomatoes and serve on toast.",
+  "method": "Drain the firm tofu and pat it dry with kitchen paper. Crumble it into a bowl with your hands into small uneven pieces that look like the curds of a soft scramble.\nMix the turmeric and nutritional yeast with a pinch of salt and a splash of water to make a loose paste.\nChop the tomato into small pieces. Heat the olive oil in a non-stick frying pan over a medium heat.\nAdd the crumbled tofu and cook for 3 minutes, stirring, to drive off some of the water. Pour in the turmeric and yeast paste and stir well until the tofu turns an even golden yellow.\nCook for another 3 to 4 minutes until it looks set and any liquid has evaporated, then fold in the tomato for the last minute. Season with black pepper and taste for salt.\nToast the sourdough until golden and pile the scramble on top while it is hot.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -1484,13 +1553,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 12,
+  "tip": "Cook the tofu until the liquid has evaporated completely, or the scramble will be wet and pale."
  },
  {
   "name": "Roasted pepper flatbread",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Warm the flatbread in a dry pan. Spread with hummus and top with sliced roasted peppers, rocket and a drizzle of olive oil. Fold over and eat warm.",
+  "method": "Drain the peppers from the jar and pat them dry on kitchen paper. Cut them into thick strips.\nHeat a dry frying pan or griddle over a medium-high heat. Brush the flatbreads lightly with olive oil.\nWarm each flatbread for 1 to 2 minutes on each side, until it puffs, softens and is flecked with brown. Keep warm under a clean tea towel.\nSpread hummus over each flatbread right out to the edges.\nLay the peppers over the hummus, then top with a handful of mixed salad leaves.\nSeason with black pepper, add a final drizzle of olive oil and serve folded or cut into wedges.",
   "ingredients": [
    {
     "name": "Flatbread",
@@ -1534,13 +1606,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 5,
+  "tip": "Pat the roasted peppers on kitchen paper before using, as the jar liquid makes the bread soggy."
  },
  {
   "name": "Cold soba noodle salad",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Cook the soba noodles for 5 minutes, drain and rinse under cold water. Mix soy sauce, rice vinegar and sesame oil for the dressing. Toss with the noodles, edamame, cucumber and carrot ribbons and top with sesame seeds.",
+  "method": "Bring a large pan of unsalted water to the boil. Cook the soba noodles for 4 to 5 minutes, or as the packet says, stirring once so they do not stick, until tender.\nDrain into a colander and rinse under cold running water, rubbing the noodles gently with your hands, until completely cool and no longer slippery.\nIn a small bowl, whisk together the soy sauce, rice vinegar and sesame oil to make a dressing.\nBoil the edamame beans for 3 minutes in a small pan, drain and cool under cold water.\nCut the cucumber into thin matchsticks, removing the seeds if they are watery, and do the same with the peeled carrot.\nToast the sesame seeds in a dry pan for 1 to 2 minutes until golden, then tip onto a plate.\nToss the noodles with the edamame, cucumber, carrot and dressing until coated. Serve in bowls topped with the sesame seeds.",
   "ingredients": [
    {
     "name": "Soba noodles",
@@ -1598,13 +1673,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 8,
+  "tip": "Rinsing the noodles hard in cold water is the key to stopping them going gluey."
  },
  {
   "name": "Lentil and carrot salad",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Simmer the green lentils in water for 20 minutes and drain. Whisk the olive oil, cider vinegar and mustard into a dressing. Toss through the warm lentils with grated carrot and chopped parsley.",
+  "method": "Rinse the green lentils in a sieve and put them in a saucepan with plenty of cold water. Bring to the boil, then simmer for 20 to 25 minutes until tender but still holding their shape. Do not salt the water at the start, as it toughens the skins.\nDrain the lentils thoroughly and spread them in a wide bowl to cool slightly.\nWhisk the olive oil, cider vinegar and mustard together with a good pinch of salt until thick and emulsified. Pour over the warm lentils and stir, as warm lentils take up dressing much better.\nPeel the carrots and coarsely grate them. Chop the fresh parsley, stalks and all.\nFold the carrot and parsley into the lentils. Taste and add more salt or vinegar as needed.\nServe at room temperature or chilled, as a side or piled on a plate with salad leaves.",
   "ingredients": [
    {
     "name": "Green lentils",
@@ -1662,13 +1740,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 25,
+  "tip": "The salad improves overnight, as the lentils drink up the dressing."
  },
  {
   "name": "Chana masala",
   "meal": "both",
   "diet": "vegan",
-  "method": "Fry the onion in oil until golden, then add the garlic, ginger, cumin and garam masala. Add the chopped tomatoes and chickpeas and simmer for 20 minutes. Serve over rice with a little fresh coriander.",
+  "method": "Rinse the basmati rice in a sieve until the water runs clear and set aside. Peel and finely chop the onion, and peel and grate or finely chop the garlic and ginger. Drain and rinse the chickpeas.\nHeat the vegetable oil in a large, deep frying pan or casserole over a medium heat. Add the onion with a pinch of salt and cook for 10 minutes, stirring often, until deep golden brown. Do not rush this, as it builds the base of the sauce.\nAdd the garlic and ginger and stir for 1 minute until fragrant, then add the ground cumin and garam masala and stir for 30 seconds so the spices toast without catching.\nPour in the chopped tomatoes, rinse the tin with a little water and add that too. Simmer for 10 minutes until the tomatoes break down and the oil starts to separate at the edges.\nStir in the chickpeas and simmer gently for 15 minutes with the lid half on, until the sauce is thick and clings to the chickpeas. Add a splash of water if it gets too dry, then taste and season with salt.\nMeanwhile, cook the rice in a covered pan with a pinch of salt and just over its own volume of water for 10 to 12 minutes, then rest off the heat for 5 minutes and fluff with a fork.\nChop the fresh coriander and stir most of it into the chana masala. Serve over the rice with the remaining coriander on top.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -1740,13 +1821,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Mash a few chickpeas into the sauce at the end for a thicker, more restaurant-style gravy."
  },
  {
   "name": "Red lentil dahl",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soften the onion in oil with the garlic, ginger, turmeric and cumin. Add the red lentils, coconut milk and water and simmer for 20 minutes, stirring often. Serve with rice and a squeeze of lemon.",
+  "method": "Rinse the red lentils in a sieve under cold water until it runs almost clear. Rinse the basmati rice in the same way and set both aside. Peel and finely chop the onion, and peel and grate the garlic and ginger.\nHeat the vegetable oil in a large saucepan over a medium heat. Cook the onion with a pinch of salt for 8 minutes, stirring, until soft and golden.\nAdd the garlic, ginger, turmeric and ground cumin and stir for 1 minute until fragrant and the onion is coated in spice.\nAdd the lentils, coconut milk and a full tin of water. Bring to the boil, then reduce to a low simmer and cook uncovered for 20 to 25 minutes, stirring often to stop the lentils sticking, until soft and creamy.\nMeanwhile, cook the rice in a covered pan with a pinch of salt and just over its own volume of water for 10 to 12 minutes, then leave covered off the heat for 5 minutes.\nBeat the dahl with a wooden spoon to break up the lentils and add a splash of hot water if it is thicker than porridge. Squeeze in the lemon juice and season with salt and black pepper.\nFluff the rice with a fork and serve the dahl ladled over or alongside.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -1825,13 +1909,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 40,
+  "tip": "Finish with a little extra lemon just before serving, as the acidity lifts the whole dish."
  },
  {
   "name": "Vegetable korma",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the onion with the curry powder for 5 minutes. Add cauliflower, potato and carrot, then the coconut milk and cashew nuts. Simmer for 25 minutes until the vegetables are soft. Serve with basmati rice.",
+  "method": "Rinse the basmati rice and set aside. Peel and finely chop the onion. Cut the cauliflower into small florets, and peel the potato and carrots and cut them into 2cm chunks.\nBlend the cashew nuts with the coconut milk until completely smooth, using a high-speed blender or stick blender in a jug. Set the creamy mixture aside.\nHeat the vegetable oil in a large pan over a medium heat and cook the onion with a pinch of salt for 8 to 10 minutes until soft and pale golden.\nAdd the curry powder and stir for 1 minute until fragrant, then add the potato, carrots and cauliflower and stir to coat in the spices.\nPour in the cashew and coconut cream plus half a tin of water. Bring to a simmer, cover and cook for 20 to 25 minutes, stirring occasionally, until the vegetables are tender and the sauce coats the back of a spoon.\nWhile the korma cooks, simmer the rice in a covered pan with a pinch of salt and just over its volume of water for 10 to 12 minutes, then rest off the heat for 5 minutes and fluff.\nTaste the korma and season with salt, adding a little water if it needs loosening. Serve spooned over the rice.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -1896,13 +1983,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Soak the cashews in boiling water for 15 minutes first if your blender is not powerful."
  },
  {
   "name": "Thai green curry with tofu",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the green curry paste in oil for 1 minute. Add the coconut milk, a splash of water, cubed tofu and sliced pepper. Simmer for 12 minutes, add spinach and serve with rice.",
+  "method": "Rinse the brown rice, put it in a pan with a pinch of salt and about twice its volume of water. Bring to the boil, cover and cook on a low heat for 25 to 30 minutes, then leave to steam off the heat for 5 minutes.\nDrain the firm tofu, press it between sheets of kitchen paper for 10 minutes, then cut into 2cm cubes. Slice the red pepper into thin strips.\nHeat the vegetable oil in a wok or large pan over a medium-high heat. Fry the tofu for 5 to 6 minutes, turning, until golden on most sides, then lift out onto a plate.\nIn the same pan, fry the green curry paste for 1 minute, stirring, until fragrant. Pour in the coconut milk and a half-tin of water, stir to loosen the paste and bring to a gentle simmer.\nAdd the red pepper and cook for 5 minutes until just tender, then return the tofu to the pan and simmer for 3 minutes so it takes up the sauce.\nStir in the baby spinach and cook for 1 minute until wilted. Taste and add salt if needed.\nFluff the rice with a fork and serve the curry ladled over it.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -1960,13 +2050,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Fry the curry paste in the oil first for a good minute, as it deepens the flavour hugely."
  },
  {
   "name": "Lentil bolognese",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soften the onion, carrot and garlic in oil for 8 minutes. Add the green lentils, chopped tomatoes, tomato puree, oregano and water and simmer for 30 minutes. Serve over cooked spaghetti.",
+  "method": "Peel and finely dice the onion and carrot, and peel and finely chop the garlic. Rinse the green lentils in a sieve.\nHeat the olive oil in a large, heavy pan over a medium heat. Add the onion and carrot with a pinch of salt and cook for 10 minutes, stirring now and then, until soft and sweet.\nAdd the garlic and stir for 1 minute, then add the tomato puree and cook for 2 minutes, stirring, until it darkens slightly and smells rich.\nAdd the lentils, chopped tomatoes, dried oregano and a tin of water. Bring to the boil, then reduce to a low simmer, cover partly and cook for 30 to 35 minutes, stirring occasionally, until the lentils are tender.\nIf the sauce becomes too thick, add a splash of water. Season with salt and black pepper, and press some of the lentils against the pan with the spoon for a thicker, meatier texture.\nAbout 12 minutes before the sauce is ready, cook the spaghetti in a large pan of well-salted boiling water until al dente. Drain, keeping a cup of the cooking water.\nToss the spaghetti with a little of the sauce and a splash of the reserved water, then serve with the rest of the bolognese on top.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -2038,13 +2131,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 50,
+  "tip": "Cook the lentils right into the sauce rather than separately, as they absorb all the tomato flavour."
  },
  {
   "name": "Mushroom risotto",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soften the onion in vegan butter, add the sliced mushrooms and cook for 6 minutes. Stir in the risotto rice, then add hot stock a ladle at a time for 20 minutes until creamy. Finish with nutritional yeast and parsley.",
+  "method": "Heat the vegetable stock in a saucepan until barely simmering and keep it on a very low heat next to the risotto pan. Peel and finely chop the onion, wipe and slice the mushrooms and chop the parsley.\nMelt half the vegan butter in a wide, heavy pan over a medium-high heat. Add the mushrooms and cook for 5 to 6 minutes without stirring too often, until golden brown. Tip them onto a plate.\nIn the same pan, melt a little more vegan butter on a medium heat and cook the onion with a pinch of salt for 6 to 8 minutes until soft and translucent.\nAdd the risotto rice and stir for 1 to 2 minutes until the grains turn glossy and the edges look translucent.\nAdd a ladleful of hot stock and stir until absorbed. Keep adding stock a ladle at a time, stirring often, for 18 to 20 minutes, until the rice is creamy and tender with a slight bite in the centre.\nReturn the mushrooms to the pan with the nutritional yeast and the remaining vegan butter. Stir hard for 1 minute, then take off the heat, cover and rest for 2 minutes.\nTaste and season with salt and black pepper. Spoon into warm bowls and scatter over the parsley.",
   "ingredients": [
    {
     "name": "Vegan butter",
@@ -2095,13 +2191,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Keep the stock at a low simmer in a separate pan, as cold stock stops the rice from cooking evenly."
  },
  {
   "name": "Aubergine parmigiana",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Slice the aubergine and roast with olive oil at 200C for 20 minutes. Layer in a dish with passata, basil and vegan cheese. Bake for 25 minutes until bubbling and golden.",
+  "method": "Heat the oven to 200C fan. Slice the aubergines into 1cm rounds, brush both sides with olive oil and lay them on two large baking trays. Season with salt and roast for 25 to 30 minutes, turning once, until soft and golden.\nMeanwhile, peel and finely chop the garlic and roughly tear the fresh basil leaves.\nWarm a little olive oil in a saucepan over a medium-low heat and cook the garlic for 1 minute, until fragrant but not coloured. Pour in the passata and simmer for 10 to 15 minutes until thickened and glossy.\nStir half the basil into the sauce and season with salt and black pepper. Turn the oven down to 180C fan.\nSpread a thin layer of tomato sauce over the bottom of a baking dish. Cover with a layer of aubergine slices, then more sauce, and sprinkle with some of the vegan cheese. Repeat the layers, finishing with sauce and a generous topping of vegan cheese.\nBake for 25 to 30 minutes, until bubbling at the edges and the vegan cheese is golden in places.\nLet it rest for 10 minutes so it sets enough to slice, then top with the remaining basil and serve.",
   "ingredients": [
    {
     "name": "Aubergine",
@@ -2145,13 +2244,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 60,
+  "tip": "Brushing the slices with oil rather than frying them keeps the dish lighter and far less greasy."
  },
  {
   "name": "Three bean chilli with rice",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the onion, garlic, cumin and smoked paprika in oil for 5 minutes. Add the kidney beans, black beans, butter beans and chopped tomatoes. Simmer for 25 minutes and serve with rice.",
+  "method": "Rinse the brown rice and put it on to cook in a covered pan with a pinch of salt and about twice its volume of water. Simmer on a low heat for 25 to 30 minutes, then rest off the heat for 5 minutes.\nPeel and finely chop the onion and garlic. Drain and rinse the kidney beans, black beans and butter beans together in a colander.\nHeat the vegetable oil in a large pot over a medium heat. Cook the onion for 8 minutes until soft and golden, stirring now and then.\nAdd the garlic, ground cumin and smoked paprika, and stir for 1 minute until fragrant.\nTip in the chopped tomatoes and all three beans, with half a tin of water. Bring to the boil, then simmer gently for 25 to 30 minutes, stirring now and then, until thick and rich.\nMash a few beans against the side to thicken the sauce, then taste and season with salt and black pepper.\nFluff the rice with a fork and serve with the chilli ladled over.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2223,13 +2325,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 50,
+  "tip": "The chilli tastes better on day two, and freezes well for up to three months."
  },
  {
   "name": "Sweet potato tacos",
   "meal": "both",
   "diet": "vegan",
-  "method": "Roast cubed sweet potato with cumin and smoked paprika at 200C for 25 minutes. Warm the tortillas. Fill with the potato, black beans, avocado and a squeeze of lime.",
+  "method": "Heat the oven to 200C fan. Scrub the sweet potatoes and cut into 1.5cm cubes. Toss on a large baking tray with the olive oil, ground cumin, smoked paprika and a good pinch of salt.\nRoast for 25 to 30 minutes, turning once, until soft in the middle and crisp and caramelised at the edges.\nDrain and rinse the black beans and warm them gently in a small pan with a splash of water for 5 minutes, then season with salt and black pepper and mash roughly.\nHalve the avocado, remove the stone and scoop out the flesh. Mash with the juice of half the lime and a pinch of salt.\nWarm the tortilla wraps in a dry frying pan for 20 seconds on each side, or wrapped in foil in the oven, until soft and pliable.\nSpread each tortilla with mashed beans, add the sweet potato and spoon over the avocado. Cut the remaining lime into wedges for squeezing over as you eat.",
   "ingredients": [
    {
     "name": "Sweet potato",
@@ -2287,13 +2392,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Warm the tortillas wrapped in foil in the oven while the sweet potato finishes roasting."
  },
  {
   "name": "Tofu and vegetable stir-fry",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Press and cube the tofu and fry in oil until golden, about 8 minutes. Add broccoli, pepper and carrot and stir-fry for 4 minutes. Add soy sauce and ginger, then toss through cooked noodles.",
+  "method": "Drain the firm tofu, press it between sheets of kitchen paper under a heavy pan for 10 minutes, then cut into 2cm cubes. Peel and finely slice the ginger.\nCut the broccoli into small florets, slice the red pepper into thin strips and peel the carrot and cut it into thin matchsticks.\nCook the egg-free noodles in boiling water for the time on the packet, then drain, rinse and toss with a little oil to stop them sticking.\nHeat a wok or large frying pan over a high heat until very hot, then add a good splash of vegetable oil. Fry the tofu for 4 to 5 minutes, turning, until golden and crisp on several sides, then set aside.\nAdd a little more oil, then the carrot and broccoli. Stir-fry for 3 minutes, adding a splash of water to help the broccoli steam. Add the pepper and ginger and cook for 2 minutes until the vegetables are bright and just tender.\nReturn the tofu and add the noodles with the soy sauce. Toss everything over the heat for 1 to 2 minutes until piping hot and glossy, then taste and serve straight away.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2351,13 +2459,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 15,
+  "tip": "Have everything chopped and lined up before you light the hob, because a stir-fry waits for no one."
  },
  {
   "name": "Vegetable fried rice",
   "meal": "both",
   "diet": "vegan",
-  "method": "Fry the cooked cold rice in oil over high heat for 3 minutes. Add the carrot, frozen peas and spring onions and stir-fry for 3 more minutes. Season with soy sauce and sesame oil. Add cubed tofu for protein.",
+  "method": "Cook the brown rice in a covered pan with a pinch of salt and about twice its volume of water for 25 to 30 minutes, then spread it out on a tray and leave to cool completely. Chilled, dry rice fries better than hot, sticky rice.\nDrain the firm tofu, press it between kitchen paper for 10 minutes and cut into small 1cm cubes. Peel the carrot and dice it small, and thinly slice the spring onions, keeping the green and white parts separate.\nHeat a splash of vegetable oil in a wok or large frying pan over a high heat. Fry the tofu for 4 to 5 minutes, turning, until golden, then set aside.\nAdd a little more oil and stir-fry the carrot and white spring onion for 2 minutes. Add the frozen peas and cook for 1 minute more.\nTip in the cold rice, breaking up any clumps with the back of a spoon, and stir-fry over a high heat for 3 to 4 minutes until the rice is hot and starts to crisp in places.\nReturn the tofu, then add the soy sauce and sesame oil. Toss for 1 minute, taste and add pepper, then serve topped with the green spring onion.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2415,13 +2526,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Day-old cold rice fries far better than fresh, so cook the rice the day before if you can."
  },
  {
   "name": "Sweet potato katsu curry",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Slice the sweet potato, coat in flour paste (flour and oat milk), then panko, and bake at 200C for 30 minutes. Simmer curry powder, onion, carrot, flour and stock into a sauce for 15 minutes. Serve with rice.",
+  "method": "Heat the oven to 200C fan. Rinse the basmati rice and set aside. Peel and finely chop the onion, peel the carrot and cut it into small dice, and peel the sweet potato and cut it into 1cm slices.\nMake the curry sauce. Heat a little vegetable oil in a saucepan and cook the onion and carrot for 8 minutes until soft. Stir in the curry powder and cook for 1 minute, then add the plain flour and cook for 1 minute more.\nGradually pour in the vegetable stock, stirring well so there are no lumps. Simmer for 15 minutes until thick and glossy, then blend until smooth and season with salt.\nWhisk some plain flour with the oat milk in one shallow dish to make a thin batter, and put the panko breadcrumbs in another. Dip each sweet potato slice into the batter, then press into the crumbs to coat both sides.\nLay the slices on a well-oiled baking tray, drizzle with a little oil and bake for 25 to 30 minutes, turning once, until golden and tender when poked with a knife.\nCook the rice in a covered pan with a pinch of salt and just over its volume of water for 10 to 12 minutes, then rest off the heat for 5 minutes and fluff.\nServe the rice with the katsu slices on top and the curry sauce poured alongside.",
   "ingredients": [
    {
     "name": "Sweet potato",
@@ -2486,13 +2600,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 45,
+  "tip": "Press the panko on firmly and the coating will stay crisp rather than falling off when you turn the slices."
  },
  {
   "name": "Lentil shepherd's pie",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Cook the onion, carrot and green lentils in stock with tomato puree for 25 minutes. Boil the potatoes and mash with vegan butter and oat milk. Spoon the lentils into a dish, top with mash and bake at 200C for 20 minutes.",
+  "method": "Heat the oven to 200C fan. Peel the potatoes, cut into even chunks and put in a pan of salted cold water. Bring to the boil and cook for 15 to 20 minutes until a knife slides in easily.\nMeanwhile, peel and finely dice the onion and carrot. Heat a little oil in a large pan over a medium heat and cook them for 8 to 10 minutes until soft.\nStir in the tomato puree for 1 minute, then add the rinsed green lentils and the vegetable stock. Bring to the boil, then simmer for 25 minutes, stirring now and then, until the lentils are tender and the sauce is thick. Season with salt and black pepper.\nDrain the potatoes well and leave to steam dry for 2 minutes. Mash with the vegan butter and enough oat milk to make a smooth, fluffy mash, and season with salt.\nTip the lentil mixture into a baking dish and level it. Spoon the mash over the top, spread to the edges to seal and rough up the surface with a fork.\nBake for 25 to 30 minutes until the top is golden and the filling bubbles up at the edges. Rest for 5 minutes before serving.",
   "ingredients": [
    {
     "name": "Onion",
@@ -2550,13 +2667,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 65,
+  "tip": "Rough up the surface of the mash with a fork before baking, as the ridges turn deliciously crisp."
  },
  {
   "name": "Vegan sausage and mash",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Boil the potatoes until soft, then mash with vegan butter and oat milk. Grill or fry the vegan sausages for 12 minutes. Cook the peas and serve everything with onion gravy made from fried onion and stock.",
+  "method": "Peel the potatoes, cut into even chunks and put in a pan of cold salted water. Bring to the boil and cook for 15 to 20 minutes until tender when poked with a knife. Peel and thinly slice the onion.\nCook the vegan sausages according to the packet, usually by grilling or baking for 20 to 25 minutes, turning once or twice, until browned all over.\nHeat a little oil in a frying pan over a medium heat and cook the onion for 12 to 15 minutes, stirring now and then, until deep golden and sweet.\nStir the plain flour into the onions and cook for 1 minute, then add the vegetable stock a splash at a time, stirring so it stays smooth. Simmer for 5 minutes until the gravy is glossy and thick enough to coat a spoon.\nBoil the frozen peas for 3 minutes in a small pan of water and drain.\nDrain the potatoes and steam dry for 2 minutes, then mash with the vegan butter and oat milk until smooth and fluffy. Season well with salt and black pepper.\nPile the mash onto plates, lean the vegan sausages on top, add the peas and pour over the onion gravy.",
   "ingredients": [
    {
     "name": "Potato",
@@ -2614,13 +2734,16 @@
     "aisle": "Tins & dry",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "For lump-free gravy, add the stock a little at a time, whisking between each addition."
  },
  {
   "name": "Jollof rice",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Blend the pepper, tomato and onion with the chilli. Fry the paste with tomato puree and thyme in oil for 10 minutes. Add the rice and stock and cook covered for 20 minutes. Stir through the peas to finish.",
+  "method": "Blend the red pepper, tomato, half the onion and the red chilli to a smooth puree, using the seeds in the chilli only if you like heat. Thinly slice the remaining onion. Rinse the basmati rice in a sieve until the water runs clear.\nHeat a good splash of vegetable oil in a wide heavy pan over a medium heat. Cook the sliced onion for 6 to 8 minutes until golden, then stir in the tomato puree for 2 minutes until it darkens.\nPour in the blended pepper mixture, add the dried thyme and a pinch of salt, and cook for 15 to 20 minutes over a medium heat, stirring often, until the sauce is thick, reduced and the oil starts to shine on the surface.\nAdd the rice and stir to coat in the sauce. Pour in enough hot vegetable stock to just cover the rice, stir once and bring to a simmer.\nCover with a tight lid or foil, lower the heat as far as it will go and cook for 20 minutes without lifting the lid, until the rice is tender and the liquid is absorbed.\nScatter the frozen peas over the top, put the lid back on and steam off the heat for 5 minutes. Fluff with a fork, taste for salt and serve.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2692,13 +2815,16 @@
     "aisle": "Frozen",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "Let the rice catch slightly on the bottom at the end, as that smoky base is prized in jollof."
  },
  {
   "name": "West African peanut stew",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soften the onion, garlic and ginger in oil. Add sweet potato, chopped tomatoes, stock and peanut butter. Simmer for 25 minutes, stir in the kale and cook 5 minutes more. Serve with rice.",
+  "method": "Rinse the basmati rice and set aside. Peel and chop the onion, and peel and finely chop the garlic and ginger. Peel the sweet potatoes and cut them into 2cm chunks. Strip the kale from its tough stalks and roughly chop the leaves.\nHeat the vegetable oil in a large pot over a medium heat. Cook the onion with a pinch of salt for 8 minutes until soft, then add the garlic and ginger and stir for 1 minute until fragrant.\nAdd the sweet potato, chopped tomatoes and vegetable stock. Bring to the boil, then simmer for 15 minutes until the sweet potato is just tender.\nLadle a little hot liquid into a bowl with the peanut butter and stir until smooth, then pour it back into the pot. Stir well and simmer for 10 minutes, until the stew is thick and the oil rises to the surface.\nAdd the kale and cook for 5 minutes until tender and dark green. Season with salt and black pepper.\nCook the rice in a covered pan with a pinch of salt and just over its volume of water for 10 to 12 minutes, then rest off the heat for 5 minutes and fluff.\nSpoon the rice into bowls and ladle the stew over the top.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2770,13 +2896,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "Stir the peanut butter with a little hot stew liquid first so it blends in smoothly."
  },
  {
   "name": "Ethiopian misir wot",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Cook the onion in oil until deep golden. Add garlic, berbere spice and tomato puree. Stir in the red lentils and water and simmer for 25 minutes until thick. Serve with flatbread.",
+  "method": "Peel and very finely chop the onion, and peel and finely chop the garlic. Rinse the red lentils in a sieve under cold water until it runs clear.\nPut the onion in a large, dry pan over a medium-low heat and cook for 10 minutes, stirring often, until it softens and turns pale golden, adding a splash of water if it catches.\nAdd the vegetable oil and the garlic and cook for 2 minutes more. Stir in the berbere spice and cook for 1 minute until fragrant, taking care it does not burn.\nStir in the tomato puree and cook for 2 minutes until it darkens and clings to the onion.\nAdd the lentils and enough water to cover by 2cm. Bring to the boil, then simmer for 25 to 30 minutes, stirring regularly, until the lentils have broken down into a thick, rich stew. Add more water if it sticks.\nSeason with salt and taste, adding more berbere if you want extra heat.\nWarm the flatbread in a dry pan or the oven for a minute and serve alongside the lentils, using pieces of bread to scoop up the stew.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -2834,13 +2963,16 @@
     "aisle": "Bakery",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 45,
+  "tip": "Cooking the onion slowly without oil first is traditional and gives the stew its deep sweetness."
  },
  {
   "name": "Jamaican rice and peas",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Simmer the kidney beans, coconut milk, rice, thyme, garlic and allspice with water in a covered pan for 25 minutes. Season with salt and fluff with a fork. Serve with fried sweet sweet potato wedges.",
+  "method": "Rinse the basmati rice well in a sieve under cold water until it runs clear, then leave to drain. Drain and rinse the kidney beans. Peel and finely chop the garlic, and peel the sweet potato and cut it into 1.5cm cubes.\nHeat the vegetable oil in a large saucepan over a medium heat. Cook the garlic for 1 minute until fragrant, then add the sweet potato and stir for 2 minutes.\nPour in the coconut milk and the water, then add the kidney beans, dried thyme, allspice and a good pinch of salt. Bring to a boil and simmer for 5 minutes, covered.\nStir in the rinsed rice, bring back to the boil, then turn the heat to the lowest setting and cover with a tight lid.\nCook for 15 to 18 minutes without lifting the lid, until the rice is tender and the liquid has been absorbed, and the sweet potato is soft.\nTake off the heat and leave the pan covered for 5 minutes, then fluff gently with a fork. Taste, season with salt and black pepper and serve.",
   "ingredients": [
    {
     "name": "Basmati rice",
@@ -2912,13 +3044,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Do not lift the lid while the rice cooks, as the steam is what finishes the grains."
  },
  {
   "name": "Moroccan chickpea tagine",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the onion, garlic and ras el hanout in oil for 5 minutes. Add chopped tomatoes, chickpeas, carrot, apricots and stock. Simmer for 25 minutes and serve on couscous.",
+  "method": "Peel and finely chop the onion and garlic. Peel the carrots and cut into 1.5cm chunks. Drain and rinse the chickpeas, and roughly chop the dried apricots.\nHeat the olive oil in a large, wide pan with a lid over a medium heat. Cook the onion with a pinch of salt for 8 minutes until soft and golden.\nAdd the garlic and ras el hanout and stir for 1 minute until the spices smell fragrant and warm.\nAdd the carrots, chickpeas, chopped tomatoes and apricots. Pour in the vegetable stock, stir and bring to the boil.\nReduce to a gentle simmer, cover and cook for 25 to 30 minutes, until the carrots are tender and the sauce has thickened. Take the lid off for the last 10 minutes if it seems too thin.\nPut the couscous in a bowl with a pinch of salt, pour over just enough boiling water to cover, cover with a plate and leave for 5 minutes, then fluff with a fork.\nTaste the tagine, season with salt and black pepper, and serve spooned over the couscous.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -2990,13 +3125,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "The tagine tastes even better the next day, so make it ahead and reheat gently."
  },
  {
   "name": "Vegan mac and cheese",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Cook the macaroni. Melt the vegan butter, stir in the flour, then whisk in the oat milk to make a sauce. Add the vegan cheese, nutritional yeast and mustard and stir until smooth. Fold in the pasta and serve.",
+  "method": "Boil a large pan of salted water. Cook the macaroni for 2 minutes less than the packet says, then add the broccoli florets for the last 2 minutes. Drain, keeping a mugful of the cooking water.\nIn the same pan, melt the vegan butter over a medium-low heat. Stir in the plain flour and cook for 1 minute, stirring constantly, until it forms a smooth paste that smells slightly nutty.\nAdd the oat milk a splash at a time, whisking well after each addition so there are no lumps. Keep whisking over the heat for 5 to 6 minutes until the sauce thickens enough to coat the back of a spoon.\nStir in the nutritional yeast and mustard, then add most of the vegan cheese and stir until melted and smooth. Season with salt and black pepper, and taste.\nTip the macaroni and broccoli back into the sauce and stir gently to coat, adding a splash of the pasta water if it looks too thick.\nServe straight from the pan, or pour into a dish, scatter with the remaining vegan cheese and grill for 3 to 4 minutes until golden and bubbling.",
   "ingredients": [
    {
     "name": "Macaroni",
@@ -3054,13 +3192,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 30,
+  "tip": "If the sauce thickens too much while you wait, loosen it with a splash of the pasta water."
  },
  {
   "name": "Black bean burgers",
   "meal": "both",
   "diet": "vegan",
-  "method": "Mash the black beans with oats, cumin, smoked paprika and chopped onion. Shape into a patty and fry in oil for 5 minutes per side. Serve in a bun with salad leaves and tomato.",
+  "method": "Peel and finely chop the onion. Drain and rinse the black beans and pat them dry with kitchen paper.\nHeat a little vegetable oil in a frying pan over a medium heat and cook the onion for 6 to 8 minutes until soft. Add the ground cumin and smoked paprika, stir for 30 seconds, then take off the heat and let cool slightly.\nTip the beans into a large bowl and mash roughly with a potato masher, leaving some whole for texture. Add the rolled oats and the spiced onion, season with salt and black pepper, and mix well with your hands.\nShape into firm patties about 2cm thick, pressing hard so they hold together. Chill for 20 minutes if you have time.\nHeat a thin layer of vegetable oil in a large non-stick frying pan over a medium heat. Fry the burgers for 4 to 5 minutes on each side without moving them, until crisp, dark and heated through.\nToast the burger buns cut-side down in a dry pan for 1 minute. Slice the tomato.\nBuild each burger with a patty, tomato slices and a handful of mixed salad leaves in the toasted bun, and serve at once.",
   "ingredients": [
    {
     "name": "Black beans",
@@ -3125,13 +3266,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 25,
+  "tip": "Chill the shaped patties for 20 minutes and they hold together much better in the pan."
  },
  {
   "name": "Roast cauliflower and chickpea traybake",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Toss cauliflower florets and chickpeas with oil, cumin and turmeric. Roast at 220C for 30 minutes. Drizzle with tahini mixed with lemon juice and serve with couscous.",
+  "method": "Heat the oven to 220C fan. Cut the cauliflower into medium florets of roughly the same size, trimming any thick stalk. Drain the chickpeas, rinse them and pat very dry on a clean tea towel.\nPut the cauliflower and chickpeas on a large baking tray. Add the olive oil, ground cumin, turmeric and a good pinch of salt and toss well with your hands until evenly coated and golden.\nSpread out in a single layer so nothing is crowded, and roast for 30 to 35 minutes, turning once halfway, until the cauliflower is charred at the edges and tender and the chickpeas are crisp.\nWhile the tray roasts, put the couscous in a heatproof bowl with a pinch of salt, pour over just enough boiling water to cover, cover tightly and leave for 5 minutes. Fluff with a fork.\nWhisk the tahini with the juice of the lemon, a pinch of salt and enough cold water to make a smooth, pourable sauce.\nSpoon the couscous onto plates, pile the roasted cauliflower and chickpeas on top and drizzle over the tahini sauce.",
   "ingredients": [
    {
     "name": "Cauliflower",
@@ -3189,13 +3333,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Dry chickpeas thoroughly before roasting, as that is what gives you crunchy, not soggy, ones."
  },
  {
   "name": "Pad Thai with tofu",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soak the rice noodles per the packet. Fry cubed tofu in oil until golden. Add the noodles, soy sauce, lime juice, maple syrup and bean-sprout-style shredded cabbage. Toss and top with crushed peanuts.",
+  "method": "Soak the rice noodles in a bowl of just-boiled water for 8 to 10 minutes, or as the packet says, until pliable but still firm. Drain and toss with a little oil to keep them from sticking.\nDrain the firm tofu, press it between sheets of kitchen paper for 10 minutes and cut into 1.5cm cubes. Finely shred the cabbage, thinly slice the spring onions, and roughly chop the peanuts.\nStir together the soy sauce, the juice of half the lime and the maple syrup to make the sauce, adding a splash of water to loosen.\nHeat vegetable oil in a wok or large pan over a high heat. Fry the tofu for 4 to 5 minutes, turning, until golden and crisp on most sides, then push to one side.\nAdd the cabbage and half the spring onions and stir-fry for 2 minutes. Add the noodles and the sauce, and toss constantly for 2 to 3 minutes until the noodles are tender and have soaked up the sauce.\nTaste and balance with more lime, soy or maple syrup as needed.\nServe in bowls topped with the chopped peanuts, the remaining spring onions and a wedge of lime for squeezing.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -3260,13 +3407,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 15,
+  "tip": "Cook in two batches if your pan is small, because crowding makes the noodles steam and clump."
  },
  {
   "name": "Gnocchi in tomato sauce",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Simmer the passata with garlic and basil for 10 minutes. Boil the gnocchi until they float, about 3 minutes. Stir the gnocchi and baby spinach into the sauce and top with vegan cheese.",
+  "method": "Peel and finely chop the garlic and tear the fresh basil leaves, keeping the stalks to one side to chop finely.\nHeat the olive oil in a large frying pan over a medium-low heat. Add the garlic and basil stalks and cook for 1 minute until fragrant, taking care it does not brown.\nPour in the passata, add a pinch of salt and bring to a simmer. Cook for 10 minutes, stirring now and then, until the sauce is thicker and darker.\nBring a large pan of salted water to the boil. Add the gnocchi and cook for 2 to 3 minutes, until they float to the surface. Drain well.\nStir the baby spinach into the sauce and cook for 1 minute until wilted. Tip in the gnocchi and fold gently to coat.\nScatter the vegan cheese over the top, cover and cook for 2 minutes, or grill briefly, until melted. Finish with the torn basil and a grinding of black pepper.",
   "ingredients": [
    {
     "name": "Gnocchi",
@@ -3317,13 +3467,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 20,
+  "tip": "Fry the gnocchi in a little oil after boiling if you want golden, crisp edges."
  },
  {
   "name": "Pasta arrabbiata",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the garlic and chilli flakes in olive oil for 1 minute. Add the passata and simmer for 15 minutes. Toss through cooked penne and finish with parsley.",
+  "method": "Peel the garlic and slice it thinly. Finely chop the fresh parsley, including the tender stalks.\nWarm the olive oil in a large frying pan over a low-medium heat. Add the garlic and chilli flakes and cook for 1 minute, stirring, until the garlic is just pale gold and the oil smells fiery. Do not let it brown.\nPour in the passata, add a good pinch of salt and bring to a simmer. Cook uncovered for 12 to 15 minutes, stirring now and then, until reduced and thickened and the sauce coats the back of a spoon.\nMeanwhile, cook the penne in a big pan of boiling water, well salted, for 10 to 12 minutes until al dente. Drain, saving a cupful of the pasta water.\nTip the penne into the sauce with a splash of pasta water and toss over the heat for 1 minute until the sauce clings and looks glossy.\nTaste and season with salt and black pepper, then serve scattered with the parsley.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -3367,13 +3520,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 25,
+  "tip": "Add the chilli flakes a pinch at a time, because they get hotter the longer they sit in the sauce."
  },
  {
   "name": "Spinach and mushroom lasagne",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry mushrooms and spinach with garlic until wilted. Make a white sauce from vegan butter, flour and oat milk. Layer lasagne sheets, passata, vegetables and sauce in a dish. Bake at 190C for 35 minutes.",
+  "method": "Heat the oven to 190C fan. Wipe and slice the mushrooms, and peel and finely chop the garlic. Heat the olive oil in a large pan over a high heat and fry the mushrooms in batches for 5 to 6 minutes until browned and their water has evaporated.\nAdd the garlic and cook for 1 minute, then add the baby spinach in handfuls, stirring until wilted. Season with salt and black pepper and tip into a bowl.\nMelt the vegan butter in a saucepan over a medium heat. Whisk in the plain flour and cook for 1 minute, then gradually whisk in the oat milk, a splash at a time. Simmer, whisking, for 5 to 6 minutes until thick and creamy, and season with salt.\nLoosen the passata with a splash of water so the pasta can absorb it, then spread a thin layer over the base of a baking dish, then add a layer of lasagne sheets.\nCover with a layer of the mushroom and spinach mixture, drizzle with the white sauce and a little passata. Repeat the layers until everything is used, finishing with white sauce.\nCover with foil and bake for 30 minutes, then remove the foil and bake for 15 to 20 minutes more until golden on top and bubbling, and a knife slides through the pasta easily.\nRest for 10 minutes before cutting into squares and serving.",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -3438,13 +3594,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 75,
+  "tip": "Let the lasagne stand for 10 minutes before cutting so the layers hold their shape."
  },
  {
   "name": "Sag aloo with chickpeas",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Boil diced potatoes for 10 minutes. Fry the onion with garlic, cumin and garam masala. Add potatoes, chickpeas and spinach and cook until wilted. Serve with flatbread.",
+  "method": "Peel the potatoes and cut into 2cm cubes. Peel and finely chop the onion and garlic. Drain and rinse the chickpeas.\nBring a pan of salted water to the boil, add the potatoes and cook for 8 to 10 minutes until just tender. Drain well.\nHeat the vegetable oil in a large frying pan over a medium heat. Cook the onion for 8 minutes until soft and golden, then add the garlic and cook for 1 minute.\nStir in the ground cumin and garam masala and cook for 30 seconds until fragrant, then add the potatoes and chickpeas. Fry for 5 minutes, turning gently, until the potatoes pick up some golden colour.\nAdd the baby spinach in handfuls with a splash of water, and stir until wilted. Cover and cook for 3 minutes so the flavours come together.\nTaste and season with salt and black pepper. Warm the flatbreads in a dry pan or the oven and serve alongside.",
   "ingredients": [
    {
     "name": "Potato",
@@ -3509,13 +3668,16 @@
     "aisle": "Bakery",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Pierce the potato with a knife after 12 minutes and keep cooking until it slides in without resistance."
  },
  {
   "name": "Stuffed peppers with rice and beans",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Halve the peppers and roast for 15 minutes at 200C. Mix cooked rice with kidney beans, sweetcorn, cumin and passata. Fill the peppers and bake for 20 minutes more.",
+  "method": "Heat the oven to 200C fan. Rinse the basmati rice and cook it in a covered pan with a pinch of salt and just over its own volume of water for 10 minutes, then drain and set aside. It will finish cooking in the oven.\nSlice the tops off the red peppers and set the tops aside. Scoop out the seeds and white pith, and trim a sliver off each base so they stand upright.\nDrain and rinse the kidney beans and drain the sweetcorn. Mix with the partly cooked rice, the ground cumin and half the passata in a bowl, and season well with salt and black pepper.\nStand the peppers in a baking dish, brush the outsides with olive oil and spoon in the rice filling, pressing it down gently.\nPour the remaining passata around the peppers and add a splash of water to the dish. Put the tops back on as lids.\nCover with foil and bake for 30 minutes, then remove the foil and bake for 15 minutes more, until the peppers are soft and starting to blister and the rice is tender.\nLet them rest for 5 minutes, then serve with the sauce from the dish spooned over.",
   "ingredients": [
    {
     "name": "Red pepper",
@@ -3566,13 +3728,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 60,
+  "tip": "Slice a little off the base of each pepper so it sits flat without tipping over."
  },
  {
   "name": "Teriyaki tofu with rice",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Cube the tofu and fry in oil until golden. Pour in the teriyaki sauce and a splash of water and bubble for 3 minutes. Serve over rice with steamed broccoli and sesame seeds.",
+  "method": "Rinse the brown rice and put it in a pan with a pinch of salt and about twice its volume of water. Bring to the boil, cover and cook on a low heat for 25 to 30 minutes, then rest off the heat, still covered, for 5 minutes.\nDrain the firm tofu, wrap it in kitchen paper and press under a heavy pan for 10 minutes, then cut into 2cm cubes. Cut the broccoli into small florets.\nHeat the vegetable oil in a large non-stick frying pan over a medium-high heat. Fry the tofu for 5 to 6 minutes, turning, until golden on several sides.\nMix the teriyaki sauce with a splash of water and pour into the pan. Simmer for 3 to 4 minutes, turning the tofu often, until the sauce reduces and turns thick, sticky and glossy.\nWhile the tofu cooks, steam or boil the broccoli for 3 to 4 minutes until bright green and just tender. Drain.\nToast the sesame seeds in a dry pan for 1 to 2 minutes until golden.\nFluff the rice and spoon into bowls. Top with the tofu and broccoli, spoon over any remaining sauce and sprinkle with the sesame seeds.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -3623,13 +3788,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Press the tofu well, as drier tofu browns better and drinks in more sauce."
  },
  {
   "name": "Coconut noodle soup",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry the curry paste with ginger in oil. Add the coconut milk, stock and mushrooms and simmer for 10 minutes. Add the noodles and pak choi and cook for 4 minutes. Finish with lime juice.",
+  "method": "Peel and grate the ginger. Wipe and thinly slice the mushrooms. Trim the pak choi and cut the stems into 2cm pieces, keeping the leafy greens separate.\nHeat the vegetable oil in a large saucepan over a medium heat. Add the curry paste and ginger and stir for 1 minute until fragrant and sizzling.\nAdd the mushrooms and cook for 4 to 5 minutes, stirring, until they soften and take on a little colour.\nPour in the coconut milk and vegetable stock, stir to dissolve the paste and bring to a gentle simmer. Cook for 8 minutes so the flavours blend.\nMeanwhile, cook the rice noodles in a separate pan of boiling water for the time on the packet, then drain and divide between bowls.\nAdd the pak choi stems to the broth and cook for 2 minutes, then add the leaves and cook for 1 minute more. Season with salt and the juice of half the lime, tasting as you go.\nLadle the hot broth and vegetables over the noodles and serve with a wedge of lime.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -3694,13 +3862,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 20,
+  "tip": "Add the lime at the very end, as long heating dulls its fresh sharpness."
  },
  {
   "name": "Mapo-style tofu",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry garlic, ginger and chilli bean paste in oil for 1 minute. Add stock and soy sauce and bring to a simmer. Add cubed silken tofu and cook gently for 8 minutes, thickening with cornflour. Serve over rice with spring onions.",
+  "method": "Cook the brown rice in a covered pan with a pinch of salt and about twice its volume of water for 25 to 30 minutes, then leave to steam, covered, for 5 minutes.\nPeel and finely chop the garlic and ginger. Thinly slice the spring onions, keeping the white and green parts apart. Drain the silken tofu gently and cut it into 2cm cubes.\nHeat the vegetable oil in a wok or wide pan over a medium-high heat. Add the garlic, ginger and the white spring onion and stir for 30 seconds, then add the chilli bean paste and fry for 1 minute until the oil turns red and fragrant.\nPour in the vegetable stock and the soy sauce and bring to a simmer.\nSlide in the silken tofu and nudge it gently into the sauce. Simmer for 4 to 5 minutes without stirring hard, until the tofu is heated through.\nMix the cornflour with a splash of cold water until smooth. Pour it into the pan in a thin stream, shaking the pan, and cook for 1 to 2 minutes until the sauce turns glossy and thick.\nTaste for salt, scatter over the green spring onion and serve ladled over the rice.",
   "ingredients": [
    {
     "name": "Vegetable oil",
@@ -3772,13 +3943,16 @@
     "aisle": "Grains & pasta",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 25,
+  "tip": "Slide the tofu in rather than stirring hard, so the soft cubes stay whole."
  },
  {
   "name": "Butter bean and kale stew",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Soften the onion and garlic in oil. Add butter beans, chopped tomatoes, stock and oregano and simmer for 15 minutes. Stir in the kale for the last 5 minutes. Serve with crusty bread.",
+  "method": "Peel and finely chop the onion and garlic. Strip the kale from its tough stems and roughly chop the leaves. Drain and rinse the butter beans.\nHeat the olive oil in a large pot over a medium heat. Cook the onion with a pinch of salt for 8 minutes until soft and golden, then add the garlic and cook for 1 minute until fragrant.\nStir in the dried oregano, then add the chopped tomatoes, vegetable stock and butter beans. Bring to the boil, then lower the heat and simmer, uncovered, for 15 minutes until the broth thickens.\nMash a few of the beans against the side of the pot to give the stew a creamy body.\nAdd the kale, push it under the liquid and cook for 5 to 8 minutes until tender and a deep green.\nSeason with salt and black pepper. Warm the bread rolls in the oven for 5 minutes, and serve the stew in deep bowls with a roll alongside for dunking.",
   "ingredients": [
    {
     "name": "Olive oil",
@@ -3843,13 +4017,16 @@
     "aisle": "Bakery",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "The stew thickens as it stands, so loosen it with water when reheating."
  },
  {
   "name": "Spinach and tofu filo pie",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Wilt the spinach, squeeze dry and mix with crumbled tofu, lemon juice, nutritional yeast and parsley. Layer oiled filo sheets in a dish with the filling. Bake at 190C for 30 minutes until golden.",
+  "method": "Heat the oven to 190C fan. Put the baby spinach in a colander and pour over a kettle of boiling water to wilt it. When cool enough to handle, squeeze out as much water as you can with your hands, then chop roughly.\nDrain the firm tofu, pat dry and crumble into a large bowl. Add the spinach, nutritional yeast, chopped parsley and the juice of the lemon, season well with salt and black pepper and mix thoroughly.\nBrush a baking dish or round tin lightly with olive oil. Lay a sheet of filo in the base, letting the edges overhang, brush with oil and layer 3 to 4 more sheets in the same way, turning each one slightly.\nSpoon in the spinach and tofu filling and spread it out evenly.\nFold the overhanging pastry over the top, then cover with 3 to 4 more oiled filo sheets, scrunching them loosely so they look ruffled. Brush the top with olive oil.\nBake for 35 to 40 minutes until the pastry is deep golden and crisp, and the filling is hot.\nRest for 10 minutes, then cut into wedges and serve with a green salad.",
   "ingredients": [
    {
     "name": "Baby spinach",
@@ -3900,13 +4077,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 45,
+  "tip": "Keep the filo under a damp tea towel while you work, as it dries and cracks in minutes."
  },
  {
   "name": "Veggie flatbread pizza",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Spread passata over the pizza base. Top with sliced pepper, mushrooms, sweetcorn and vegan cheese. Bake at 220C for 12 minutes until crisp and bubbling.",
+  "method": "Heat the oven to 220C fan and put a large baking tray in to heat up. Wipe and thinly slice the mushrooms, deseed the red pepper and slice it thinly, and drain the sweetcorn.\nLay the pizza bases on a sheet of baking paper. Spread the passata over each one with the back of a spoon, leaving a 1.5cm border around the edge.\nSprinkle over the dried oregano and a pinch of salt, then scatter the grated vegan cheese evenly over the sauce.\nTop with the mushrooms, red pepper and sweetcorn, spreading them out so they cook through rather than piling up.\nSlide the pizzas, still on the paper, onto the hot tray and bake for 10 to 12 minutes, until the crust is golden and crisp and the vegan cheese is bubbling and lightly browned.\nLet them cool for a minute, then slice into wedges and serve straight away.",
   "ingredients": [
    {
     "name": "Pizza base",
@@ -3957,13 +4137,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 15,
+  "tip": "Preheat the baking tray in the oven so the base crisps from underneath."
  },
  {
   "name": "Tandoori cauliflower with rice",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Mix soya yoghurt with garam masala, turmeric and lemon juice. Coat cauliflower florets and roast at 220C for 30 minutes. Serve over rice with cucumber and coriander.",
+  "method": "Heat the oven to 220C fan. Cut the cauliflower into medium florets. In a large bowl, mix the soya yoghurt with the garam masala, turmeric, the juice of half the lemon and a good pinch of salt.\nAdd the cauliflower and turn it in the marinade with your hands until every floret is coated. Leave for at least 15 minutes, or longer if you have time.\nLine a baking tray with baking paper, spread the cauliflower on it in a single layer, and roast for 25 to 30 minutes, turning once, until the edges are charred and a knife slides into the stalks.\nMeanwhile, rinse the basmati rice, then cook it in a covered pan with a pinch of salt and just over its volume of water for 10 to 12 minutes. Rest off the heat for 5 minutes and fluff.\nCut the cucumber into small dice, mix it with a spoonful of soya yoghurt, a squeeze of lemon, chopped fresh coriander and a pinch of salt to make a cooling side.\nServe the cauliflower over the rice with the cucumber alongside and the remaining lemon cut into wedges.",
   "ingredients": [
    {
     "name": "Cauliflower",
@@ -4021,13 +4204,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Marinate for a few hours or overnight if you can, as the flavour goes deeper."
  },
  {
   "name": "Creamy mushroom pasta",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Fry sliced mushrooms and garlic in oil for 6 minutes. Add the oat cream and thyme and simmer for 4 minutes. Toss with cooked penne and spinach until wilted.",
+  "method": "Wipe the mushrooms clean and slice them thickly. Peel and finely chop the garlic. Cook the penne in a large pan of boiling salted water for 10 to 12 minutes until al dente, then drain, keeping a mugful of the water.\nWhile the pasta cooks, heat the olive oil in a large frying pan over a high heat. Fry the mushrooms in a single layer, in batches if needed, for 6 to 8 minutes until deeply golden and no liquid remains in the pan.\nLower the heat, add the garlic and dried thyme and stir for 1 minute until fragrant.\nPour in the oat cream and a splash of the pasta water, scraping up any golden bits from the pan. Simmer for 3 to 4 minutes until slightly thickened and creamy. Season with salt and black pepper.\nAdd the baby spinach to the sauce and stir until it wilts, about 1 minute.\nTip in the drained penne and toss to coat, adding more pasta water if needed. Taste and serve straight away.",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -4078,13 +4264,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 25,
+  "tip": "Add a splash of the pasta water to the sauce if it looks too thick; the starch helps it cling."
  },
  {
   "name": "Veggie burrito bowl",
   "meal": "both",
   "diet": "vegan",
-  "method": "Cook the rice. Warm black beans with cumin. Fill a bowl with rice, beans, sweetcorn, tomato, avocado and shredded cabbage. Squeeze over lime and add a spoon of soya yoghurt.",
+  "method": "Rinse the brown rice and put it in a pan with a pinch of salt and about twice its volume of water. Bring to the boil, cover and simmer on a low heat for 25 to 30 minutes, then rest off the heat for 5 minutes and fluff with a fork.\nDrain and rinse the black beans. Warm them in a small pan with the ground cumin, a splash of water and a pinch of salt for 5 to 6 minutes, mashing a few against the side of the pan to thicken.\nWarm the drained sweetcorn in a dry frying pan over a high heat for 3 to 4 minutes until it starts to char in places.\nDice the tomato. Finely shred the cabbage. Halve the avocado, remove the stone and slice the flesh.\nStir the juice of half the lime into the soya yoghurt with a pinch of salt to make a quick cooling sauce.\nDivide the rice between bowls and arrange the beans, sweetcorn, tomato, cabbage and avocado on top. Drizzle with the lime soya yoghurt and serve with the rest of the lime cut into wedges.",
   "ingredients": [
    {
     "name": "Brown rice",
@@ -4149,13 +4338,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 35,
+  "tip": "Cook the rice a day ahead and the bowls come together in ten minutes."
  },
  {
   "name": "Harissa roast veg and chickpeas",
   "meal": "dinner",
   "diet": "vegan",
-  "method": "Toss courgette, aubergine, pepper and chickpeas with harissa paste and olive oil. Roast at 210C for 30 minutes. Serve with couscous and fresh mint.",
+  "method": "Heat the oven to 210C fan. Cut the courgette, aubergine and red pepper into 3cm chunks. Drain the chickpeas, rinse and pat dry.\nIn a large bowl, mix the harissa paste with the olive oil and a pinch of salt. Add the vegetables and chickpeas and toss well until everything is coated in a rust-red layer.\nSpread the vegetables out on one or two large baking trays so they have room, as crowded trays steam rather than roast. Roast for 35 to 40 minutes, turning once, until the aubergine is soft and the edges are charred.\nAbout 10 minutes before the end, put the couscous in a heatproof bowl with a pinch of salt and pour over just enough boiling water to cover. Cover tightly and leave for 5 minutes, then fluff with a fork.\nPick the fresh mint leaves from the stalks and roughly chop them.\nPile the couscous onto plates, top with the roasted vegetables and chickpeas, and scatter the mint over. Taste and add a little black pepper.",
   "ingredients": [
    {
     "name": "Courgette",
@@ -4213,13 +4405,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Cut the vegetables to roughly the same size so they all finish roasting at once."
  },
  {
   "name": "Butternut squash soup",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Roast the cubed squash with olive oil at 200C for 30 minutes. Soften the onion in a pan, add the squash and stock and simmer for 10 minutes. Blend until smooth and season.",
+  "method": "Heat the oven to 200C fan. Halve the butternut squash, scoop out the seeds, then peel and cut it into 3cm chunks. Spread them on a baking tray, drizzle with olive oil, season with salt and toss.\nRoast for 30 to 35 minutes, until soft in the centre and caramelised at the edges.\nMeanwhile, peel and finely chop the onion. Heat a little olive oil in a large saucepan over a medium heat and cook the onion with a pinch of salt for 8 to 10 minutes until soft and golden.\nAdd the roasted squash and pour in the vegetable stock. Bring to the boil, then simmer for 10 minutes so the flavours meld.\nBlend with a stick blender until completely smooth, adding a splash of hot water if it is too thick.\nSeason with salt and plenty of black pepper, taste, and serve hot in warm bowls.",
   "ingredients": [
    {
     "name": "Butternut squash",
@@ -4263,13 +4458,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 50,
+  "tip": "Roasting the squash first gives much deeper flavour than boiling it, and it is worth the extra time."
  },
  {
   "name": "Beetroot and hummus sandwich",
   "meal": "lunch",
   "diet": "vegan",
-  "method": "Spread hummus on both slices of bread. Layer with grated beetroot, spinach and sliced cucumber. Season with pepper and press together.",
+  "method": "Pat the cooked beetroot dry with kitchen paper, then slice it thinly or grate it coarsely. Wash the baby spinach and pat it dry.\nCut the cucumber into thin slices and blot them on kitchen paper to remove excess water.\nToast the sourdough lightly if you like, or leave it fresh. Spread hummus thickly over every slice, going right to the edges so it works as a seal against the wet fillings.\nLayer the spinach over the hummus on half the slices, then add the beetroot and cucumber.\nSeason with a good grind of black pepper, then close with the remaining slices, hummus-side down.\nPress down gently and cut in half with a sharp serrated knife. Serve at once.",
   "ingredients": [
    {
     "name": "Sourdough bread",
@@ -4313,6 +4511,9 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 0,
+  "tip": "Use cooked beetroot that is not in vinegar, and pat it dry so it does not make the bread soggy."
  }
 ]

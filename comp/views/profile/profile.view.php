@@ -12,6 +12,7 @@
 use homeadmin\core\Application;
 use homeadmin\core\Tools;
 use homeadmin\models\User;
+use homeadmin\core\Ui;
 
 $this->title = 'Profile';
 $page_title = 'Profile';
@@ -20,7 +21,7 @@ include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
 
 ?>
 <form class="panel form-card" method="post" action="/profile/password">
-    <?= Application::$app->controller->csrfField(); ?>
+    <?= Ui::csrf(); ?>
     <h3>Change your password</h3>
     <div class="form-grid">
         <div class="field"><label class="lbl" for="current">Current password</label><input class="input" id="current" name="current" type="password" autocomplete="current-password" required></div>

@@ -1,0 +1,127 @@
+// Things the real app needs that the mockup did not draw: the credit link, flash notes, diet chips, the admin lists and forms, a spacing note.
+
+// "Powered by PIXEL/\TED"
+.link-grow { position: relative; display: inline-block; padding-bottom: 4px; text-decoration: none; }
+.link-grow::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 0; border-bottom: 1px solid currentColor; transition: width .3s ease; }
+.link-grow:hover::after, .link-grow:focus-visible::after { width: 100%; }
+.credit.powered { font: 300 14px/1.5 'Roboto', sans-serif; color: var(--muted); text-align: center; }
+.credit.powered a { color: inherit; font-weight: 500; text-decoration: none; }
+
+// diet chips ( the recipe's diet tier )
+.pill.diet-vegan { background: color-mix(in srgb, var(--teal) 24%, var(--raised)); }
+.pill.diet-vegan_gf { background: color-mix(in srgb, var(--sun) 28%, var(--raised)); }
+.pill.diet-vegan_gf_fodmap { background: color-mix(in srgb, var(--rose) 28%, var(--raised)); }
+.on-photo .pill[class*="diet-"] { background: rgba(20, 14, 10, .62); }
+
+// a note ( garlic swap, tip )
+.note { padding: var(--s4) var(--s5); border-radius: var(--r); background: var(--surface); border: 2px solid var(--line); font-size: var(--t-lead); }
+.note b { font-family: var(--display); }
+.note.tip { margin-top: var(--s5); }
+
+// flash: the toast, drawn by the server on a full page load
+.toast[data-flash] { transform: translate(-50%, 0); } // without JS the flash still shows
+.toast.fail { background: #7a1f1f; color: #ffe9e6; }
+
+// the page body of a plain content page
+.stack > * + * { margin-top: var(--s5); }
+.lede { font-size: var(--t-lead); color: var(--muted); }
+.hint { color: var(--muted); font-size: var(--t-small); }
+.err { color: var(--rose); font-weight: 600; margin-top: var(--s2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: -9999px; top: var(--s2); z-index: 100; padding: var(--s3) var(--s5); border-radius: 999px; background: var(--primary); color: var(--primary-ink); }
+.skip:focus { left: var(--s2); }
+
+// forms inside a sheet or on a page
+.form { display: flex; flex-direction: column; gap: var(--s5); max-width: 760px; }
+.form .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
+.form .row-actions { display: flex; flex-wrap: wrap; gap: var(--s3); align-items: center; }
+.form .row-actions .push { margin-left: auto; }
+select.field { appearance: none; padding-right: var(--s7); background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 28px) 55%, calc(100% - 20px) 55%; background-size: 8px 8px; background-repeat: no-repeat; }
+.switch { display: inline-flex; align-items: center; gap: var(--s4); min-height: var(--tap); cursor: pointer; font: 600 var(--t-lead)/1.2 var(--display); }
+.switch input { appearance: none; position: relative; flex: none; width: 64px; height: 36px; margin: 0; border-radius: 999px; background: var(--line); cursor: pointer; transition: background .15s; }
+.switch input::after { content: ""; position: absolute; top: 4px; left: 4px; width: 28px; height: 28px; border-radius: 50%; background: var(--bg); transition: transform .15s; }
+.switch input:checked { background: var(--text); }
+.switch input:checked::after { transform: translateX(28px); }
+.switch input:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+// admin tables become rows
+.table-wrap { overflow-x: auto; }
+.rows .meta { color: var(--muted); font-size: var(--t-small); }
+.rows .end { margin-left: auto; display: flex; align-items: center; gap: var(--s3); }
+
+// recipe page
+.recipe-page > .crumb { margin-bottom: var(--s4); }
+.recipe-page .recipe-top { display: grid; grid-template-columns: 5fr 6fr; gap: var(--s7); align-items: start; margin-bottom: var(--s6); }
+.recipe-page .recipe-media img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-lg); }
+.recipe-page .plate { position: relative; aspect-ratio: 4 / 3; border-radius: var(--r-lg); overflow: hidden; --h: 30; }
+.recipe-page .recipe-head { display: flex; flex-direction: column; gap: var(--s4); align-items: flex-start; }
+.recipe-page h1 { font-size: clamp(2.5rem, 4.6vw, 4.25rem); text-wrap: balance; }
+.recipe-page .actions form { display: contents; }
+.recipe-cols { display: grid; grid-template-columns: 5fr 6fr; gap: var(--s7); align-items: start; margin-top: var(--s6); }
+.recipe-cols h2 { font-size: var(--t-h2); margin-bottom: var(--s3); }
+.recipe-cols .hint { margin-bottom: var(--s4); }
+.ing .n { flex: 1; }
+@media (max-width: 900px) { .recipe-page .recipe-top, .recipe-cols { grid-template-columns: 1fr; gap: var(--s5); } .form .grid-2 { grid-template-columns: 1fr; } }
+
+// the signed in person, in the top bar
+.me { display: flex; text-decoration: none; }
+.me .badge { --badge: 56px; }
+// a person's picture inside their badge
+.badge.has-photo { padding: 0; overflow: hidden; background: var(--p); }
+.badge img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+// the toast is hidden until shown ( the server's flash adds .show through the script )
+.toast:not(.show) { pointer-events: none; }
+.page > .crumb { margin-bottom: var(--s4); }
+.crumb { color: var(--muted); font-size: var(--t-small); }
+.crumb a { text-decoration: none; }
+.crumb a:hover { text-decoration: underline; }
+
+// ---- fixes found on first look
+// a person badge that is a link, not a button
+.eater { text-decoration: none; color: inherit; }
+// the other two person colours ( sage, plum ): the app has five, the mockup drew three. Hues are also in Person::HUES and people.hue.
+:root { --sage: #9fd27a; --sage-ink: #14240a; --plum: #c79bff; --plum-ink: #21093a; }
+[data-hue="sage"] { --p: var(--sage); --p-ink: var(--sage-ink); }
+[data-hue="plum"] { --p: var(--plum); --p-ink: var(--plum-ink); }
+// the plate's letter sits in the middle of its rings, not over the title
+.hero .plate b { top: 50%; right: calc(6cqw + 39cqh - 12cqmin); transform: translateY(-50%); }
+
+// ---- planner
+a.round { text-decoration: none; font: 600 var(--t-h3)/1 var(--display); }
+.roll-form { display: flex; align-items: center; gap: var(--s2); position: relative; }
+.roll-options { position: relative; }
+.roll-options > summary { list-style: none; cursor: pointer; }
+.roll-options > summary::-webkit-details-marker { display: none; }
+.roll-panel { position: absolute; right: 0; top: calc(100% + var(--s2)); z-index: 30; min-width: 320px; display: flex; flex-direction: column; gap: var(--s3); padding: var(--s5); background: var(--surface); border: 2px solid var(--line); border-radius: var(--r); }
+.day > form { display: contents; }
+.meal { text-decoration: none; color: inherit; }
+.meal.is-empty .plate { opacity: .55; }
+.lock:disabled { opacity: .35; cursor: default; }
+.picker .opt { cursor: pointer; }
+.picker .opt-list > li > form { display: contents; }
+.picker .toolbar { margin-bottom: var(--s5); }
+.opt .icon { width: 40px; height: 40px; margin: 0 var(--s3); }
+.opt > span:last-child { display: flex; flex-direction: column; gap: var(--s1); }
+.recipe .thumb { width: 100%; }
+.recipe .actions form.inline { display: contents; }
+.heart.inline { width: 56px; height: 56px; }
+
+// ---- shopping: the row ticks, a small x removes
+.item { display: flex; align-items: center; gap: var(--s2); }
+.item .tick-form { flex: 1; display: block; }
+.item .rm-form { display: block; }
+.item .rm { width: 56px; height: 56px; border-radius: 50%; border: 0; background: transparent; color: var(--muted); display: grid; place-items: center; opacity: .55; }
+.item .rm:hover, .item .rm:focus-visible { opacity: 1; background: var(--surface); }
+.item .rm .icon { width: 24px; height: 24px; }
+.item .box .icon { width: 26px; height: 26px; }
+.item.done .box { color: var(--bg); }
+.add { align-items: stretch; }
+.add .field { flex: 1; }
+.matrix .col-h { display: block; }
+
+// ---- meals that are past are quieter ( a day, or today once the meal's time has come ): see MealTimes
+.meal.is-past { opacity: .58; }
+.meal.is-past:hover { opacity: 1; }
+.day.past .day-head { opacity: .5; }
+.hero.is-done { opacity: .72; }
+.hero .meal-label .when { font: 500 var(--t-lead) var(--body); opacity: .85; margin-left: var(--s2); }

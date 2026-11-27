@@ -1,13 +1,10 @@
 /*
 * The Home stylesheet. Standalone, no framework. Compiles to public/assets/css/main.css ( yarn build:css ).
-* The idea is the fridge door: pale enamel, a white board written on in marker, paper lists, round magnets for people.
+* Default look: Kitchen display. The other looks are themes, scoped by html[data-style="..."] in comp/themes/.
 */
 
 @import "comp/fonts";
-@import "comp/tokens";
 @import "comp/base";
-@import "comp/shell";
-@import "comp/ui";
-@import "comp/forms";
-@import "comp/home";
-@import "comp/responsive";
+@import "comp/pages";
+@import "comp/extra";
+@import "comp/phone";

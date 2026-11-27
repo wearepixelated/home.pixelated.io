@@ -43,6 +43,15 @@ final class Plan
     }
 
     /**
+     * The first day a roll may touch: tomorrow. Today and earlier days are never rolled ( the meal is being eaten or has been ).
+     * Choosing a meal by hand is still allowed.
+     */
+    public static function firstRollableDate(?\DateTimeInterface $now = null): string
+    {
+        return (\DateTimeImmutable::createFromInterface($now ?? new \DateTimeImmutable('now')))->modify('+1 day')->format('Y-m-d');
+    }
+
+    /**
      * Monday of the week holding a date ( today when the date is blank or not a date )
      */
     public static function monday(?string $date): string
@@ -83,14 +92,20 @@ final class Plan
      * whole range is dealt again and only locked meals stay.
      *
      * @param      string|null  $only_slot  fill just lunch or dinner ( the re-roll of one slot )
-     * @param      string|null  $diet       only recipes at least this strict ( vegan_gf, vegan_gf_fodmap ), null for all
+     * @param      string[]     $needs      only recipes meeting all of these ( DietNeeds ), none for every recipe
      *
      * @return     int  slots filled
      */
-    public static function roll(int $family_id, string $from, string $to, bool $redo, ?string $only_slot = null, ?string $diet = null): int
+    public static function roll(int $family_id, string $from, string $to, bool $redo, ?string $only_slot = null, array $needs = []): int
     {
+        // never today or earlier, whatever range was asked for
+        $from = max($from, self::firstRollableDate());
+        if ($to < $from) {
+            return 0;
+        }
+
         $gap = max(0, (int) (Family::current()->repeat_gap ?? 7));
-        $pool = Recipe::rollable($family_id, $diet);
+        $pool = Recipe::rollable($family_id, $needs);
         $recipes = array_column($pool, 'meal', 'id');
         $weights = array_map(fn($row) => $row['favourite'] ? Roller::FAVOURITE_WEIGHT : 1, array_column($pool, null, 'id'));
         if (!$recipes) {

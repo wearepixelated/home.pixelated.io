@@ -22,6 +22,13 @@ CREATE TABLE IF NOT EXISTS families (
     name        VARCHAR(80)  NOT NULL,
     -- how many recent days the roll avoids repeating a recipe over
     repeat_gap  TINYINT UNSIGNED NOT NULL DEFAULT 7,
+    -- when each meal is eaten: a meal is past once its time has gone ( the planner dims it, Today marks it Done ). The roll never touches today or earlier.
+    -- what this household needs from its recipes: the roll and "Suits us" use these unless told otherwise. Everything is vegan already.
+    need_gluten_free TINYINT(1) NOT NULL DEFAULT 1,
+    need_garlic_free TINYINT(1) NOT NULL DEFAULT 1,
+    need_low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
+    lunch_time  TIME NOT NULL DEFAULT '12:00:00',
+    dinner_time TIME NOT NULL DEFAULT '17:00:00',
     created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id)
 ) ENGINE=InnoDB;
@@ -55,6 +62,7 @@ CREATE TABLE IF NOT EXISTS people (
     kind        ENUM('adult','child') NOT NULL DEFAULT 'adult',
     serving     DECIMAL(4,2) NOT NULL DEFAULT 1.00,
     hue         ENUM('rose','teal','sun','sage','plum') NOT NULL DEFAULT 'sage',
+    photo       VARCHAR(80)  NULL,
     active      TINYINT(1)   NOT NULL DEFAULT 1,
     PRIMARY KEY (id),
     KEY people_family (family_id),
@@ -89,9 +97,18 @@ CREATE TABLE IF NOT EXISTS recipes (
     meal        ENUM('lunch','dinner','both') NOT NULL DEFAULT 'dinner',
     diet        ENUM('vegan','vegan_gf','vegan_gf_fodmap') NOT NULL DEFAULT 'vegan',
     favourite   TINYINT(1) NOT NULL DEFAULT 0,
+    -- what a recipe is, as three independent facts ( every recipe is vegan ). DERIVED, never typed: gluten_free and low_fodmap from diet,
+    -- garlic_free from the ingredients. Set by Recipe::refreshFlags() on every save, and by the backfill in Part 4. Also: build_recipe_seed.py.
+    gluten_free TINYINT(1) NOT NULL DEFAULT 0,
+    garlic_free TINYINT(1) NOT NULL DEFAULT 0,
+    low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
     image        VARCHAR(120) NULL,
     image_credit VARCHAR(300) NULL,
     image_source VARCHAR(300) NULL,
+    prep_minutes SMALLINT UNSIGNED NULL,
+    cook_minutes SMALLINT UNSIGNED NULL,
+    tip          VARCHAR(240) NULL,
+    source       VARCHAR(200) NULL,
     method      TEXT NULL,
     active      TINYINT(1) NOT NULL DEFAULT 1,
     created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
@@ -169,6 +186,26 @@ ALTER TABLE recipes ADD COLUMN IF NOT EXISTS favourite TINYINT(1) NOT NULL DEFAU
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS image VARCHAR(120) NULL AFTER favourite;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS image_credit VARCHAR(300) NULL AFTER image;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS image_source VARCHAR(300) NULL AFTER image_credit;
+-- times and a tip. method is TEXT with ONE STEP PER LINE ( older rows hold a paragraph, the app splits those into sentences ).
+-- source says where a recipe came from ( a book and page, a link ): free text, shown on the recipe.
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS prep_minutes SMALLINT UNSIGNED NULL AFTER image_source;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS cook_minutes SMALLINT UNSIGNED NULL AFTER prep_minutes;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS tip VARCHAR(240) NULL AFTER cook_minutes;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS source VARCHAR(200) NULL AFTER tip;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS lunch_time TIME NOT NULL DEFAULT '12:00:00' AFTER repeat_gap;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS dinner_time TIME NOT NULL DEFAULT '17:00:00' AFTER lunch_time;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS need_gluten_free TINYINT(1) NOT NULL DEFAULT 1 AFTER repeat_gap;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS need_garlic_free TINYINT(1) NOT NULL DEFAULT 1 AFTER need_gluten_free;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS need_low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER need_garlic_free;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS gluten_free TINYINT(1) NOT NULL DEFAULT 0 AFTER favourite;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS garlic_free TINYINT(1) NOT NULL DEFAULT 0 AFTER gluten_free;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER garlic_free;
+-- backfill the derived flags for every recipe ( safe to re-run ). Also: Recipe::flagsFor() is the same rule in PHP.
+UPDATE recipes SET gluten_free = (diet IN ('vegan_gf', 'vegan_gf_fodmap')), low_fodmap = (diet = 'vegan_gf_fodmap');
+UPDATE recipes r SET r.garlic_free = NOT EXISTS (SELECT 1 FROM recipe_ingredients ri JOIN ingredients i ON i.id = ri.ingredient_id
+                                                 WHERE ri.recipe_id = r.id AND i.name LIKE '%garlic%' AND i.name NOT LIKE '%infused%');
+-- a person's picture: a file name in public/assets/media/images/people/ ( see PersonPhoto )
+ALTER TABLE people ADD COLUMN IF NOT EXISTS photo VARCHAR(80) NULL AFTER hue;
 
 -- ---------------------------------------------------------------------------------------------
 -- Part 3. Seed: the family, its first admin and the three people

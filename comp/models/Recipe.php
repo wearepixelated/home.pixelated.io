@@ -19,12 +19,9 @@ class Recipe extends DbModel
 {
     public const MEALS = ['dinner' => 'Dinner', 'lunch' => 'Lunch', 'both' => 'Lunch or dinner'];
 
-    /** Strictest last. A recipe of one tier also meets every tier before it ( see DIET_RANK ). */
+    /** The diet label a recipe is given when it is written ( vegan, plus gluten free, plus low FODMAP ). Gluten free and low FODMAP as separate facts are the flags below. */
     public const DIETS = ['vegan' => 'Vegan', 'vegan_gf' => 'Vegan, gluten free', 'vegan_gf_fodmap' => 'Vegan, gluten free, low FODMAP'];
-    public const DIET_RANK = ['vegan' => 1, 'vegan_gf' => 2, 'vegan_gf_fodmap' => 3];
 
-    /** What the filters on the recipe list and the roll offer: a recipe's own diets, and gluten free with no garlic in it at all */
-    public const FILTERS = ['vegan_gf' => 'Gluten free or stricter', 'vegan_gf_nogarlic' => 'Gluten free, no garlic', 'vegan_gf_fodmap' => 'Low FODMAP only'];
 
     /** A garlic-free swap for a recipe that has garlic: garlic-infused oil is low FODMAP, the flavour is in the oil not the garlic */
     public const GARLIC_SWAP = 'Use garlic-infused olive oil instead of the garlic, about 1 teaspoon for each clove, and add it with the other oil.';
@@ -35,9 +32,16 @@ class Recipe extends DbModel
     public string $meal = 'dinner';
     public string $diet = 'vegan';
     public int $favourite = 0;
+    public int $gluten_free = 0;
+    public int $garlic_free = 0;
+    public int $low_fodmap = 0;
     public ?string $image = null;
     public ?string $image_credit = null;
     public ?string $image_source = null;
+    public ?int $prep_minutes = null;
+    public ?int $cook_minutes = null;
+    public ?string $tip = null;
+    public ?string $source = null;
     public ?string $method = null;
     public int $active = 1;
 
@@ -48,7 +52,7 @@ class Recipe extends DbModel
 
     public function attributes(): array
     {
-        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'image', 'image_credit', 'image_source', 'method', 'active'];
+        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'gluten_free', 'garlic_free', 'low_fodmap', 'image', 'image_credit', 'image_source', 'prep_minutes', 'cook_minutes', 'tip', 'source', 'method', 'active'];
     }
 
     public function assigners(): array
@@ -69,18 +73,24 @@ class Recipe extends DbModel
     }
 
     /**
+     * @param      string[]     $needs  keep only recipes meeting all of these ( DietNeeds )
+     * @param      string|null  $slot   only recipes that suit this slot ( lunch or dinner, or either )
+     *
      * @return     array  rows ( id, name, meal, diet, favourite, active, ingredient_count ) for the family: name matches, favourites first
      */
-    public static function find(int $family_id, string $term = '', ?string $diet = null, bool $favourites = false): array
+    public static function find(int $family_id, string $term = '', array $needs = [], bool $favourites = false, ?string $slot = null): array
     {
-        $statement = self::prepare("SELECT recipes.id, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.active, recipes.image,
+        $statement = self::prepare("SELECT recipes.id, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.gluten_free, recipes.garlic_free, recipes.low_fodmap, recipes.active, recipes.image,
                                            (SELECT COUNT(*) FROM recipe_ingredients WHERE recipe_ingredients.recipe_id = recipes.id) AS ingredient_count
                                     FROM recipes
                                     WHERE recipes.family_id = :family_id AND recipes.name LIKE :term
-                                    AND " . self::dietSql($diet) . ($favourites ? ' AND recipes.favourite = 1' : '') . "
+                                    AND 1 = 1" . DietNeeds::sql($needs) . ($favourites ? ' AND recipes.favourite = 1' : '') . ($slot ? " AND recipes.meal IN ('both', :slot)" : '') . "
                                     ORDER BY recipes.active DESC, recipes.favourite DESC, recipes.name ASC LIMIT 300");
         $statement->bindValue(':family_id', $family_id);
         $statement->bindValue(':term', '%' . $term . '%');
+        if ($slot) {
+            $statement->bindValue(':slot', $slot);
+        }
         $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
@@ -88,48 +98,52 @@ class Recipe extends DbModel
     /**
      * The active recipes the roll may choose from
      *
-     * @param      string|null  $diet  only recipes at least this strict ( vegan_gf, vegan_gf_fodmap ), null for every recipe
+     * @param      string[]  $needs  keep only recipes meeting all of these ( DietNeeds )
      *
      * @return     array  rows ( id, meal, favourite )
      */
-    public static function rollable(int $family_id, ?string $diet = null): array
+    public static function rollable(int $family_id, array $needs = []): array
     {
         $statement = self::prepare("SELECT id, meal, favourite FROM recipes
-                                    WHERE family_id = :family_id AND active = 1 AND " . self::dietSql($diet) . " LIMIT 1000");
+                                    WHERE family_id = :family_id AND active = 1" . DietNeeds::sql($needs) . " LIMIT 1000");
         $statement->bindValue(':family_id', $family_id);
         $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
     /**
-     * The SQL condition for a diet filter on the recipes table. The values only ever come from our own constants.
-     * 'vegan_gf_nogarlic' is gluten free or stricter AND no ingredient with garlic in its name ( garlic-infused oil is fine ).
+     * The three derived facts about a recipe: gluten_free and low_fodmap come from its diet label, garlic_free from its ingredients.
+     * Also: the backfill in setup_db.sql Part 4 and build_recipe_seed.py::flags(), the same rule.
+     *
+     * @return     array  [ gluten_free, garlic_free, low_fodmap ] as 0 or 1
      */
-    private static function dietSql(?string $diet): string
+    public static function flagsFor(string $diet, array $lines): array
     {
-        if ($diet === 'vegan_gf_nogarlic') {
-            return "recipes.diet IN (" . self::tiersAtLeast('vegan_gf') . ") AND NOT EXISTS (
-                        SELECT 1 FROM recipe_ingredients gi JOIN ingredients gn ON gn.id = gi.ingredient_id
-                        WHERE gi.recipe_id = recipes.id AND gn.name LIKE '%garlic%' AND gn.name NOT LIKE '%infused%')";
+        return [
+            'gluten_free' => (int) in_array($diet, ['vegan_gf', 'vegan_gf_fodmap'], true),
+            'garlic_free' => (int) !self::hasGarlic($lines),
+            'low_fodmap' => (int) ($diet === 'vegan_gf_fodmap'),
+        ];
+    }
+
+    /**
+     * Recompute and store the flags of one recipe. Call after its diet or its ingredients change.
+     */
+    public static function refreshFlags(int $family_id, int $id): void
+    {
+        $recipe = self::get(['id' => $id, 'family_id' => $family_id]);
+        if (!$recipe) {
+            return;
         }
-        return "recipes.diet IN (" . self::tiersAtLeast($diet) . ")";
-    }
-
-    /**
-     * A recipe's name as people read it. The tier is part of a stored name only to keep two versions of one dish apart
-     * ( "Red lentil soup, gluten free" ), the diet chip already says it, so it is not shown twice.
-     */
-    public static function title(?string $name): string
-    {
-        return preg_replace('/,\s*(gluten free|low FODMAP)$/i', '', (string) $name);
-    }
-
-    /**
-     * The web path of a recipe's photo, or null when it has none
-     */
-    public static function imageUrl(?string $file): ?string
-    {
-        return $file ? '/assets/media/recipes/' . rawurlencode($file) : null;
+        $flags = self::flagsFor($recipe->diet, self::lines($id));
+        $statement = self::prepare("UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, low_fodmap = :low_fodmap
+                                    WHERE id = :id AND family_id = :family_id");
+        foreach ($flags as $key => $value) {
+            $statement->bindValue(':' . $key, $value);
+        }
+        $statement->bindValue(':id', $id);
+        $statement->bindValue(':family_id', $family_id);
+        $statement->execute();
     }
 
     /**
@@ -144,15 +158,6 @@ class Recipe extends DbModel
             }
         }
         return false;
-    }
-
-    /**
-     * The quoted diet tiers that meet a requirement, for an IN list ( the values are our own constants, never user input )
-     */
-    private static function tiersAtLeast(?string $diet): string
-    {
-        $need = self::DIET_RANK[$diet] ?? 1;
-        return implode(',', array_map(fn($tier) => "'$tier'", array_keys(array_filter(self::DIET_RANK, fn($rank) => $rank >= $need))));
     }
 
     /**

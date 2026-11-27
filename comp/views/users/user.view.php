@@ -13,12 +13,13 @@ use homeadmin\core\Application;
 use homeadmin\core\Dates;
 use homeadmin\core\Tools;
 use homeadmin\models\User;
+use homeadmin\core\Ui;
 
 $this->title = 'User';
 $page_title = 'User';
 include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
 
-$csrf = Application::$app->controller->csrfField();
+$csrf = Ui::csrf();
 $me = (int) Application::$app->user->id === (int) $user->id;
 
 ?>

@@ -1,24 +1,22 @@
 <?php
-
-
 /*------------------------------------------------------------------------------
+* @Author:  Scott Alexander
+* @Email:   scott@pixelated.io
+* @Date:    2026-11-28 01:30:00
+* @File:    /srv/http/pixelated/home.pixelated.io/comp/views/fourofour/fourofour.view.php
+* @Project: home.pixelated.io
 
- * @Author:  Scott Alexander
- * @Email:   scott@pixelated.io
- * @Date:    2021-02-17 09:00:19
- * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/fourofour/fourofour.view.php
- * @Project: home.pixelated.io
- * @Last Modified by:   Scott Alexander
- * @Last Modified time: 2022-01-18 11:49:57
+* Not found.
 
 ------------------------------------------------------------------------------*/
 
-$this->title = '404 - Page Not Found';
+use homeadmin\core\Ui;
+
+$this->title = 'Page not found';
 
 ?>
-<div class="err-page">
-    <div class="code"><?= ( isset($status_code) ) ? $status_code : '404'; ?></div>
+<div class="empty" style="margin:var(--s7) auto;max-width:640px">
     <h1>Page not found</h1>
-    <p class="muted"><?= ( isset($error) ) ? $error : 'That page does not exist, or the record has been deleted.'; ?></p>
-    <a class="btn" href="/">Back to the dashboard</a>
+    <p><?= Ui::e($error ?? 'That page does not exist, or the record has been deleted.'); ?></p>
+    <a class="btn btn-primary" href="/">Back to Today</a>
 </div>

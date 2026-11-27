@@ -3,7 +3,7 @@
   "name": "Chickpea and cucumber salad",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Drain and rinse the chickpeas, then tip into a bowl. Add chopped cucumber, halved cherry tomatoes and finely sliced red onion. Whisk lemon juice with olive oil, salt and pepper, pour over and toss with torn parsley. Eat straight away or pack for later.",
+  "method": "Tip the chickpeas into a sieve, rinse them under cold running water until the water runs clear, then shake them dry and leave them to drain while you chop.\nPeel the red onion, halve it and slice it as thinly as you can. Put the slices in a large bowl, squeeze over half the lemon and leave them for 10 minutes to soften and lose their sharp bite.\nCut the cucumber lengthways into quarters and slice into chunky pieces. Halve the cherry tomatoes and add both to the bowl with the onion.\nStrip the parsley leaves from the stalks and chop them roughly, stalks and all if they are tender, then add the chickpeas and parsley to the bowl.\nWhisk the olive oil with the juice of the rest of the lemon and a good pinch of salt, pour it over the salad and toss everything well with a spoon.\nTaste and add more salt or lemon if it needs it. Leave for 5 minutes so the chickpeas take up the dressing, then serve at room temperature.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -61,13 +61,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 0,
+  "tip": "It keeps well in the fridge for a day; add the parsley just before serving so it stays bright."
  },
  {
   "name": "Rice paper rolls with peanut dip",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soak each rice paper wrapper in warm water for 10 seconds until pliable. Fill with cooked rice noodles, grated carrot, cucumber matchsticks, lettuce and mint, then roll up tightly. Stir peanut butter with tamari, lime juice and a splash of water to make a dipping sauce.",
+  "method": "Cook the rice noodles in a pan of boiling water following the packet time, usually 3 to 4 minutes, until just tender. Drain, rinse under cold water and leave to drain well.\nPeel the carrot and cut it into thin matchsticks. Cut the cucumber into similar matchsticks, discarding the watery seeds if it is a large one, and tear the lettuce into strips. Pick the mint leaves from their stalks.\nMake the dip by stirring the peanut butter with the tamari, the juice of half the lime and a splash of warm water until smooth and pourable. Taste and add more lime if you want it sharper.\nFill a wide shallow dish with warm water. Dip one rice paper wrapper in for about 10 seconds until it is just pliable, then lay it flat on a damp chopping board.\nAlong the lower third of the wrapper, pile a little lettuce, rice noodles, carrot, cucumber and a few mint leaves, leaving a border at each side. Fold the bottom edge up over the filling, fold in the sides, then roll the rice paper up tightly.\nRepeat with the remaining wrappers and filling. Place the finished rice paper rolls apart on a plate so they do not stick together, and cover them with a damp cloth.\nCut the rice paper rolls in half on the diagonal and serve with the peanut dip and the remaining lime cut into wedges.",
   "ingredients": [
    {
     "name": "Rice paper wrappers",
@@ -132,13 +135,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 30,
+  "cook": 5,
+  "tip": "Wet your fingers rather than the board if the wrappers tear, and do not over-soak them, as they keep softening as you fill."
  },
  {
   "name": "Red lentil soup, gluten free",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soften chopped onion and carrot in olive oil for 5 minutes. Stir in cumin and turmeric for 30 seconds, then add the red lentils, gluten-free stock cube dissolved in water and simmer for 20 minutes. Blend until smooth and finish with lemon juice.",
+  "method": "Peel and finely chop the onion and carrot. Put the red lentils in a sieve and rinse them under cold water until it runs mostly clear.\nHeat the olive oil in a large saucepan over a medium heat. Add the onion and carrot with a pinch of salt and cook for 6 to 8 minutes, stirring often, until the onion is soft and translucent.\nStir in the ground cumin and turmeric and cook for 30 seconds until fragrant, taking care they do not catch on the base of the pan.\nAdd the lentils, crumble in the gluten-free stock cube and pour in enough water to cover everything by about 3cm. Bring to the boil, then turn down to a gentle simmer.\nCook uncovered for 20 to 25 minutes, stirring now and then and skimming off any foam, until the lentils have broken down and the carrot is completely soft. Add a splash more water if it gets too thick.\nBlend about half the soup with a stick blender, leaving some texture, or leave it chunky if you prefer. Squeeze in lemon juice a little at a time, then taste and adjust with salt and pepper.\nLadle into bowls and serve hot with a final squeeze of lemon.",
   "ingredients": [
    {
     "name": "Red lentils",
@@ -203,13 +209,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 30,
+  "tip": "The soup thickens as it cools, so loosen it with a splash of water when reheating."
  },
  {
   "name": "Black bean tacos",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Warm the black beans in a pan with cumin, smoked paprika and a splash of water, mashing lightly. Heat the corn tortillas in a dry frying pan for 30 seconds per side. Fill with beans, sliced avocado, shredded lettuce and a squeeze of lime.",
+  "method": "Drain the black beans and rinse them well under cold water. Tip them into a small saucepan with a splash of water.\nAdd the ground cumin, smoked paprika and a good pinch of salt, and warm over a medium heat for 5 to 6 minutes, stirring often.\nMash roughly about a third of the beans against the side of the pan with a fork so the mixture is part creamy, part whole. Add a little water if it looks dry and keep it warm on a low heat.\nHalve the avocado, remove the stone and scoop the flesh into a bowl. Mash it with a fork, squeeze in some lime juice and season with salt.\nFinely shred the lettuce and cut the remaining lime into wedges.\nWarm the corn tortillas one at a time in a dry frying pan over a medium-high heat for about 30 seconds each side, until soft and lightly marked, and stack them in a clean tea towel to keep warm.\nFill each corn tortilla with spiced beans, a spoonful of avocado and a handful of lettuce, and serve straight away with the lime wedges.",
   "ingredients": [
    {
     "name": "Corn tortillas",
@@ -267,13 +276,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 10,
+  "tip": "Corn tortillas crack when cold, so warm them just before filling and keep them wrapped in a cloth."
  },
  {
   "name": "Jacket potato with baked beans, gluten free",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Prick the potato and bake at 200C for 1 hour until the skin is crisp and the middle is soft. Warm the gluten-free baked beans in a small pan. Split the potato, add a knob of vegan butter, spoon over the beans and finish with grated vegan cheese.",
+  "method": "Heat the oven to 200C (180C fan). Scrub the potato well under running water, dry it and prick it all over with a fork.\nRub the skin with olive oil and a generous sprinkle of salt, then place it directly on the oven shelf.\nBake for 60 to 75 minutes, depending on size, until the skin is crisp and the flesh gives easily when squeezed with an oven glove.\nTowards the end, warm the gluten-free baked beans in a small saucepan over a low heat for 5 minutes, stirring now and then, until bubbling gently.\nCut a deep cross in the top of the potato and squeeze the sides to open it up. Add the vegan butter and let it melt into the fluffy flesh.\nSpoon over the hot beans and scatter the vegan cheese on top so it starts to soften. Serve at once.",
   "ingredients": [
    {
     "name": "Potato",
@@ -317,13 +329,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 5,
+  "cook": 75,
+  "tip": "For a quicker potato, microwave it for 8 minutes first, then finish in the oven for 20 minutes to crisp the skin."
  },
  {
   "name": "Hummus and roast veg wrap",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Roast sliced red pepper and courgette with olive oil at 200C for 20 minutes. Spread hummus over the gluten-free wrap and add the roast vegetables and baby spinach. Roll up tightly and cut in half.",
+  "method": "Heat the oven to 220C (200C fan). Deseed the red pepper and cut it into strips about 1.5cm wide. Slice the courgette into half-moons of a similar thickness.\nTip the vegetables onto a large baking tray, drizzle with olive oil, sprinkle with salt and toss with your hands so everything is lightly coated. Spread them out so they are not crowded.\nRoast for 20 to 25 minutes, turning once halfway, until the edges are browned and the pepper is soft.\nWhile the vegetables roast, rinse the baby spinach and shake it dry. Warm the gluten-free wraps briefly in a dry pan or the microwave so they bend without cracking.\nSpread hummus generously down the middle of each warm gluten-free wrap, leaving the edges clear. Scatter over the spinach and top with the hot roast vegetables.\nFold the bottom edge up, fold in both sides and roll the gluten-free wrap up firmly. Cut it in half on the diagonal and serve.",
   "ingredients": [
    {
     "name": "Gluten-free wraps",
@@ -374,13 +389,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 25,
+  "tip": "Roast extra vegetables and keep them in the fridge for cold wraps the next day."
  },
  {
   "name": "Quinoa tabbouleh",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cook the quinoa in water for 12 minutes, drain and cool. Mix with finely chopped parsley, mint, tomato and cucumber. Dress with lemon juice, olive oil, salt and pepper and leave for 10 minutes before serving.",
+  "method": "Rinse the quinoa in a fine sieve under cold running water for a minute to remove its bitter coating, then drain.\nPut the quinoa in a saucepan with enough cold water to cover it by about 2cm and a pinch of salt. Bring to the boil, cover and simmer on a low heat for 12 to 14 minutes until the water is absorbed and the grains show a little white spiral.\nTake the pan off the heat and leave it covered for 5 minutes, then fluff with a fork and spread the quinoa on a plate to cool completely.\nMeanwhile, chop the parsley and mint finely, using the tender stalks of the parsley too. Dice the tomato and cucumber into small, even pieces about 5mm across.\nCombine the cooled quinoa, herbs, tomato and cucumber in a large bowl. Whisk the lemon juice with the olive oil, salt and plenty of black pepper and pour it over.\nToss well, taste and adjust the lemon and salt. Let it sit for 10 minutes before serving so the flavours mingle.",
   "ingredients": [
    {
     "name": "Quinoa",
@@ -445,13 +463,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 15,
+  "tip": "Drain the diced tomato and cucumber on kitchen paper first if you want a less watery salad."
  },
  {
   "name": "Sweetcorn and potato chowder",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soften chopped onion and celery in vegan butter for 5 minutes. Add diced potato, sweetcorn, gluten-free stock cube and water and simmer for 15 minutes. Blend half the soup, stir in soy milk and warm through gently.",
+  "method": "Peel and finely dice the onion. Cut the celery into small pieces and peel the potato, then cut it into 1cm cubes so it cooks evenly.\nMelt the vegan butter in a large saucepan over a medium heat. Add the onion and celery with a pinch of black pepper and cook for 6 to 8 minutes, stirring, until soft but not coloured.\nAdd the potato and stir for a minute to coat it in the buttery vegetables. Crumble in the gluten-free stock cube, pour in enough water to just cover everything and bring to the boil.\nReduce to a simmer, partly cover and cook for 12 to 15 minutes until the potato is tender enough to crush against the side of the pan.\nStir in the sweetcorn and the soy milk. Simmer gently for a further 5 minutes, without letting it boil hard, until the corn is hot and tender.\nMash a few spoonfuls of the potato against the pan to thicken the chowder, or blend a ladleful and stir it back in. Taste, adding black pepper and a little salt if needed.\nServe the chowder in deep bowls while hot, with a little extra black pepper on top.",
   "ingredients": [
    {
     "name": "Onion",
@@ -516,13 +537,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Frozen sweetcorn works perfectly and goes straight into the pan without thawing."
  },
  {
   "name": "Tomato soup with gluten-free toast",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion and garlic in olive oil until soft. Add passata, a gluten-free stock cube dissolved in water and dried oregano, then simmer for 15 minutes and blend smooth. Toast the gluten-free bread and cut into fingers for dipping.",
+  "method": "Peel and finely chop the onion and garlic. Heat the olive oil in a large saucepan over a medium-low heat.\nAdd the onion and cook gently for 8 minutes, stirring now and then, until completely soft and sweet. Add the garlic for the last minute so it does not burn.\nStir in the dried oregano, then pour in the passata. Crumble in the gluten-free stock cube and add water, stirring until the cube has dissolved.\nBring to the boil, then turn down and simmer for 15 minutes, stirring occasionally, until slightly reduced and deeper in colour.\nBlend the soup until smooth with a stick blender. Taste and season with salt and black pepper, adding a splash of water if it is thicker than you like.\nToast the gluten-free bread until golden and crisp, then cut it into fingers or triangles.\nLadle the hot soup into bowls and serve with the toast alongside for dipping.",
   "ingredients": [
    {
     "name": "Onion",
@@ -580,13 +604,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 25,
+  "tip": "A pinch of sugar rescues a soup made with sharp passata."
  },
  {
   "name": "Avocado and tomato on gluten-free toast",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Toast the gluten-free bread until crisp. Mash the avocado with lemon juice, salt and chilli flakes and spread thickly on the toast. Top with sliced tomato and a drizzle of olive oil.",
+  "method": "Slice the tomato thinly, lay the slices on kitchen paper and sprinkle lightly with salt. Leave for 5 minutes to draw out some of the water.\nHalve the avocado, remove the stone and scoop the flesh into a bowl. Mash with a fork to a chunky texture and squeeze in some lemon juice to keep it green and bright.\nSeason the avocado with salt and a little chilli flakes, tasting as you go.\nToast the gluten-free bread until deep golden and crisp, since gluten-free slices can be soft in the middle if under-toasted.\nDrizzle each hot slice with a little olive oil, then spread the avocado over generously.\nLay the tomato slices on top, finish with a pinch of salt, a drizzle of olive oil and a scatter of chilli flakes, and serve at once.",
   "ingredients": [
    {
     "name": "Gluten-free bread",
@@ -637,13 +664,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 5,
+  "tip": "Keep the avocado stone in the bowl of leftovers to slow browning, and press cling film onto its surface."
  },
  {
   "name": "Sesame tofu rice bowl",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cube the tofu and fry in vegetable oil until golden on all sides. Toss with tamari and sesame seeds for the last minute. Serve over cooked brown rice with sliced cucumber, grated carrot and edamame.",
+  "method": "Drain the firm tofu, press it between clean tea towels with something heavy on top for 10 minutes to squeeze out the water.\nRinse the brown rice under cold water, then simmer it in plenty of salted water for 25 to 30 minutes until tender with a slight chew. Drain well and keep covered.\nCut the pressed tofu into 2cm cubes and toss with half the tamari. Peel the carrot and grate it; slice the cucumber into half-moons.\nHeat the vegetable oil in a large non-stick frying pan over a medium-high heat. Add the tofu in a single layer and fry for 8 to 10 minutes, turning occasionally, until golden on most sides.\nPour in the rest of the tamari and scatter over the sesame seeds. Toss for a minute until the tofu is glazed and the seeds smell toasted.\nCook the frozen edamame in boiling water for 3 minutes, then drain.\nDivide the rice between bowls and top with the tofu, edamame, carrot and cucumber, spooning over any sticky pan juices.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -701,13 +731,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Pressing the tofu properly is what gets it crisp, so do not skip it."
  },
  {
   "name": "Cold rice noodle salad with tamari dressing",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cook the rice noodles as the packet says, rinse under cold water and drain well. Whisk tamari, rice vinegar and sesame oil together. Toss the noodles with grated carrot, cucumber, spring onion and the dressing, then scatter with sesame seeds.",
+  "method": "Cook the rice noodles in boiling water for the time on the packet, usually 3 to 5 minutes, until tender but not mushy. Drain and rinse under cold water until completely cool, then drain again thoroughly.\nMake the dressing in a small bowl by whisking the tamari with the rice vinegar and sesame oil until combined. Taste and adjust, adding a drop more vinegar if you want it sharper.\nPeel the carrot and cut it into fine matchsticks or ribbons. Slice the cucumber into thin half-moons and the spring onion into thin rounds on the diagonal.\nToast the sesame seeds in a dry frying pan over a medium heat for 2 minutes, shaking the pan, until golden and fragrant, then tip them out to cool.\nCut through the cooled rice noodles a couple of times with scissors so they are easier to eat, then put them in a large bowl with the carrot, cucumber and most of the spring onion.\nPour over the dressing and toss well with tongs until every strand is coated. Serve scattered with the sesame seeds and the remaining spring onion.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -765,13 +798,16 @@
     "aisle": "Spices & oils",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 5,
+  "tip": "If the noodles clump while waiting, toss them with a drop more sesame oil to loosen them."
  },
  {
   "name": "Smashed chickpea sandwich",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Mash the chickpeas roughly with a fork. Stir in vegan filling of soy yoghurt, Dijon mustard, finely chopped celery and a squeeze of lemon. Pile onto gluten-free bread with lettuce and press together.",
+  "method": "Drain the chickpeas, rinse them under cold water and shake off the excess. Finely chop the celery into small pieces about 3mm across for crunch.\nTip the chickpeas into a large bowl and mash them with a fork or potato masher until about half are broken up and the rest are still whole.\nStir in the soy yoghurt and Dijon mustard until the mixture holds together, then add the celery and a good squeeze of lemon juice.\nSeason generously with black pepper, then taste and add more lemon or mustard until it is bright and tangy.\nToast the gluten-free bread lightly so it holds up to the filling, and wash and dry the lettuce leaves.\nLay the lettuce on half the slices, pile the smashed chickpea mixture on top and close with the remaining gluten-free bread. Press down gently and cut in half to serve.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -829,13 +865,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 0,
+  "tip": "The filling keeps in the fridge for two days and is good spooned into a jacket potato."
  },
  {
   "name": "Vietnamese-style rice noodle bowl",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cook the rice noodles, rinse and drain. Fry cubed tofu in vegetable oil with tamari until golden. Arrange the noodles in a bowl with beansprouts, grated carrot, mint and coriander, top with the tofu and dress with lime juice.",
+  "method": "Drain the firm tofu, pat it dry and press it under a heavy plate for 10 minutes. Cut it into 2cm cubes and toss with half the tamari and a squeeze of lime.\nHeat the vegetable oil in a non-stick frying pan over a medium-high heat. Fry the tofu for 8 to 10 minutes, turning, until golden and crisp on the edges, then remove from the heat.\nCook the rice noodles in boiling water for 3 to 4 minutes or as the packet says, until just tender. Drain, rinse under cold water and drain again.\nPeel the carrot and cut it into thin matchsticks. Pick the mint and coriander leaves from their stalks and roughly tear them.\nMake the dressing by mixing the remaining tamari with the juice of the rest of the lime and a splash of water, tasting until it is balanced between salty and sharp.\nDivide the rice noodles between bowls and arrange the tofu, carrot, beansprouts, mint and coriander on top in separate piles.\nSpoon the dressing over and serve at once, with extra lime wedges if you like.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -900,13 +939,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 15,
+  "tip": "Put the dressing on the table rather than pouring it over so everyone can add as much as they want."
  },
  {
   "name": "Mexican rice and bean bowl",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cook the basmati rice and stir through lime juice and chopped coriander. Warm the kidney beans with sweetcorn and cumin. Serve the rice topped with the beans, diced avocado and chopped tomato.",
+  "method": "Rinse the basmati rice in a sieve under cold water until it runs clear, swirling it with your fingers, then drain.\nPut the rice in a saucepan with a pinch of salt, the ground cumin and enough cold water to cover it by 1cm. Bring to the boil, stir once, then cover tightly and cook on the lowest heat for 10 minutes.\nTurn off the heat and leave the pan covered for 10 minutes so the rice finishes steaming, then fluff with a fork.\nDrain and rinse the kidney beans and warm them through in a small pan with the sweetcorn for 4 to 5 minutes, adding a splash of water if they stick.\nDice the tomato, halve and stone the avocado and cut the flesh into chunks. Chop the coriander leaves and stalks.\nSqueeze lime juice over the tomato and avocado with a pinch of salt, and stir in half the coriander.\nSpoon the rice into bowls, top with the beans and sweetcorn, then the tomato and avocado, and finish with the remaining coriander and lime wedges.",
   "ingredients": [
    {
     "name": "Basmati rice",
@@ -964,13 +1006,16 @@
     "aisle": "Fruit & veg",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 20,
+  "tip": "Squeezing lime over the avocado stops it browning if you are packing this for a lunchbox."
  },
  {
   "name": "Baked chickpea falafel with salad",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Mash the chickpeas with chickpea flour, ground cumin, ground coriander, garlic and parsley to a firm mix. Shape into small patties and bake at 200C for 25 minutes, turning once. Serve with salad leaves, cucumber and a spoonful of soy yoghurt.",
+  "method": "Heat the oven to 200C (180C fan) and line a baking tray with baking paper. Drain the chickpeas, rinse them and pat very dry with a clean tea towel.\nPeel the garlic and chop the parsley, stalks included. Put the chickpeas, garlic, parsley, ground cumin, ground coriander and a pinch of salt in a food processor.\nPulse in short bursts until the mixture is coarse and crumbly but holds when squeezed, not a smooth paste. Add the chickpea flour and pulse once or twice more, adding a spoonful of water only if it is too dry to shape.\nWith wet hands, shape the mixture into small patties or balls about the size of a walnut and place them on the tray, then brush or spray lightly with oil.\nBake for 25 minutes, turning them over after 15 minutes, until golden brown and crisp outside.\nWhile they bake, wash the mixed salad leaves and slice the cucumber. Season the soy yoghurt with a pinch of salt to make a cooling dip.\nServe the warm falafel on the salad leaves and cucumber with the soy yoghurt on the side.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -1035,13 +1080,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 25,
+  "tip": "Chill the shaped falafel for 15 minutes before baking if the mixture feels soft."
  },
  {
   "name": "Sweet potato and black bean jacket",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Bake the sweet potato at 200C for 50 minutes until soft. Warm the black beans with smoked paprika and cumin. Split the potato, fill with beans and top with avocado and coriander.",
+  "method": "Heat the oven to 200C (180C fan). Scrub the sweet potato, prick it several times with a fork and rub with a little oil and salt.\nBake the sweet potato directly on the oven shelf for 45 to 60 minutes, until the skin is wrinkled and a knife slides into the middle without resistance.\nTen minutes before it is ready, drain and rinse the black beans and tip them into a small saucepan with the smoked paprika, ground cumin, a pinch of salt and a splash of water.\nSimmer the beans on a medium heat for 8 minutes, mashing a few against the pan to thicken the juices.\nHalve and stone the avocado, scoop out the flesh and mash it with lime juice and a pinch of salt. Chop the coriander.\nSplit the sweet potato open lengthways and fluff the flesh with a fork. Spoon the beans over, top with the avocado and finish with coriander and a squeeze of lime.",
   "ingredients": [
    {
     "name": "Sweet potato",
@@ -1099,13 +1147,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 60,
+  "tip": "Bake a few extra sweet potatoes and reheat them for a quick meal later in the week."
  },
  {
   "name": "Pea and mint soup, gluten free",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soften chopped leek in olive oil for 5 minutes. Add frozen peas, a gluten-free stock cube and water and simmer for 8 minutes. Add the mint, blend until smooth and season with pepper.",
+  "method": "Trim the leek, slit it lengthways and rinse away any grit between the layers, then slice it thinly.\nHeat the olive oil in a large saucepan over a medium-low heat and cook the leek for 6 to 8 minutes, stirring often, until completely soft without browning.\nDissolve the gluten-free stock cube in a jug of just-boiled water, pour it into the pan and bring back to a simmer.\nAdd the frozen peas straight from the freezer and simmer for 3 to 4 minutes only, until they are tender but still bright green.\nStrip the mint leaves from their stalks and add most of them to the pan, then blend the soup with a stick blender until very smooth.\nSeason with black pepper and taste before adding salt, since the stock is already salty. Serve hot, topped with the remaining mint and a swirl of olive oil.",
   "ingredients": [
    {
     "name": "Leek",
@@ -1156,13 +1207,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 20,
+  "tip": "Overcooking turns the peas a dull khaki, so keep the simmer short to hold the colour."
  },
  {
   "name": "Carrot and coriander soup, gluten free",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soften chopped onion in olive oil, then add sliced carrots, ground coriander and a gluten-free stock cube dissolved in water. Simmer for 20 minutes until the carrots are tender. Add fresh coriander, blend smooth and season.",
+  "method": "Peel the carrots and slice them into rounds about 1cm thick. Peel and roughly chop the onion.\nHeat the olive oil in a large saucepan over a medium heat and cook the onion for 5 minutes until soft. Add the ground coriander and stir for 30 seconds until it smells fragrant.\nAdd the carrots and stir to coat, then crumble in the gluten-free stock cube and pour in enough water to cover the carrots by 2cm.\nBring to the boil, then reduce to a simmer with the lid slightly ajar and cook for 20 to 25 minutes, until the carrots are very tender when pierced.\nChop the fresh coriander, stalks and leaves, and stir most of it into the soup.\nBlend until smooth with a stick blender, loosening with a little hot water if it is too thick. Season with black pepper and taste for salt.\nServe hot, scattered with the remaining coriander and a drizzle of olive oil.",
   "ingredients": [
    {
     "name": "Carrot",
@@ -1220,13 +1274,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "The soup freezes well for up to three months, so cook a big batch."
  },
  {
   "name": "Chickpea flour pancakes with spinach",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Whisk chickpea flour with water, turmeric and salt into a thin batter and rest for 10 minutes. Fry ladlefuls in oil for 2 minutes each side until golden. Fill with wilted baby spinach and sliced tomato.",
+  "method": "Sift the chickpea flour into a bowl, then whisk in the turmeric, a good pinch of salt and enough water to make a smooth batter a smooth, pourable consistency. Leave it to rest for 10 minutes.\nMeanwhile, wash the baby spinach and dice the tomato into small pieces.\nHeat a non-stick frying pan over a medium heat until hot and brush it lightly with vegetable oil.\nPour in a ladleful of batter and tilt the pan to spread it thinly. Cook for 2 to 3 minutes until the surface looks set and the edges lift, then flip and cook the other side for 1 to 2 minutes.\nScatter a handful of spinach and some tomato over one half while the pancake is still in the pan, so the spinach wilts in the heat.\nFold the pancake over, slide it onto a plate and keep warm while you repeat with the remaining batter, oiling the pan each time. Serve hot.",
   "ingredients": [
    {
     "name": "Chickpea flour",
@@ -1277,13 +1334,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 20,
+  "tip": "Resting the batter lets the flour absorb the water, which stops the pancakes tasting raw and tearing."
  },
  {
   "name": "Edamame fried rice",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Heat vegetable oil in a wok and fry diced carrot and spring onion for 3 minutes. Add cooked cold basmati rice and edamame and stir-fry for 4 minutes. Season with tamari and a few drops of sesame oil.",
+  "method": "Cook the basmati rice a day ahead if you can, or earlier in the day: rinse it, simmer in salted water for 10 to 12 minutes, drain, spread on a tray and cool completely. Cold, dry rice fries far better than fresh.\nDefrost the frozen edamame in a bowl of hot water for 2 minutes, then drain. Peel the carrot and dice it very small; slice the spring onion, keeping the white and green parts separate.\nHeat the vegetable oil in a large frying pan or wok over a high heat until it shimmers. Add the carrot and the white parts of the spring onion and stir-fry for 2 minutes.\nAdd the cold rice, breaking up any clumps with the back of a spoon, and stir-fry for 4 to 5 minutes until hot through and some grains start to turn crisp.\nStir in the edamame and cook for 2 minutes more, then pour the tamari around the edge of the pan so it sizzles, and toss to coat every grain.\nTake the pan off the heat, drizzle over the sesame oil and stir through the green spring onion. Taste and add a splash more tamari if needed, then serve hot.",
   "ingredients": [
    {
     "name": "Basmati rice",
@@ -1334,13 +1394,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 15,
+  "tip": "Cook the rice with a little less water than usual, as slightly firm grains stay separate in the pan."
  },
  {
   "name": "Greek-style salad with marinated tofu",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cube the tofu and marinate in olive oil, lemon juice, dried oregano and salt for 15 minutes. Chop cucumber, tomatoes and red onion and add black olives. Toss with the tofu and its marinade.",
+  "method": "Drain the firm tofu, pat it dry and press it under a heavy plate for 10 minutes, then cut it into 2cm cubes.\nWhisk the juice of the lemon with the dried oregano, plenty of black pepper, a pinch of salt and half the olive oil. Add the tofu cubes, stir gently to coat and leave to marinate for at least 15 minutes.\nPeel the red onion, halve it and slice it into thin half-moons. Cut the cucumber into thick half-moons and the tomatoes into chunky wedges.\nPut the cucumber, tomatoes, red onion and black olives in a large bowl and season with salt.\nAdd the marinated tofu with all its dressing and the remaining olive oil, and toss gently so the tofu does not break up.\nTaste, adjusting with salt and lemon, and serve with a little more oregano crumbled over the top.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -1405,13 +1468,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 0,
+  "tip": "Marinate the tofu overnight in the fridge for more flavour."
  },
  {
   "name": "Butternut squash soup, gluten free",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Roast cubed butternut squash with olive oil at 200C for 30 minutes. Simmer with chopped onion, a gluten-free stock cube and water for 10 minutes. Blend with a splash of coconut milk until silky.",
+  "method": "Peel the butternut squash with a sharp peeler, cut it in half and scoop out the seeds with a spoon. Cut the flesh into 2cm chunks. Peel and roughly chop the onion.\nHeat the olive oil in a large saucepan over a medium heat and cook the onion for 5 minutes until soft. Add the squash and cook for another 5 minutes, stirring, to colour it slightly.\nCrumble in the gluten-free stock cube and add enough water to just cover the squash. Bring to the boil, then simmer with the lid half on for 20 to 25 minutes until the squash is very soft.\nPour in most of the coconut milk and blend the soup with a stick blender until completely smooth and velvety. Add a little hot water if it needs thinning.\nSeason with plenty of black pepper and a little salt if needed, and heat through for 2 minutes without boiling.\nServe in warm bowls with a swirl of the remaining coconut milk on top.",
   "ingredients": [
    {
     "name": "Butternut squash",
@@ -1462,13 +1528,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Roasting the squash at 200C for 30 minutes first gives a deeper, sweeter flavour."
  },
  {
   "name": "Mushroom and vegan cheese quesadilla",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Fry sliced mushrooms in olive oil with garlic until golden. Layer on a corn tortilla with grated vegan cheese and fold in half. Fry in a dry pan for 2 minutes each side until crisp and melted.",
+  "method": "Wipe the mushrooms clean with a damp cloth and slice them 5mm thick. Peel and finely chop or crush the garlic.\nHeat half the olive oil in a large frying pan over a high heat. Add the mushrooms in a single layer, working in batches if needed, and cook for 5 to 6 minutes without stirring too much until golden and their liquid has evaporated.\nAdd the garlic and plenty of black pepper and cook for 1 minute until fragrant, then tip the mushrooms into a bowl and wipe out the pan.\nLay a corn tortilla on a board, scatter vegan cheese over half of it, add a layer of mushrooms and a little more vegan cheese, then fold the corn tortilla over to form a half-moon.\nHeat a little of the remaining oil in the pan over a medium heat and cook the quesadilla for 2 to 3 minutes each side, pressing down gently, until crisp and golden and the vegan cheese has melted.\nRepeat with the remaining corn tortillas and filling, then cut each into wedges and serve hot.",
   "ingredients": [
    {
     "name": "Corn tortillas",
@@ -1512,13 +1581,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 20,
+  "tip": "Warm corn tortillas briefly before folding to stop them cracking."
  },
  {
   "name": "Kale and white bean soup",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Soften chopped onion, carrot and garlic in olive oil. Add cannellini beans, shredded kale, a gluten-free stock cube and water and simmer for 15 minutes. Mash a few beans against the pot to thicken and season with pepper.",
+  "method": "Peel and finely dice the onion and carrot, and peel and slice the garlic. Strip the kale leaves from their tough stalks and tear them into bite-size pieces.\nHeat the olive oil in a large saucepan over a medium heat. Cook the onion and carrot for 8 minutes, stirring, until soft, adding the garlic for the final minute.\nDrain and rinse the cannellini beans and add them to the pan. Crumble in the gluten-free stock cube and pour in enough water to cover everything generously.\nBring to the boil, then simmer for 15 minutes. Use a fork to mash about a quarter of the beans against the side of the pan to thicken the broth.\nAdd the kale and push it under the liquid, then simmer for 8 to 10 minutes until it is tender and dark green.\nSeason with black pepper, taste for salt and serve hot in deep bowls with a drizzle of olive oil.",
   "ingredients": [
    {
     "name": "Cannellini beans",
@@ -1583,13 +1655,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Add a little hot water when reheating, as the beans keep absorbing liquid overnight."
  },
  {
   "name": "Beetroot and lentil salad",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Drain the green lentils and mix with sliced cooked beetroot and baby spinach. Whisk balsamic vinegar, olive oil and Dijon mustard and toss through. Top with pumpkin seeds.",
+  "method": "Rinse the green lentils and put them in a saucepan with plenty of cold water. Bring to the boil, then simmer for 20 to 25 minutes until tender but still holding their shape. Do not add salt until the end.\nDrain the lentils well, tip them into a large bowl and leave them to cool for about 10 minutes.\nMake the dressing by whisking the balsamic vinegar with the Dijon mustard, the olive oil and a pinch of salt until it emulsifies. Pour it over the warm lentils, which absorb flavour best while warm, and stir.\nCut the cooked beetroot into bite-size wedges and add it to the lentils, stirring gently so it does not stain everything pink.\nToast the pumpkin seeds in a dry pan over a medium heat for 2 to 3 minutes until they puff and pop.\nFold the baby spinach through the lentils just before serving, then top with the toasted pumpkin seeds.",
   "ingredients": [
    {
     "name": "Green lentils",
@@ -1640,13 +1715,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 25,
+  "tip": "Tinned or pouch lentils save 20 minutes; drain and rinse them and dress them as above."
  },
  {
   "name": "Gluten-free pasta salad with olives",
   "meal": "lunch",
   "diet": "vegan_gf",
-  "method": "Cook the gluten-free pasta until just tender, drain and rinse under cold water. Toss with halved cherry tomatoes, black olives, cucumber and torn basil. Dress with olive oil, red cider vinegar-style balsamic vinegar and pepper.",
+  "method": "Bring a large pan of well-salted water to a rolling boil. Add the gluten-free pasta and cook for a minute less than the packet says, stirring in the first minute to stop it sticking.\nDrain the gluten-free pasta and rinse briefly under cold water to stop it cooking and remove surface starch. Shake well and leave to drain and cool.\nHalve the cherry tomatoes, slice the black olives into rings and cut the cucumber into small chunks.\nWhisk the olive oil with the balsamic vinegar, a pinch of salt and plenty of black pepper in a large bowl.\nAdd the cooled gluten-free pasta, tomatoes, olives and cucumber to the dressing and toss well to coat.\nTear the basil leaves over the top, toss once more and taste for seasoning. Serve at room temperature.",
   "ingredients": [
    {
     "name": "Gluten-free pasta",
@@ -1704,13 +1782,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 12,
+  "tip": "Gluten-free pasta firms up in the fridge, so stir in a little extra olive oil before serving leftovers."
  },
  {
   "name": "Chana masala, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion in vegetable oil for 8 minutes, then add garlic, ginger, cumin, ground coriander and garam masala. Stir in chopped tomatoes and chickpeas and simmer for 20 minutes. Serve with basmati rice and fresh coriander.",
+  "method": "Peel and finely chop the onion. Peel the garlic and ginger and grate or crush them to a paste. Drain the chickpeas and rinse them well under cold water.\nRinse the basmati rice in a sieve until the water runs clear and leave it to drain until the curry is under way.\nHeat the vegetable oil in a large deep pan over a medium heat. Cook the onion for 8 to 10 minutes, stirring often, until deep golden brown, since this builds the flavour of the whole dish.\nAdd the garlic and ginger and stir for 1 minute, then the ground cumin and ground coriander and stir for 30 seconds until fragrant.\nPour in the chopped tomatoes and simmer for 8 to 10 minutes, stirring and crushing the tomatoes, until the sauce is thick and the oil starts to separate at the edges.\nStir in the chickpeas and a splash of water, then simmer for 10 minutes so they take on the flavour. Mash a few against the pan to thicken the sauce, and season with salt.\nMeanwhile, cook the rice in salted water for 10 to 12 minutes, drain and leave to steam dry for 5 minutes. Stir the garam masala into the curry at the end, taste, and serve over the rice.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -1782,13 +1863,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Garam masala goes in last because its aroma fades with long cooking."
  },
  {
   "name": "Red lentil dal",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion, garlic and ginger in vegetable oil until soft, then stir in turmeric and cumin seeds. Add red lentils and water and simmer for 20 minutes until thick and creamy. Serve over basmati rice with lemon juice squeezed on top.",
+  "method": "Rinse the red lentils in a sieve under cold water, swirling until the water runs nearly clear. Peel and finely chop the onion, garlic and ginger.\nPut the lentils in a saucepan with the turmeric and enough water to cover by 3cm. Bring to the boil, skim off any foam, then simmer for 15 to 20 minutes, stirring occasionally, until they have collapsed into a thick purée.\nMeanwhile, rinse the basmati rice, then cook it in a covered pan of salted water for 10 to 12 minutes until tender, drain and let it steam dry for 5 minutes.\nHeat the vegetable oil in a small frying pan over a medium heat. Add the cumin seeds and let them sizzle for 20 to 30 seconds until they darken slightly and smell toasty.\nAdd the onion to the seeds and cook for 6 to 8 minutes until golden, then add the garlic and ginger and cook for 1 minute more.\nStir the fried onion mixture into the lentils with a good pinch of salt. Add water if it is too thick, as it should be like a loose purée.\nSqueeze in lemon juice, taste and adjust the salt, and serve the dal spooned over the rice.",
   "ingredients": [
    {
     "name": "Red lentils",
@@ -1860,13 +1944,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 30,
+  "tip": "The dal thickens on standing, so thin it with hot water when reheating."
  },
  {
   "name": "Thai-style coconut vegetable curry",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, garlic, ginger and red chilli in oil for 5 minutes. Add sliced red pepper, broccoli and coconut milk and simmer for 12 minutes. Finish with tamari and lime juice and serve with brown rice.",
+  "method": "Rinse the brown rice, put it in a pan with plenty of salted water and simmer for 25 to 30 minutes until tender, then drain and leave it covered to steam.\nPeel and slice the onion. Peel and grate the ginger, crush the garlic, and finely slice the red chilli, removing the seeds if you want less heat. Deseed the red pepper and cut it into strips and cut the broccoli into small florets.\nHeat the vegetable oil in a large pan over a medium heat. Fry the onion for 5 minutes until soft, then add the garlic, ginger and chilli and stir for 1 minute until fragrant.\nShake the tin of coconut milk and pour it in, then add the tamari. Bring to a gentle simmer and cook for 5 minutes so the flavours blend.\nAdd the red pepper and broccoli stalks and simmer for 5 minutes, then add the broccoli florets and cook for 5 to 7 minutes more, until all the vegetables are tender but still bright.\nSqueeze in the juice of the lime, taste, and add a splash more tamari or lime until it is balanced between salty and sharp. Spoon the curry over the rice and serve.",
   "ingredients": [
    {
     "name": "Coconut milk",
@@ -1945,13 +2032,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Keep the curry at a gentle simmer, as boiling hard can make the coconut milk split."
  },
  {
   "name": "Tofu and vegetable stir-fry, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Cube the tofu and fry in vegetable oil until golden, then set aside. Stir-fry broccoli, carrot, pak choi and garlic for 4 minutes. Return the tofu with tamari and a little maple syrup and serve over brown rice.",
+  "method": "Rinse the brown rice and simmer it in salted water for 25 to 30 minutes until tender. Drain, cover and keep warm.\nDrain the firm tofu, press it between kitchen paper under a heavy plate for 10 minutes, then cut into 2cm cubes.\nMix the tamari with the maple syrup and a splash of water in a small bowl to make the sauce. Peel and crush the garlic, cut the broccoli into small florets, slice the carrot into thin half-moons and separate and chop the pak choi.\nHeat half the vegetable oil in a large frying pan or wok over a high heat. Fry the tofu for 6 to 8 minutes, turning, until golden on most sides, then lift it onto a plate.\nAdd the rest of the oil and stir-fry the carrot and broccoli for 3 to 4 minutes, then add the pak choi stems and garlic for 1 minute and the pak choi leaves for 30 seconds.\nReturn the tofu to the pan, pour in the sauce and toss for 1 to 2 minutes until it bubbles and glazes everything. Serve at once over the rice.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -2016,13 +2106,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 35,
+  "tip": "Keep the heat high and the pan uncrowded so the vegetables sear rather than steam."
  },
  {
   "name": "Lentil bolognese with gluten-free spaghetti",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, carrot, celery and garlic in olive oil for 8 minutes. Add green lentils, chopped tomatoes, tomato puree, dried oregano and water and simmer for 25 minutes. Cook the gluten-free spaghetti and serve topped with the sauce.",
+  "method": "Peel the onion, carrot and garlic, trim the celery, and chop the onion, carrot and celery into very small dice, about 4mm, so they melt into the sauce. Crush the garlic.\nRinse the green lentils. Heat the olive oil in a large saucepan over a medium heat and cook the onion, carrot and celery for 10 minutes, stirring, until soft and lightly golden.\nAdd the garlic and tomato puree and stir for 2 minutes until the puree darkens slightly, then add the dried oregano.\nTip in the lentils, the chopped tomatoes and a tin's worth of water. Bring to the boil, then simmer gently, partly covered, for 30 to 35 minutes, stirring now and then and adding water if it dries out, until the lentils are soft and the sauce is thick.\nSeason with salt and black pepper and taste, as lentils need generous seasoning.\nTen minutes before serving, cook the gluten-free spaghetti in a large pan of well-salted boiling water for a minute less than the packet says, stirring often. Drain, reserving a cupful of cooking water.\nToss the gluten-free spaghetti with the sauce, loosening it with a splash of the reserved water, and serve.",
   "ingredients": [
    {
     "name": "Gluten-free spaghetti",
@@ -2094,13 +2187,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 50,
+  "tip": "Gluten-free spaghetti breaks easily, so stir gently and serve it immediately."
  },
  {
   "name": "Mushroom risotto, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion and garlic in olive oil, then add sliced mushrooms and cook until golden. Stir in the risotto rice and add hot gluten-free stock a ladle at a time for about 20 minutes. Finish with vegan butter, parsley and pepper.",
+  "method": "Dissolve the gluten-free stock cube in a saucepan of hot water and keep it at a bare simmer on the back of the hob. Peel and finely chop the onion and garlic. Wipe the mushrooms and slice them.\nHeat half the olive oil in a wide pan over a high heat and fry the mushrooms in batches for 4 to 5 minutes until deep golden, then tip them out onto a plate and season with black pepper.\nTurn the heat to medium, add the remaining oil and half the vegan butter, and cook the onion for 6 to 8 minutes until soft and translucent. Add the garlic for the last minute.\nStir in the risotto rice and cook for 2 minutes until the grains turn glossy and slightly translucent at the edges.\nAdd a ladleful of hot stock and stir until absorbed, then keep adding stock a ladleful at a time, stirring often, for 18 to 20 minutes until the rice is creamy and tender with a slight bite.\nStir in the mushrooms and heat through. Take the pan off the heat and beat in the rest of the vegan butter, then cover and rest for 2 minutes.\nChop the parsley, stir most of it in, taste for seasoning and serve in warm bowls with the rest on top.",
   "ingredients": [
    {
     "name": "Risotto rice",
@@ -2172,13 +2268,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "The risotto should flow slowly across the plate; loosen with a splash of hot stock if it sets."
  },
  {
   "name": "Polenta with roast vegetables",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Roast chunks of courgette, red pepper and red onion with olive oil at 200C for 25 minutes. Whisk polenta into boiling salted water and stir for 5 minutes until thick, then beat in vegan butter. Serve the vegetables on top with basil.",
+  "method": "Heat the oven to 220C (200C fan). Cut the courgette and red pepper into 3cm chunks and the red onion into wedges.\nSpread the vegetables on a baking tray, drizzle with olive oil, season with salt and toss. Roast for 25 to 30 minutes, turning once, until soft and charred at the edges.\nAbout 10 minutes before the vegetables are ready, bring water and a pinch of salt to the boil in a deep saucepan.\nPour the polenta into the boiling water in a thin steady stream, whisking constantly to avoid lumps. Turn the heat right down.\nCook for the time on the packet, stirring with a wooden spoon every minute or so, until it is thick and creamy and pulls away from the pan. Add a splash of hot water if it gets too stiff.\nBeat in the vegan butter and taste, adding salt if needed.\nSpoon the soft polenta into bowls, top with the roast vegetables and tear the basil leaves over the top.",
   "ingredients": [
    {
     "name": "Polenta",
@@ -2243,13 +2342,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Leftover polenta sets firm and can be sliced and fried in olive oil the next day."
  },
  {
   "name": "West African peanut stew, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, garlic and ginger in oil, then add diced sweet potato, chopped tomatoes and a gluten-free stock cube in water. Stir in peanut butter and simmer for 20 minutes. Add spinach to wilt and serve with basmati rice.",
+  "method": "Peel the sweet potato and cut it into 2cm cubes. Peel and chop the onion, garlic and ginger finely. Rinse the basmati rice until the water runs clear.\nHeat the vegetable oil in a large pot over a medium heat. Cook the onion for 6 minutes until soft, then add the garlic and ginger and cook for 1 minute.\nAdd the chopped tomatoes and the sweet potato. Dissolve the gluten-free stock cube in hot water and pour it in to just cover the vegetables.\nBring to the boil, then simmer for 15 minutes until the sweet potato is nearly tender.\nPut the peanut butter in a bowl, stir in a ladleful of the hot liquid until smooth, then stir it back into the pot. Simmer for 10 minutes more, stirring often so it does not catch, until thick and glossy.\nMeanwhile, cook the rice in a covered pan of salted water for 10 to 12 minutes and let it steam dry for 5 minutes.\nStir the baby spinach into the stew until wilted, taste for seasoning and serve over the rice.",
   "ingredients": [
    {
     "name": "Sweet potato",
@@ -2328,13 +2430,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Loosening the peanut butter in a little hot liquid first prevents it clumping in the stew."
  },
  {
   "name": "Jollof rice with fried plantain",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Blend passata with red pepper and onion and cook it down in oil with tomato puree and smoked paprika. Add basmati rice and a gluten-free stock cube in water, cover and cook on low for 20 minutes. Fry sliced plantain until golden and serve on the side.",
+  "method": "Deseed the red pepper and roughly chop it with the onion. Rinse the basmati rice in a sieve several times until the water runs clear and drain it well.\nBlend the red pepper, half the onion and the passata until smooth. Finely chop the remaining onion.\nHeat half the vegetable oil in a wide heavy pan over a medium heat. Fry the chopped onion for 5 minutes, add the tomato puree and smoked paprika and fry for 3 minutes, stirring, until the paste darkens.\nPour in the blended mixture and cook for 10 to 12 minutes, stirring now and then, until it has reduced and thickened and the oil rises to the top.\nDissolve the gluten-free stock cube in hot water and add it with the rice. Stir once, cover tightly with foil and the lid, and cook on the lowest heat for 25 minutes, then rest off the heat for 5 minutes before fluffing with a fork.\nMeanwhile, peel the plantain and slice it into thick diagonal pieces. Heat the remaining oil in a frying pan and fry the slices for 2 to 3 minutes each side until deep golden and caramelised at the edges.\nServe the rice with the hot fried plantain on the side.",
   "ingredients": [
    {
     "name": "Basmati rice",
@@ -2406,13 +2511,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 45,
+  "tip": "Use a ripe plantain with a mostly black skin for the sweetest, stickiest slices."
  },
  {
   "name": "Jerk chickpeas with rice",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion and garlic in oil, add jerk seasoning and cook for a minute. Stir in chickpeas, chopped tomatoes and a splash of water and simmer for 15 minutes. Serve over basmati rice with lime wedges.",
+  "method": "Rinse the basmati rice until the water runs clear and set it aside. Drain the chickpeas and rinse them under cold water. Peel and finely chop the onion and garlic.\nHeat the vegetable oil in a large frying pan over a medium heat. Cook the onion for 6 minutes until soft, then add the garlic and jerk seasoning and stir for 1 minute until fragrant.\nAdd the chickpeas and stir to coat them in the spices, then pour in the chopped tomatoes with a splash of water.\nSimmer for 15 to 20 minutes, stirring now and then and crushing a few chickpeas, until the sauce is thick and sticky and clings to the chickpeas.\nMeanwhile, cook the rice in salted water in a covered pan for 10 to 12 minutes, drain and leave to steam for 5 minutes.\nTaste the chickpeas and add salt if needed, then squeeze in some lime juice. Serve over the rice with lime wedges.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -2470,13 +2578,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Check the jerk seasoning label is gluten free, as some blends contain wheat."
  },
  {
   "name": "Caribbean coconut rice and beans",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion, garlic and thyme in oil for 5 minutes. Add brown rice, kidney beans, coconut milk, allspice and water, cover and simmer for 35 minutes until the rice is tender. Fluff with a fork and season well.",
+  "method": "Rinse the brown rice well in a sieve. Drain and rinse the kidney beans. Peel and finely chop the onion and crush the garlic.\nHeat the vegetable oil in a large heavy pan over a medium heat. Cook the onion for 5 minutes until soft, then add the garlic, dried thyme and ground allspice and stir for 1 minute until fragrant.\nAdd the rice and stir for 1 minute to coat each grain in the spiced oil.\nPour in the coconut milk and an equal amount of water, add the beans and a generous pinch of salt, and bring to the boil.\nTurn the heat to its lowest, cover tightly and cook for 35 to 40 minutes without lifting the lid, until the rice has absorbed the liquid and is tender.\nTake the pan off the heat and leave it covered for 10 minutes to finish steaming. Fluff gently with a fork, taste for salt and serve.",
   "ingredients": [
    {
     "name": "Brown rice",
@@ -2548,13 +2659,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 45,
+  "tip": "If the rice is still firm when the liquid is gone, add a splash of water, cover and steam for 5 minutes more."
  },
  {
   "name": "Ethiopian-style lentil stew",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry chopped onion in oil until deeply golden, then add garlic, ginger and berbere. Stir in red lentils, tomato puree and water and simmer for 25 minutes until thick. Serve with brown rice.",
+  "method": "Rinse the brown rice and simmer it in plenty of salted water for 25 to 30 minutes until tender, then drain and keep covered. Rinse the red lentils until the water runs nearly clear.\nPeel the onion and chop it very finely. Peel the garlic and ginger and grate or crush them.\nHeat the vegetable oil in a heavy pan over a medium-low heat and cook the onion slowly for 12 to 15 minutes, stirring often, until it is soft, sweet and golden. Add a splash of water if it begins to stick.\nStir in the garlic, ginger, tomato puree and berbere and cook for 2 minutes until the paste darkens and smells rich.\nAdd the lentils and enough water to cover them by 2cm. Bring to the boil, then reduce and simmer for 20 to 25 minutes, stirring often, until thick and soft.\nSeason with salt and taste, adding more water if it is too thick. Serve the stew over the rice.",
   "ingredients": [
    {
     "name": "Red lentils",
@@ -2619,13 +2733,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 50,
+  "tip": "Berbere varies in heat, so start with less and add more once the stew has simmered."
  },
  {
   "name": "Butternut and chickpea tagine",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion and garlic in olive oil, then add ras el hanout and cinnamon. Add cubed butternut squash, chickpeas, chopped tomatoes and sultanas and simmer for 25 minutes. Serve on cooked quinoa with coriander.",
+  "method": "Peel the butternut squash, scoop out the seeds and cut the flesh into 2cm chunks. Peel and chop the onion and garlic. Drain the chickpeas and rinse them.\nHeat the olive oil in a large casserole or deep pan over a medium heat. Cook the onion for 6 to 8 minutes until soft and golden, then add the garlic and stir for 1 minute.\nStir in the ras el hanout and ground cinnamon and cook for 30 seconds until fragrant, then add the squash and stir to coat it in the spices.\nAdd the chopped tomatoes, the chickpeas, the sultanas and a cupful of water. Bring to the boil, cover and simmer for 25 to 30 minutes, until the squash is tender but still holding its shape.\nMeanwhile, rinse the quinoa well, then simmer it in a covered pan with twice its volume of water and a pinch of salt for 12 to 14 minutes. Rest off the heat for 5 minutes and fluff with a fork.\nUncover the tagine for the last 5 minutes if it is too thin, so the sauce thickens. Taste and season with salt, and chop the coriander.\nServe the tagine over the quinoa, scattered with the coriander.",
   "ingredients": [
    {
     "name": "Butternut squash",
@@ -2704,13 +2821,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "Soak the sultanas in hot water for 10 minutes first if you like them plump."
  },
  {
   "name": "Black bean burgers, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Mash the black beans with cooked brown rice, chickpea flour, cumin and smoked paprika until it holds together. Shape into patties and fry in oil for 4 minutes each side. Serve in gluten-free burger buns with lettuce, tomato and avocado.",
+  "method": "Rinse the brown rice and simmer it in plenty of salted water for 25 to 30 minutes until very soft. Drain well and let it cool a little, as slightly overcooked rice helps the burgers bind.\nDrain the black beans, rinse them and pat dry, then tip them into a bowl and mash with a fork until about two thirds are broken down.\nStir in the cooled rice, the chickpea flour, ground cumin, smoked paprika and a good pinch of salt. Mix well with your hands and chill the mixture for 15 minutes so it firms up.\nShape the mixture into firm patties about 2cm thick. Heat the vegetable oil in a large non-stick frying pan over a medium heat.\nFry the patties for 5 to 6 minutes on each side, turning gently only once, until a firm, dark crust forms. Keep the heat moderate so the middle heats through.\nToast the gluten-free burger buns cut-side down in a dry pan until golden. Wash and shred the lettuce, slice the tomato and halve and slice the avocado.\nBuild the burgers with the lettuce, a patty, tomato and avocado between the gluten-free buns, and serve.",
   "ingredients": [
    {
     "name": "Black beans",
@@ -2782,13 +2902,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 45,
+  "tip": "Bake the patties at 200C for 25 minutes, turning once, if you prefer not to fry."
  },
  {
   "name": "Lentil shepherd's pie, gluten free",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Simmer green lentils with fried onion, carrot, tomato puree and a gluten-free stock cube in water for 20 minutes. Boil the potatoes and mash with vegan butter and soy milk. Spoon the lentils into a dish, cover with mash and bake at 200C for 20 minutes.",
+  "method": "Peel the potatoes and cut them into even chunks. Put them in a pan of cold salted water, bring to the boil and simmer for 15 to 20 minutes until a knife slips in easily. Heat the oven to 200C (180C fan).\nMeanwhile, peel and finely dice the onion and carrot. Rinse the green lentils. Heat the olive oil in a large pan and cook the onion and carrot for 8 to 10 minutes until soft.\nStir in the tomato puree and cook for 2 minutes, then add the lentils. Dissolve the gluten-free stock cube in hot water and pour it in so the lentils are well covered.\nSimmer for 25 to 30 minutes, stirring now and then and adding water if needed, until the lentils are tender and the sauce is thick and not at all runny. Season with salt and black pepper.\nDrain the potatoes and let them steam dry for 2 minutes, then mash them with the vegan butter and enough soy milk to make a smooth, creamy mash. Season with salt.\nSpoon the lentil mixture into a baking dish, spread the mash on top and rough it up with a fork so it crisps in the oven.\nBake for 20 to 25 minutes until the top is golden and the filling is bubbling at the edges. Rest for 5 minutes before serving.",
   "ingredients": [
    {
     "name": "Green lentils",
@@ -2860,13 +2983,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 65,
+  "tip": "Brush the mash with a little oil before baking for a more golden crust."
  },
  {
   "name": "Vegan bean chilli with rice",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, garlic and red pepper in oil, then add chilli powder, cumin and smoked paprika. Stir in kidney beans, black beans and chopped tomatoes and simmer for 25 minutes. Serve with basmati rice.",
+  "method": "Peel and chop the onion and garlic. Deseed the red pepper and cut it into 1cm dice. Drain and rinse the kidney beans and black beans.\nHeat the vegetable oil in a large heavy pan over a medium heat. Cook the onion and pepper for 8 minutes, stirring, until soft, then add the garlic and cook for 1 minute.\nStir in the chilli powder, ground cumin and smoked paprika and cook for 1 minute, until fragrant, taking care not to let the spices burn.\nAdd the chopped tomatoes and a splash of water, then the beans. Bring to the boil, then simmer, partly covered, for 25 to 30 minutes, stirring now and then, until thick and dark.\nMeanwhile, rinse the basmati rice until the water runs clear, then cook it in a covered pan of salted water for 10 to 12 minutes. Drain and let it steam dry for 5 minutes.\nMash a few beans into the chilli to thicken it, then taste and season with salt. Serve over the rice.",
   "ingredients": [
    {
     "name": "Kidney beans",
@@ -2945,13 +3071,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 45,
+  "tip": "Chilli tastes better the next day, so make it ahead if you can."
  },
  {
   "name": "Aubergine and tomato curry",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, garlic and cumin seeds in oil, then add cubed aubergine and brown for 5 minutes. Add curry powder and chopped tomatoes and simmer for 25 minutes. Serve with basmati rice and coriander.",
+  "method": "Cut the aubergine into 2cm cubes. Peel and chop the onion and crush the garlic. Rinse the basmati rice until the water runs clear.\nHeat half the vegetable oil in a large frying pan over a high heat and fry the aubergine in two batches for 6 to 8 minutes until golden and soft, adding the rest of the oil as it absorbs. Lift out onto a plate.\nIn the same pan on a medium heat, add the cumin seeds and let them sizzle for 20 seconds. Add the onion and cook for 8 minutes until soft and golden, then add the garlic for 1 minute.\nStir in the curry powder and cook for 30 seconds, then pour in the chopped tomatoes with a splash of water and simmer for 8 minutes until the sauce thickens.\nReturn the aubergine to the pan, stir gently and simmer for 10 minutes until it is completely tender and has taken on the sauce. Season with salt.\nMeanwhile, cook the rice in a covered pan of salted water for 10 to 12 minutes, then drain and steam dry. Chop the coriander, scatter it over the curry and serve with the rice.",
   "ingredients": [
    {
     "name": "Aubergine",
@@ -3016,13 +3145,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 45,
+  "tip": "Frying the aubergine first stops it turning to mush in the sauce."
  },
  {
   "name": "Sweet potato and spinach curry",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, garlic and ginger in oil, add curry powder and cook for a minute. Add cubed sweet potato and coconut milk with a splash of water and simmer for 20 minutes. Stir in baby spinach until wilted and serve with basmati rice.",
+  "method": "Peel the sweet potato and cut it into 2cm cubes. Peel and chop the onion, then crush the garlic and grate the ginger. Rinse the basmati rice until the water runs clear.\nHeat the vegetable oil in a large pan over a medium heat and cook the onion for 6 minutes until soft. Add the garlic and ginger and stir for 1 minute.\nStir in the curry powder and cook for 30 seconds until fragrant, then add the sweet potato and stir to coat it.\nShake the tin of coconut milk, pour it in with a cupful of water and bring to a gentle simmer. Cover and cook for 15 to 20 minutes until the sweet potato is tender when pierced.\nMeanwhile, cook the rice in salted water in a covered pan for 10 to 12 minutes, drain and let it steam dry.\nStir the baby spinach into the curry a handful at a time and cook for 2 minutes until wilted. Season with salt, taste, and serve over the rice.",
   "ingredients": [
    {
     "name": "Sweet potato",
@@ -3087,13 +3219,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Mash a few pieces of sweet potato into the sauce for a thicker, creamier curry."
  },
  {
   "name": "Roast vegetable and chickpea traybake",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Toss chunks of potato, carrot, red onion and courgette with chickpeas, olive oil, smoked paprika and salt on a tray. Roast at 210C for 35 minutes, turning once, until crisp at the edges. Squeeze over lemon juice before serving.",
+  "method": "Heat the oven to 220C (200C fan). Scrub the potato and cut it into 2cm chunks. Peel the carrot and cut it into thick batons, cut the red onion into wedges and the courgette into thick half-moons.\nDrain the chickpeas, rinse them and pat them very dry so they crisp up in the oven.\nPut the potato and carrot on a large baking tray with olive oil and salt, toss well and roast for 15 minutes.\nRemove the tray and add the red onion, courgette and chickpeas. Sprinkle over the smoked paprika, add a little more olive oil and toss, spreading everything in a single layer.\nRoast for another 25 to 30 minutes, turning once, until the potatoes are golden and crisp at the edges and the chickpeas are crunchy.\nSqueeze the juice of the lemon over the hot vegetables, taste and add salt if needed, and serve straight from the tray.",
   "ingredients": [
    {
     "name": "Potato",
@@ -3158,13 +3293,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "Use two trays if the vegetables are crowded, as they will steam rather than roast."
  },
  {
   "name": "Tofu Pad Thai",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Cook the rice noodles and drain. Fry cubed tofu in oil until golden, add garlic and beansprouts for 2 minutes, then tip in the noodles. Toss with tamari, peanut butter, lime juice and chopped peanuts and serve hot.",
+  "method": "Drain the firm tofu, press it under a heavy plate for 10 minutes and cut it into 1.5cm cubes. Soak the rice noodles in hot water for the time on the packet, usually 8 to 10 minutes, until flexible but still firm, then drain.\nMix the sauce by stirring the tamari with the peanut butter, half the lime juice and a splash of hot water until smooth. Taste: it should be salty, nutty and tangy.\nCrush the garlic, slice the spring onion, keeping whites and greens apart, and roughly chop the peanuts.\nHeat half the vegetable oil in a wok or large frying pan over a high heat and fry the tofu for 5 to 6 minutes until golden and crisp, then remove.\nAdd the remaining oil, the garlic and the white spring onion and stir-fry for 30 seconds, then add the drained rice noodles and the sauce and toss for 2 to 3 minutes, adding a splash of water if they stick.\nReturn the tofu, add the beansprouts and green spring onion and toss for 1 minute so the beansprouts stay crunchy.\nServe topped with the chopped peanuts and lime wedges.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -3236,13 +3374,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 20,
+  "tip": "Do not oversoak the noodles, as they finish cooking in the wok."
  },
  {
   "name": "Teriyaki-style tofu with rice",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Press the tofu, slice and fry in oil until golden. Mix tamari, maple syrup, rice vinegar and grated ginger, pour into the pan and bubble until sticky. Serve over sushi rice with steamed broccoli.",
+  "method": "Drain the firm tofu, press it under a heavy plate for 10 minutes, then cut it into 2cm cubes. Peel and finely grate the ginger.\nStir together the tamari, maple syrup, rice vinegar, the ginger and a splash of water in a small bowl.\nRinse the sushi rice in a bowl of cold water, swirling and draining until the water runs nearly clear. Put it in a pan with a close-fitting lid and cover with water by 1.5cm. Bring to the boil, cover and cook on the lowest heat for 12 minutes, then rest off the heat for 10 minutes.\nHeat the vegetable oil in a large non-stick frying pan over a medium-high heat and fry the tofu for 8 minutes, turning, until golden on several sides.\nPour in the sauce and let it bubble for 3 to 4 minutes, turning the tofu, until it reduces to a sticky glaze coating each piece.\nMeanwhile, cut the broccoli into small florets and steam or boil them for 3 to 4 minutes until bright green and just tender, then drain.\nFluff the rice with a fork, divide between bowls and top with the glazed tofu and broccoli, spooning over any remaining sauce.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -3300,13 +3441,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Watch the glaze closely at the end, as the maple syrup can burn once it thickens."
  },
  {
   "name": "Gluten-free vegetable pasta bake",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Cook the gluten-free pasta for 2 minutes less than the packet says. Mix with a sauce of passata, fried onion, garlic, courgette and dried oregano. Tip into a dish, top with grated vegan cheese and bake at 200C for 20 minutes.",
+  "method": "Heat the oven to 200C (180C fan). Peel and chop the onion and garlic and cut the courgette into 1cm dice.\nHeat the olive oil in a large pan over a medium heat. Cook the onion and courgette for 8 minutes until soft, then add the garlic and dried oregano and cook for 1 minute.\nPour in the passata and a splash of water, season with salt and black pepper, and simmer for 10 minutes until slightly thickened.\nMeanwhile, cook the gluten-free pasta in a large pan of well-salted boiling water for 2 minutes less than the packet time, since it keeps cooking in the oven. Drain without rinsing.\nStir the gluten-free pasta into the sauce until coated, then tip it into a baking dish and spread level.\nScatter the vegan cheese over the top and bake for 20 to 25 minutes until bubbling and golden. Rest for 5 minutes before serving.",
   "ingredients": [
    {
     "name": "Gluten-free pasta",
@@ -3364,13 +3508,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 50,
+  "tip": "If the sauce looks thin before baking, it is fine, as gluten-free pasta soaks it up."
  },
  {
   "name": "Aloo gobi",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry cumin seeds and chopped onion in oil, then add turmeric, ground coriander and garlic. Add cubed potato and cauliflower florets with a splash of water, cover and cook for 20 minutes until tender. Finish with garam masala and fresh coriander.",
+  "method": "Peel the potato and cut it into 2cm chunks. Cut the cauliflower into small florets about the same size. Peel and finely chop the onion and garlic.\nHeat the vegetable oil in a large wide pan with a lid over a medium heat. Add the cumin seeds and let them sizzle for 20 to 30 seconds until they darken and smell toasty.\nAdd the onion and cook for 8 minutes until golden, then add the garlic and stir for 1 minute. Stir in the turmeric and ground coriander.\nAdd the potato and a splash of water, season with salt, cover and cook for 10 minutes on a medium-low heat, stirring now and then.\nAdd the cauliflower, stir to coat it in the spices, cover again and cook for 12 to 15 minutes until both vegetables are tender. Add a splash more water if anything sticks.\nUncover for the last 2 minutes to let any moisture evaporate, then stir in the garam masala. Chop the coriander and scatter it over before serving.",
   "ingredients": [
    {
     "name": "Potato",
@@ -3442,13 +3589,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Resist stirring too often, so the vegetables keep their shape and pick up a little colour."
  },
  {
   "name": "Black bean enchilada bake",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Mix black beans with sweetcorn, fried red pepper and cumin. Roll in corn tortillas and place seam-down in a dish. Pour over passata, top with vegan cheese and bake at 190C for 20 minutes.",
+  "method": "Heat the oven to 200C (180C fan). Deseed the red pepper and cut it into small dice. Drain and rinse the black beans.\nHeat the olive oil in a large pan over a medium heat and cook the pepper for 5 minutes until softened. Add the ground cumin, stir for 30 seconds, then add the black beans and sweetcorn.\nPour in about half the passata, season with salt and simmer for 8 to 10 minutes, mashing a few beans, until the filling is thick and not wet.\nSpread a thin layer of the remaining passata over the base of a baking dish.\nWarm the corn tortillas in a dry frying pan for 20 seconds each side so they do not crack. Cover the base with a layer of corn tortillas, tearing them to fit, and spread over half the filling.\nRepeat with another layer of corn tortillas and filling, finishing with a layer of corn tortillas. Pour over the rest of the passata and scatter generously with the vegan cheese.\nBake for 25 to 30 minutes until the top is golden and bubbling. Leave to stand for 5 minutes, then cut into squares and serve.",
   "ingredients": [
    {
     "name": "Corn tortillas",
@@ -3506,13 +3656,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 45,
+  "tip": "Cover the dish with foil for the first 15 minutes if the top is browning too quickly."
  },
  {
   "name": "Mexican stuffed peppers",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Halve the peppers and roast cut-side up at 200C for 15 minutes. Mix cooked basmati rice with kidney beans, sweetcorn, cumin and chopped tomatoes. Fill the peppers and bake for 20 minutes more.",
+  "method": "Heat the oven to 200C (180C fan). Rinse the basmati rice and cook it in salted water in a covered pan for 10 minutes, then drain, as it will finish cooking in the oven.\nSlice the tops off the red peppers and set them aside, then scoop out the seeds and white pith. Stand the peppers upright in a snug baking dish, trimming a sliver off the base if they wobble.\nDrain and rinse the kidney beans. In a bowl, mix the part-cooked rice with the beans, sweetcorn, ground cumin, half the chopped tomatoes and salt to taste.\nSpoon the filling into the peppers, pressing it down, then put the tops back on as lids.\nPour the rest of the chopped tomatoes around the peppers and drizzle them with olive oil.\nCover the dish with foil and bake for 30 minutes, then remove the foil and bake for 15 to 20 minutes more until the peppers are soft and starting to blister.\nRest for 5 minutes, then serve each pepper with some of the tomato sauce spooned over.",
   "ingredients": [
    {
     "name": "Red pepper",
@@ -3570,13 +3723,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 55,
+  "tip": "Choose peppers that sit flat, or cut a thin slice from the base so they stand up."
  },
  {
   "name": "Mushroom stroganoff with rice",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion and garlic in oil, then add sliced mushrooms and smoked paprika and cook until golden. Stir in coconut milk and a splash of tamari and simmer for 8 minutes. Serve over basmati rice with parsley.",
+  "method": "Rinse the basmati rice until the water runs clear. Cook it in salted water in a covered pan for 10 to 12 minutes, drain and leave it to steam dry for 5 minutes.\nPeel the onion and slice it into thin half-moons. Peel and crush the garlic. Wipe the mushrooms and cut them into thick slices or quarters.\nHeat half the vegetable oil in a large frying pan over a high heat. Fry the mushrooms in two batches for 5 to 6 minutes until deep golden and their juices have cooked away, then set them aside.\nAdd the remaining oil, turn the heat to medium and cook the onion for 6 to 8 minutes until soft, adding the garlic and smoked paprika for the last minute.\nReturn the mushrooms to the pan, add the tamari and stir for 1 minute, then pour in the coconut milk.\nSimmer gently for 5 to 8 minutes until the sauce is thick enough to coat the mushrooms. Season with black pepper and taste, adding more tamari if needed.\nChop the parsley, stir most of it through and serve the stroganoff over the rice with the rest on top.",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -3641,13 +3797,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 30,
+  "tip": "Do not crowd the pan when frying mushrooms, or they will stew and turn grey."
  },
  {
   "name": "Cannellini bean and kale stew",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry onion, carrot, celery and garlic in olive oil. Add cannellini beans, chopped tomatoes, dried thyme and water and simmer for 20 minutes. Stir in kale for the last 5 minutes and serve with a drizzle of oil.",
+  "method": "Peel and finely dice the onion and carrot, dice the celery, and peel and slice the garlic. Strip the kale from its stalks and tear the leaves into pieces. Drain and rinse the cannellini beans.\nHeat the olive oil in a large pot over a medium heat. Cook the onion, carrot and celery for 10 minutes, stirring, until soft and lightly golden, adding the garlic and dried thyme for the last minute.\nPour in the chopped tomatoes and a cupful of water, add the beans and bring to a simmer. Season with salt and cook for 15 minutes.\nMash a handful of beans against the side of the pot with a spoon to thicken the stew.\nStir in the kale, pushing it down into the liquid, and simmer for 8 to 10 minutes until it is tender and the stew is thick but not dry. Add a splash more water if needed.\nTaste and adjust the salt, then serve in deep bowls with a drizzle of olive oil.",
   "ingredients": [
    {
     "name": "Cannellini beans",
@@ -3719,13 +3878,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 40,
+  "tip": "Black or curly kale holds its texture better than spinach in a long simmer."
  },
  {
   "name": "Tempeh satay with rice",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Slice the tempeh and fry in oil until golden. Warm peanut butter with coconut milk, tamari, lime juice and a little water into a smooth sauce. Serve the tempeh over brown rice with green beans and the sauce.",
+  "method": "Rinse the brown rice and simmer it in plenty of salted water for 25 to 30 minutes until tender. Drain, cover and keep warm.\nCut the tempeh into 1.5cm cubes. Mix the tamari with the juice of half the lime in a bowl, add the tempeh and let it marinate for 10 minutes.\nMake the sauce in a small saucepan by whisking the peanut butter with the coconut milk over a low heat until smooth. Simmer gently for 5 minutes, stirring, until thickened. Add a squeeze of lime and a little water if it is too thick.\nTrim the green beans and boil or steam them for 4 to 5 minutes until tender but still bright, then drain.\nHeat the vegetable oil in a large non-stick frying pan over a medium-high heat. Fry the drained tempeh for 8 to 10 minutes, turning, until crisp and golden on all sides, adding the leftover marinade for the last minute.\nServe the rice topped with the tempeh and green beans, spoon the satay sauce over and add lime wedges.",
   "ingredients": [
    {
     "name": "Tempeh",
@@ -3783,13 +3945,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Steaming tempeh for 10 minutes first removes any bitterness if you find it strong."
  },
  {
   "name": "Rice noodle vegetable laksa",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Fry garlic, ginger and curry powder in oil for a minute. Add coconut milk, a gluten-free stock cube and water and simmer with sliced pak choi and mushrooms for 10 minutes. Pour over cooked rice noodles and add lime juice.",
+  "method": "Peel and finely chop the garlic and grate the ginger. Wipe and slice the mushrooms and cut the pak choi into chunky pieces, keeping stems and leaves apart.\nHeat the vegetable oil in a large saucepan over a medium heat. Add the garlic, ginger and curry powder and stir for 1 minute until fragrant, being careful not to scorch the spices.\nDissolve the gluten-free stock cube in hot water and pour it in with the coconut milk. Bring to a gentle simmer and cook for 10 minutes so the flavours develop.\nAdd the mushrooms and pak choi stems and simmer for 5 minutes until tender.\nMeanwhile, cook the rice noodles in a separate pan of boiling water for the time on the packet, usually 3 to 5 minutes, then drain and rinse.\nStir the pak choi leaves into the broth for the last minute, then season with the juice of half the lime and taste, adding more lime or salt if needed.\nDivide the rice noodles between deep bowls, ladle over the hot laksa and serve with lime wedges.",
   "ingredients": [
    {
     "name": "Rice noodles",
@@ -3868,13 +4033,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 25,
+  "tip": "Cooking the noodles separately keeps the broth clear and stops them swelling and going soft."
  },
  {
   "name": "Lentil-stuffed butternut squash",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Halve the squash, brush with olive oil and roast cut-side down at 200C for 40 minutes. Simmer green lentils with fried onion, garlic, cumin and chopped tomatoes for 15 minutes. Fill the squash with the lentils and top with parsley.",
+  "method": "Heat the oven to 200C (180C fan). Halve the butternut squash lengthways and scoop out the seeds. Score the cut flesh in a criss-cross, rub with olive oil and salt, and place cut-side down on a baking tray.\nRoast for 40 to 45 minutes until the flesh is completely soft and the edges are caramelised.\nMeanwhile, rinse the green lentils and simmer them in plenty of water for 20 to 25 minutes until tender, then drain. Peel and chop the onion and garlic.\nHeat a little olive oil in a pan and cook the onion for 8 minutes until soft, then add the garlic and ground cumin and stir for 1 minute.\nAdd the chopped tomatoes and simmer for 8 to 10 minutes until thick, then stir in the lentils and season well with salt and pepper. Chop the parsley and stir in half.\nTurn the squash over and press the flesh down in the middle to make a deeper hollow. Pile the lentil filling into the squash and return it to the oven for 10 minutes.\nScatter with the remaining parsley and serve hot.",
   "ingredients": [
    {
     "name": "Butternut squash",
@@ -3932,13 +4100,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 70,
+  "tip": "Use the scooped-out centre of the roasted squash to bulk up the filling if you like."
  },
  {
   "name": "Ratatouille with baked potato",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Bake the potato at 200C for 1 hour. Fry onion, garlic, aubergine, courgette and red pepper in olive oil, then add chopped tomatoes and dried thyme and simmer for 25 minutes. Split the potato and spoon over the ratatouille.",
+  "method": "Heat the oven to 200C (180C fan). Scrub the potato, prick it with a fork, rub with a little olive oil and salt and bake directly on the shelf for 60 to 75 minutes until the skin is crisp and the flesh is soft.\nMeanwhile, cut the aubergine, courgette and red pepper into 2cm chunks. Peel and chop the onion and garlic.\nHeat half the olive oil in a large pan over a medium-high heat and fry the aubergine in batches for 5 to 6 minutes until golden, then set it aside. Repeat with the courgette.\nAdd the remaining oil and cook the onion and pepper over a medium heat for 8 minutes until soft, adding the garlic and dried thyme for the last minute.\nPour in the chopped tomatoes, return the aubergine and courgette to the pan and season with salt and pepper. Cover and simmer gently for 25 to 30 minutes, stirring now and then, until the vegetables are tender and the sauce is rich.\nUncover for the last 5 minutes if it looks watery. Taste and adjust the seasoning.\nSplit the baked potato open, fluff the flesh with a fork and spoon the ratatouille over the top.",
   "ingredients": [
    {
     "name": "Potato",
@@ -4003,13 +4174,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 25,
+  "cook": 75,
+  "tip": "Ratatouille improves overnight, so it can be made a day ahead and reheated."
  },
  {
   "name": "Creamy butternut gluten-free pasta",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Boil cubed butternut squash with garlic until soft, then blend with soy milk, vegan cheese and salt into a smooth sauce. Cook the gluten-free pasta and toss through the sauce. Serve with a grind of pepper.",
+  "method": "Heat the oven to 200C (180C fan). Peel the butternut squash, scoop out the seeds and cut the flesh into 2cm chunks. Spread on a baking tray with the whole unpeeled garlic cloves, season with salt and pepper and a little oil.\nRoast for 25 to 30 minutes until the squash is soft and golden at the edges. Squeeze the soft garlic out of its skins.\nPut the squash and garlic in a blender with the soy milk and blend until completely smooth, adding a splash more soy milk or cooking water if needed to get a pourable sauce.\nCook the gluten-free pasta in a large pan of well-salted boiling water for a minute less than the packet says, stirring often. Reserve a cup of the cooking water, then drain.\nReturn the gluten-free pasta to the pan with the sauce over a low heat and stir in the vegan cheese until melted, loosening with reserved water until silky.\nTaste, season with salt and black pepper and serve at once, as gluten-free pasta thickens quickly.",
   "ingredients": [
    {
     "name": "Gluten-free pasta",
@@ -4060,13 +4234,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Gluten-free pasta is at its best the moment it is drained, so have the sauce ready first."
  },
  {
   "name": "Crispy tofu, chips and peas",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Cut potatoes into chips, toss in oil and roast at 220C for 35 minutes. Slice the tofu, coat in a batter of rice flour, cornflour and water and fry until crisp. Warm the peas with mint and serve everything with lemon wedges.",
+  "method": "Heat the oven to 220C (200C fan). Peel the potatoes, cut them into chunky chips about 1.5cm thick, rinse them and dry thoroughly on a clean tea towel.\nToss the chips with a little vegetable oil and salt on a large baking tray, spread them out and roast for 35 to 40 minutes, turning twice, until golden and crisp.\nDrain the firm tofu, press it under a heavy plate for 10 minutes and cut it into thick fingers. Whisk the rice flour and cornflour with cold water and a pinch of salt in a shallow dish to make a thin batter.\nHeat about 1cm of vegetable oil in a wide frying pan over a medium-high heat until a drop of batter sizzles at once. Dip each tofu finger in the batter and lay it in the oil.\nFry for 3 to 4 minutes on each side until golden and crisp, then lift out onto kitchen paper and sprinkle with salt.\nCook the frozen peas in boiling water with a few mint leaves for 3 minutes, drain and crush lightly with a fork, a little more mint and a squeeze of lemon juice.\nServe the tofu with the chips and mushy peas, with lemon wedges on the side.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -4138,13 +4315,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "Keep the first tofu pieces warm in a low oven while you fry the rest."
  },
  {
   "name": "Leek and potato bake",
   "meal": "dinner",
   "diet": "vegan_gf",
-  "method": "Slice potatoes and leeks and layer in a dish with garlic. Pour over soy milk seasoned with salt, pepper and Dijon mustard. Cover and bake at 190C for 50 minutes, then uncover and top with vegan cheese for 10 minutes.",
+  "method": "Heat the oven to 190C (170C fan). Peel the potatoes and slice them into thin rounds about 3mm thick. Trim the leeks, slice them into rounds and rinse them well in a colander to remove any grit.\nPeel and crush the garlic. In a jug, whisk the soy milk with the Dijon mustard, garlic, salt and plenty of black pepper.\nLightly oil a baking dish. Layer in half the potatoes, then all the leeks, then the rest of the potatoes, seasoning each layer with a little salt and pepper.\nPour the soy milk mixture slowly over the top so it seeps down between the layers, pressing the vegetables down so they are mostly submerged.\nCover with foil and bake for 35 minutes until a knife goes in with little resistance.\nRemove the foil, scatter the vegan cheese over the top and bake for 20 to 25 minutes more until golden and bubbling.\nLet it stand for 10 minutes before serving so it holds together when cut.",
   "ingredients": [
    {
     "name": "Potato",
@@ -4202,13 +4382,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 60,
+  "tip": "Slicing the potatoes evenly is the key; a mandoline makes it quick."
  },
  {
   "name": "Tofu scramble on gluten-free toast",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Crumble the tofu into a pan with olive oil and fry for 3 minutes. Add turmeric, cumin and salt and cook until dry, then fold in baby spinach to wilt. Serve piled on toasted gluten-free bread.",
+  "method": "Drain the firm tofu and pat it dry. Crumble it with your hands into a bowl, leaving a mixture of fine and chunky pieces.\nMix the turmeric and ground cumin with a splash of water in a small bowl to make a loose paste, so the spices disperse evenly without clumping.\nHeat the olive oil in a large non-stick frying pan over a medium heat. Add the tofu and cook for 5 minutes, stirring, until any liquid has cooked away.\nPour in the spice paste and stir well until the tofu turns an even golden yellow. Cook for another 3 to 4 minutes until it looks soft, creamy and just set, and is lightly browned in places.\nAdd the baby spinach and stir for 1 minute until just wilted. Season with salt and taste.\nToast the gluten-free bread until crisp and golden and pile the scramble on top while it is hot.",
   "ingredients": [
    {
     "name": "Firm tofu",
@@ -4259,13 +4442,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 10,
+  "cook": 15,
+  "tip": "A pinch of black pepper and a squeeze of lemon lift the flavour if it tastes flat."
  },
  {
   "name": "Bean and sweetcorn burrito wraps",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Warm kidney beans with sweetcorn, cumin and chopped tomatoes for 8 minutes. Spoon into gluten-free wraps with cooked basmati rice and grated vegan cheese. Roll up, then toast in a dry pan until golden.",
+  "method": "Rinse the basmati rice until the water runs clear and cook it in salted water in a covered pan for 10 to 12 minutes. Drain and leave it to steam dry for 5 minutes.\nDrain and rinse the kidney beans. Put them in a pan with the chopped tomatoes, sweetcorn, ground cumin and a pinch of salt.\nSimmer for 10 to 12 minutes, mashing some of the beans, until the mixture is thick and there is no loose liquid, since a wet filling will tear the gluten-free wraps.\nWarm the gluten-free wraps one at a time in a dry pan or the microwave for about 20 seconds so they are soft enough to fold.\nSpoon a strip of rice, then the bean mixture, then a scatter of vegan cheese along the middle of each gluten-free wrap, keeping the edges free.\nFold in the ends, fold the sides over and roll up the gluten-free wrap tightly. Toast in a dry frying pan seam-side down for 2 minutes each side until crisp and X",
   "ingredients": [
    {
     "name": "Gluten-free wraps",
@@ -4316,13 +4502,16 @@
     "aisle": "Chilled",
     "staple": false
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 25,
+  "tip": "Roll the burritos tightly in foil and freeze for lunches, then reheat from frozen in the oven."
  },
  {
   "name": "Potato and leek soup",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Soften chopped leek in vegan butter, add diced potato, a gluten-free stock cube and water and simmer for 20 minutes. Blend until smooth and stir in soy milk. Serve with black pepper.",
+  "method": "Trim the leeks, slit them lengthways and rinse well under running water to remove grit, then slice them thinly. Peel the potatoes and cut them into 2cm chunks.\nMelt the vegan butter in a large saucepan over a medium-low heat. Add the leeks with a pinch of black pepper and cook gently for 8 to 10 minutes, stirring, until completely soft and not browned.\nAdd the potatoes and stir for 1 minute. Crumble in the gluten-free stock cube and pour in enough water to just cover the vegetables.\nBring to the boil, then simmer with the lid slightly ajar for 15 to 20 minutes until the potatoes are falling apart.\nBlend with a stick blender until smooth, or leave some chunks for texture. Stir in the soy milk and reheat gently without boiling.\nTaste and season with black pepper, adding salt only if needed, and serve hot.",
   "ingredients": [
    {
     "name": "Leek",
@@ -4373,13 +4562,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Over-blending potato can make it gluey, so blend only until just smooth."
  },
  {
   "name": "Roasted vegetable quinoa bowl",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Roast broccoli, sweet potato and red onion with olive oil at 200C for 25 minutes. Cook the quinoa in water for 12 minutes. Serve the vegetables over the quinoa with tahini mixed with lemon juice and water.",
+  "method": "Heat the oven to 220C (200C fan). Peel the sweet potato and cut it into 2cm cubes, cut the broccoli into florets and the red onion into wedges.\nPut the sweet potato and onion on a large baking tray, toss with olive oil and salt and roast for 15 minutes. Add the broccoli, toss and roast for another 15 to 20 minutes until everything is tender and charred at the edges.\nMeanwhile, rinse the quinoa in a fine sieve, then simmer it in twice its volume of lightly salted water, covered, for 12 to 14 minutes until the water is absorbed. Rest it off the heat for 5 minutes, then fluff with a fork.\nMake the dressing by whisking the tahini with the juice of the lemon, a pinch of salt and enough cold water to make it pourable. It will thicken first, then loosen as you whisk.\nDivide the quinoa between bowls and pile the roast vegetables on top.\nDrizzle with the tahini dressing, taste and add more lemon or salt if needed, and serve warm.",
   "ingredients": [
    {
     "name": "Quinoa",
@@ -4437,13 +4629,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 20,
+  "cook": 40,
+  "tip": "The tahini dressing keeps in the fridge for 4 days; loosen with water before using."
  },
  {
   "name": "Sticky tamari aubergine rice bowl",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Cube the aubergine and fry in oil until browned and soft. Add garlic, tamari and maple syrup and bubble until sticky. Serve over sushi rice with sliced spring onion and sesame seeds.",
+  "method": "Rinse the sushi rice in cold water, swirling and draining until the water runs nearly clear. Put it in a pan with water to cover by 1.5cm, bring to the boil, cover and cook on the lowest heat for 12 minutes, then rest off the heat for 10 minutes.\nCut the aubergine into 2cm chunks. Peel and crush the garlic. Mix the tamari with the maple syrup and a splash of water to make the glaze.\nHeat the vegetable oil in a large non-stick frying pan over a medium-high heat. Fry the aubergine for 10 to 12 minutes, turning often, until golden brown and soft in the middle.\nAdd the garlic and stir for 30 seconds, then pour in the glaze. Let it bubble for 2 to 3 minutes, stirring, until it reduces to a sticky coating on the aubergine.\nMeanwhile, slice the spring onion thinly and toast the sesame seeds in a dry pan for 2 minutes until golden.\nFluff the rice with a fork, divide it between bowls, top with the sticky aubergine and scatter over the spring onion and sesame seeds.",
   "ingredients": [
    {
     "name": "Aubergine",
@@ -4501,13 +4696,16 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 35,
+  "tip": "Salting the aubergine cubes for 10 minutes first helps them brown rather than soak up oil."
  },
  {
   "name": "Hummus and roast veg plate",
   "meal": "both",
   "diet": "vegan_gf",
-  "method": "Roast chickpeas with cumin and smoked paprika at 200C for 20 minutes until crunchy. Arrange on a plate with hummus, cucumber, tomato and salad leaves. Drizzle with olive oil and lemon juice.",
+  "method": "Heat the oven to 200C (180C fan). Drain the chickpeas, rinse them and pat very dry on a clean tea towel.\nTip the chickpeas onto a baking tray with the ground cumin, smoked paprika, a drizzle of olive oil and a pinch of salt. Toss well and spread out.\nRoast for 20 to 25 minutes, shaking the tray halfway, until the chickpeas are crisp and golden. They will crisp further as they cool.\nMeanwhile, slice the cucumber and cut the tomato into wedges. Wash the mixed salad leaves and dress them with a little olive oil and a squeeze of lemon.\nSpread the hummus across the middle of each plate with the back of a spoon, making a shallow well, and drizzle it with olive oil.\nPile the salad leaves, cucumber and tomato next to the hummus, spoon the warm spiced chickpeas over and serve with an extra squeeze of lemon.",
   "ingredients": [
    {
     "name": "Chickpeas",
@@ -4572,6 +4770,9 @@
     "aisle": "Spices & oils",
     "staple": true
    }
-  ]
+  ],
+  "prep": 15,
+  "cook": 25,
+  "tip": "Roasted chickpeas lose their crunch within hours, so cook them just before serving."
  }
 ]

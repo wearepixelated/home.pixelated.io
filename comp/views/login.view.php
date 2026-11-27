@@ -1,32 +1,29 @@
 <?php
 /*------------------------------------------------------------------------------
+* @Author:  Scott Alexander
+* @Email:   scott@pixelated.io
+* @Date:    2026-11-28 01:30:00
+* @File:    /srv/http/pixelated/home.pixelated.io/comp/views/login.view.php
+* @Project: home.pixelated.io
 
- * @Author:  Scott Alexander
- * @Email:   scott@pixelated.io
- * @Date:    2021-02-17 09:20:47
- * @File:    /srv/http/pixelated/home.pixelated.io/comp/views/login.view.php
- * @Project: home.pixelated.io
- * @Last Modified by:   Scott Alexander
- * @Last Modified time: 2021-07-07 11:17:47
+* Sign in. Needs $model ( LoginForm ).
 
 ------------------------------------------------------------------------------*/
 
-use homeadmin\core\form\Form;
+use homeadmin\core\Ui;
+
+$this->title = 'Sign in';
+$problem = $model->hasError('email') ? $model->getFirstError('email') : ($model->hasError('password') ? $model->getFirstError('password') : '');
 
 ?>
-<div class="login-wrap">
-    <?php $form = Form::begin('', 'post', ['class' => 'login-card']) ?>
-        <a class="brand" href="/" aria-label="Home"><img src="/assets/media/favicons/favicon.svg" alt="" width="38" height="38"><b>Home</b></a>
-        <h1>Sign in</h1>
-        <p class="muted">Welcome home.</p>
-        <div class="form-grid">
-            <?= $form->field($model, 'email') ?>
-            <?= $form->field($model, 'password')->passwordField() ?>
-        </div>
-        <div class="form-actions"><button class="btn" type="submit">Sign in</button></div>
-    <?php Form::end() ?>
-    <p class="credit">
-        Powered by:
-        &nbsp; <a class="link-grow" href="https://pixelated.io/" target="_blank" rel="noopener" title="We are Pixelated, Where Code Meets Canvas">PIXEL/\TED</a>
-    </p>
+<div class="login-card">
+    <div class="trio-big" aria-hidden="true"><span class="badge" data-hue="rose">H</span><span class="badge" data-hue="teal">S</span><span class="badge" data-hue="sun">B</span></div>
+    <h1>Home</h1>
+    <form class="form" method="post" action="">
+        <?php if ($problem) { ?><p class="err" role="alert"><?= Ui::e($problem); ?></p><?php } ?>
+        <div><label class="lbl" for="email">Email</label><input class="field" id="email" name="email" type="email" autocomplete="username" required autofocus value="<?= Ui::e($model->email); ?>"></div>
+        <div><label class="lbl" for="password">Password</label><input class="field" id="password" name="password" type="password" autocomplete="current-password" required></div>
+        <button class="btn btn-primary btn-wide" type="submit">Sign in</button>
+    </form>
+    <p class="credit powered">Powered by: &nbsp; <a class="link-grow" href="https://pixelated.io/" target="_blank" rel="noopener">PIXEL/\TED</a></p>
 </div>

@@ -36,9 +36,9 @@ class UsersController extends HomeController
 
     public function get(): string
     {
-        $user = User::get(['id' => $this->int('id'), 'family_id' => $this->family()]);
+        $user = $this->owned(User::class, $this->int('id'));
         if (!$user) {
-            return $this->go('/users', null, 'That user could not be found');
+            return $this->missing('/users', 'user');
         }
         return $this->render('users/user', ['user' => $user]);
     }
@@ -75,9 +75,9 @@ class UsersController extends HomeController
     public function update(): string
     {
         $this->guard();
-        $user = User::get(['id' => $this->int('id'), 'family_id' => $this->family()]);
+        $user = $this->owned(User::class, $this->int('id'));
         if (!$user) {
-            return $this->go('/users', null, 'That user could not be found');
+            return $this->missing('/users', 'user');
         }
 
         $user->firstname = $this->text('firstname', 60);
@@ -111,9 +111,9 @@ class UsersController extends HomeController
     public function password(): string
     {
         $this->guard();
-        $user = User::get(['id' => $this->int('id'), 'family_id' => $this->family()]);
+        $user = $this->owned(User::class, $this->int('id'));
         if (!$user) {
-            return $this->go('/users', null, 'That user could not be found');
+            return $this->missing('/users', 'user');
         }
 
         $password = (string) ($_POST['password'] ?? '');
@@ -128,9 +128,9 @@ class UsersController extends HomeController
     public function delete(): string
     {
         $this->guard();
-        $user = User::get(['id' => $this->int('id'), 'family_id' => $this->family()]);
+        $user = $this->owned(User::class, $this->int('id'));
         if (!$user) {
-            return $this->go('/users', null, 'That user could not be found');
+            return $this->missing('/users', 'user');
         }
         if ((int) $user->id === (int) Application::$app->user->id) {
             return $this->go('/user?id=' . $user->id, null, 'You cannot delete yourself');

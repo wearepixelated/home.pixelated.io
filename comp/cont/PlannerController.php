@@ -12,6 +12,8 @@
 
 namespace homeadmin\cont;
 
+use homeadmin\core\Ui;
+use homeadmin\models\Family;
 use homeadmin\models\MealPlan;
 use homeadmin\models\planning\Plan;
 use homeadmin\models\Recipe;
@@ -37,6 +39,10 @@ class PlannerController extends HomeController
             'next' => date('Y-m-d', strtotime("$from +7 days")),
             'recipes' => Recipe::find($this->family()),
             'today' => date('Y-m-d'),
+            'times' => \homeadmin\models\Family::current()->mealTimes(),
+            'now' => new \DateTimeImmutable('now'),
+            'first_rollable' => Plan::firstRollableDate(),
+            'household' => Family::current()->needs(),
         ]);
     }
 
@@ -47,21 +53,19 @@ class PlannerController extends HomeController
         $weeks = max(1, min(self::MAX_WEEKS, $this->int('weeks')));
         $to = date('Y-m-d', strtotime("$from +" . (7 * $weeks - 1) . ' days'));
 
-        if (!Recipe::rollable($this->family(), $this->diet())) {
-            return $this->go('/planner?week=' . $from, null, 'No recipes match that diet yet, the roll has nothing to choose from');
+        $needs = $this->needs('needs', Family::current()->needs());
+        if (!Recipe::rollable($this->family(), $needs)) {
+            return $this->go('/planner?week=' . $from, null, 'No recipes meet all of those yet, so the roll has nothing to choose from. Untick one.');
         }
 
-        $filled = Plan::roll($this->family(), $from, $to, $this->text('mode', 4) === 'redo', null, $this->diet());
-        return $this->go('/planner?week=' . $from, 'Rolled ' . $filled . ' meal' . ($filled === 1 ? '' : 's'));
-    }
+        $first = Plan::firstRollableDate();
+        if ($to < $first) {
+            return $this->go('/planner?week=' . $from, null, 'Those days have gone. Today and earlier are never rolled, pick a later week.');
+        }
 
-    /**
-     * The diet the roll is limited to ( blank or vegan is every recipe, as they are all vegan )
-     */
-    private function diet(): ?string
-    {
-        $diet = $this->text('diet', 20);
-        return isset(Recipe::FILTERS[$diet]) ? $diet : null;
+        $filled = Plan::roll($this->family(), $from, $to, $this->text('mode', 4) === 'redo', null, $this->needs('needs', Family::current()->needs()));
+        $left_alone = $from < $first ? ' Today and earlier days are left alone.' : '';
+        return $this->go('/planner?week=' . $from, 'Rolled ' . $filled . ' meal' . ($filled === 1 ? '' : 's') . '.' . $left_alone);
     }
 
     public function reroll(): string
@@ -71,11 +75,14 @@ class PlannerController extends HomeController
         $slot = $this->text('slot', 6);
         $week = Plan::monday($date);
 
+        if ($date && $date < Plan::firstRollableDate()) {
+            return $this->go('/planner?week=' . $week, null, 'Today and earlier days are never rolled. Tap the meal to choose one by hand.');
+        }
         if ($date && isset(MealPlan::SLOTS[$slot])) {
             $plan = MealPlan::between($this->family(), $date, $date)[$date . '|' . $slot] ?? null;
             if (empty($plan['locked'])) {
                 MealPlan::place($this->family(), $date, $slot, null, false);
-                Plan::roll($this->family(), $date, $date, false, $slot, $this->diet());
+                Plan::roll($this->family(), $date, $date, false, $slot, Family::current()->needs());
             }
         }
         return $this->go('/planner?week=' . $week);
@@ -99,19 +106,50 @@ class PlannerController extends HomeController
     {
         $this->guard();
         $date = $this->date('date');
-        $slot = $this->text('slot', 6);
 
-        if ($date && isset(MealPlan::SLOTS[$slot])) {
-            MealPlan::toggleLock($this->family(), $date, $slot);
+        if ($date) {
+            $locked = MealPlan::toggleDayLock($this->family(), $date);
+            return $this->go('/planner?week=' . Plan::monday($date) . '#day-' . $date, $locked ? Ui::nice($date) . ' is locked. Roll leaves it alone.' : Ui::nice($date) . ' is unlocked.');
         }
-        return $this->go('/planner?week=' . Plan::monday($date));
+        return $this->go('/planner');
+    }
+
+    /**
+     * Choose a meal for one slot: the recipes that suit it, searchable, one tap to pick. Works as a page and, with
+     * ?partial=1, as just the list ( for a sheet ).
+     */
+    public function change(): string
+    {
+        $date = $this->date('date');
+        $slot = $this->text('slot', 6);
+        if (!$date || !isset(MealPlan::SLOTS[$slot])) {
+            return $this->go('/planner');
+        }
+
+        $term = $this->text('q', 60);
+        $needs = $this->needs('needs', Family::current()->needs());
+        $current = MealPlan::between($this->family(), $date, $date)[$date . '|' . $slot] ?? null;
+
+        $params = [
+            'date' => $date,
+            'slot' => $slot,
+            'term' => $term,
+            'needs' => $needs,
+            'current' => $current,
+            'recipes' => array_slice(Recipe::find($this->family(), $term, $needs, false, $slot), 0, 60),
+        ];
+        if ($this->text('partial', 1) === '1') {
+            $this->setLayout('partial');
+        }
+        return $this->render('planner/change', $params);
     }
 
     public function clear(): string
     {
         $this->guard();
         $from = Plan::monday($this->text('week', 10));
-        MealPlan::clearRange($this->family(), $from, date('Y-m-d', strtotime("$from +6 days")));
-        return $this->go('/planner?week=' . $from, 'Cleared the unlocked meals');
+        // clearing is a roll's cousin: it leaves today and earlier alone too
+        MealPlan::clearRange($this->family(), max($from, Plan::firstRollableDate()), date('Y-m-d', strtotime("$from +6 days")));
+        return $this->go('/planner?week=' . $from, 'Cleared the unlocked meals from tomorrow on.');
     }
 }
