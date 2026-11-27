@@ -23,7 +23,7 @@ $csrf = Ui::csrf();
 $me = (int) Application::$app->user->id === (int) $user->id;
 
 ?>
-<p class="crumb"><a href="/users">Users</a> / <?= Tools::e($user->fullName()); ?></p>
+<p class="crumb"><a class="link-grow" href="/users">Users</a> / <?= Tools::e($user->fullName()); ?></p>
 
 <div class="layout-2">
     <form class="panel form-card" method="post" action="/user">

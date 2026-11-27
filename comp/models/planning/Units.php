@@ -74,4 +74,36 @@ final class Units
 
         return trim($number . ' ' . $unit);
     }
+
+    /**
+     * An amount to COOK with, not to buy: kept close to what the recipe says, in the fractions a cook uses.
+     * ( A shopping list rounds up to whole things; a recipe does not: it needs 1 and a quarter tins, you buy 2. )
+     *
+     * Weights and volumes go to the nearest 5 once they are 50 or more, spoons and counts to the nearest quarter.
+     *
+     * @param      float   $quantity  amount, in the unit given
+     * @param      string  $unit      as stored
+     * @param      bool    $whole     an ingredient that cannot be split: rounds up to a whole one
+     *
+     * @return     string  eg "1\u{00BD} tin", "65 g", "\u{00BE} tsp", "1\u{00BC}" ( a plain count )
+     */
+    public static function scaled(float $quantity, string $unit, bool $whole = false): string
+    {
+        [$quantity, $unit] = self::normalise($quantity, $unit);
+
+        // a thing that cannot be used in part ( a tortilla ) rounds UP: you cannot cook 1 and a quarter of them
+        if ($whole && $unit !== 'g' && $unit !== 'ml') {
+            return trim(max(1, (int) ceil(round($quantity, 3))) . ' ' . $unit);
+        }
+
+        if ($unit === 'g' || $unit === 'ml') {
+            $quantity = $quantity >= 50 ? round($quantity / 5) * 5 : round($quantity);
+            return self::display(max(1.0, $quantity), $unit);
+        }
+
+        $quarters = max(1, (int) round($quantity * 4));
+        $whole = intdiv($quarters, 4);
+        $fraction = [0 => '', 1 => "\u{00BC}", 2 => "\u{00BD}", 3 => "\u{00BE}"][$quarters % 4];
+        return trim(($whole > 0 ? $whole : '') . $fraction . ' ' . $unit);
+    }
 }

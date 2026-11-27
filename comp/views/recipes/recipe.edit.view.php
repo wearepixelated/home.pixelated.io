@@ -24,7 +24,7 @@ $csrf = Ui::csrf();
 $controller = Application::$app->controller;
 
 ?>
-<p class="crumb"><a href="/recipes">Recipes</a> / <?= $is_new ? 'New' : '<a href="/recipe?id=' . (int) $recipe->id . '">' . Tools::e(Recipe::title($recipe->name)) . '</a>'; ?></p>
+<p class="crumb"><a class="link-grow" href="/recipes">Recipes</a> / <?= $is_new ? 'New' : '<a class="link-grow" href="/recipe?id=' . (int) $recipe->id . '">' . Tools::e(Recipe::title($recipe->name)) . '</a>'; ?></p>
 
 <datalist id="ingredient-names">
     <?php foreach ($ingredient_names as $name) { ?><option value="<?= Tools::e($name); ?>"><?php } ?>

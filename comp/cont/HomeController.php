@@ -95,7 +95,9 @@ abstract class HomeController extends Controller
     protected function needs(string $key, array $default): array
     {
         $sent = $_POST[$key] ?? $_GET[$key] ?? null;
-        return $sent === null ? $default : DietNeeds::clean($sent);
+        // a form of checkboxes sends nothing at all when every box is off: its marker ( <key>_sent ) says it was submitted
+        $submitted = isset($_POST[$key . '_sent']) || isset($_GET[$key . '_sent']);
+        return ($sent === null && !$submitted) ? $default : DietNeeds::clean($sent ?? []);
     }
 
     /**

@@ -58,12 +58,6 @@ def sentence_case(name):
     return ' '.join(out)
 
 
-def flags(recipe):
-    """gluten_free, garlic_free, low_fodmap. Also: Recipe::flagsFor() in PHP, the same rule."""
-    garlic = any('garlic' in i['name'].lower() and 'infused' not in i['name'].lower() for i in recipe['ingredients'])
-    return int(recipe['diet'] in ('vegan_gf', 'vegan_gf_fodmap')), int(not garlic), int(recipe['diet'] == 'vegan_gf_fodmap')
-
-
 def q(value):
     return "'" + str(value).replace('\\', '\\\\').replace("'", "''") + "'"
 
@@ -114,12 +108,11 @@ def main():
 
     lines += ['', '-- Recipes and their lines']
     for r in recipes:
-        gf, nog, fod = flags(r)
-        lines.append(f'INSERT INTO recipes (family_id, name, meal, diet, gluten_free, garlic_free, low_fodmap, method)')
-        lines.append(f'SELECT {FAMILY}, {q(r["name"])}, {q(r["meal"])}, {q(r["diet"])}, {gf}, {nog}, {fod}, {q(r["method"])} FROM DUAL')
+        lines.append(f'INSERT INTO recipes (family_id, name, meal, diet, method)')
+        lines.append(f'SELECT {FAMILY}, {q(r["name"])}, {q(r["meal"])}, {q(r["diet"])}, {q(r["method"])} FROM DUAL')
         lines.append(f'WHERE NOT EXISTS (SELECT 1 FROM recipes WHERE family_id = {FAMILY} AND name = {q(r["name"])});')
         # the method is the one thing that is always brought up to date ( steps, times, tip ), even for a recipe that already exists
-        lines.append(f'UPDATE recipes SET gluten_free = {gf}, garlic_free = {nog}, low_fodmap = {fod}, method = {q(r["method"])}, prep_minutes = {r.get("prep") if r.get("prep") is not None else "NULL"}, cook_minutes = {r.get("cook") if r.get("cook") is not None else "NULL"}, tip = {q(r["tip"]) if r.get("tip") else "NULL"} WHERE family_id = {FAMILY} AND name = {q(r["name"])};')
+        lines.append(f'UPDATE recipes SET method = {q(r["method"])}, prep_minutes = {r.get("prep") if r.get("prep") is not None else "NULL"}, cook_minutes = {r.get("cook") if r.get("cook") is not None else "NULL"}, tip = {q(r["tip"]) if r.get("tip") else "NULL"} WHERE family_id = {FAMILY} AND name = {q(r["name"])};')
         # only when the recipe was just made: it has no lines yet
         for ing in r['ingredients']:
             lines.append('INSERT IGNORE INTO recipe_ingredients (recipe_id, ingredient_id, quantity, unit)')
@@ -141,6 +134,8 @@ def main():
                 lines.append(f'UPDATE recipes SET image = {q(info["file"])}, image_credit = {q(info["credit"])}, image_source = {q(info["source"])} WHERE family_id = {FAMILY} AND name = {q(name)};')
         lines.append('')
 
+    # the flags are derived from what is now in the database: one rule, in dev/SQL/refresh_flags.sql
+    lines += ['-- Derived flags ( dev/SQL/refresh_flags.sql )', open(os.path.join(ROOT, 'dev/SQL/refresh_flags.sql')).read()]
     open(OUT, 'w').write('\n'.join(lines) + '\n')
     by = collections.Counter(r['diet'] for r in recipes)
     print(f'{len(recipes)} recipes {dict(by)}, {len(aisle)} ingredients, {photos} photos -> {os.path.relpath(OUT, ROOT)}')

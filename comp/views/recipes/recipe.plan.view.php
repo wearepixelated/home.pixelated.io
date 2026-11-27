@@ -21,7 +21,7 @@ $this->title = 'Add ' . $name . ' to the plan';
 $csrf = Ui::csrf();
 
 ?>
-<p class="crumb"><a href="/recipes">Recipes</a> / <a href="/recipe?id=<?= (int) $recipe->id; ?>"><?= Ui::e($name); ?></a></p>
+<p class="crumb"><a class="link-grow" href="/recipes">Recipes</a> / <a class="link-grow" href="/recipe?id=<?= (int) $recipe->id; ?>"><?= Ui::e($name); ?></a></p>
 <div class="page-head"><div><h1>Add to the plan</h1><p><?= Ui::e($name); ?>. Tap the day and the meal.</p></div></div>
 
 <div class="stack">

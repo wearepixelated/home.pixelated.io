@@ -20,7 +20,7 @@ include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
 $controller = Application::$app->controller;
 
 ?>
-<p class="crumb"><a href="/users">Users</a> / New user</p>
+<p class="crumb"><a class="link-grow" href="/users">Users</a> / New user</p>
 
 <form class="panel form-card" method="post" action="/user/create">
     <?= $controller->csrfField(); ?>

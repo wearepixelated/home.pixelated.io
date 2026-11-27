@@ -32,8 +32,10 @@ class Recipe extends DbModel
     public string $meal = 'dinner';
     public string $diet = 'vegan';
     public int $favourite = 0;
+    public string $animal = 'vegan';
     public int $gluten_free = 0;
     public int $garlic_free = 0;
+    public int $allium_free = 0;
     public int $low_fodmap = 0;
     public ?string $image = null;
     public ?string $image_credit = null;
@@ -52,7 +54,7 @@ class Recipe extends DbModel
 
     public function attributes(): array
     {
-        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'gluten_free', 'garlic_free', 'low_fodmap', 'image', 'image_credit', 'image_source', 'prep_minutes', 'cook_minutes', 'tip', 'source', 'method', 'active'];
+        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'animal', 'gluten_free', 'garlic_free', 'allium_free', 'low_fodmap', 'image', 'image_credit', 'image_source', 'prep_minutes', 'cook_minutes', 'tip', 'source', 'method', 'active'];
     }
 
     public function assigners(): array
@@ -73,18 +75,18 @@ class Recipe extends DbModel
     }
 
     /**
-     * @param      string[]     $needs  keep only recipes meeting all of these ( DietNeeds )
+     * @param      array        $need   keep only recipes that suit this Diet need ( none: all )
      * @param      string|null  $slot   only recipes that suit this slot ( lunch or dinner, or either )
      *
      * @return     array  rows ( id, name, meal, diet, favourite, active, ingredient_count ) for the family: name matches, favourites first
      */
-    public static function find(int $family_id, string $term = '', array $needs = [], bool $favourites = false, ?string $slot = null): array
+    public static function find(int $family_id, string $term = '', ?array $need = null, bool $favourites = false, ?string $slot = null): array
     {
-        $statement = self::prepare("SELECT recipes.id, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.gluten_free, recipes.garlic_free, recipes.low_fodmap, recipes.active, recipes.image,
+        $statement = self::prepare("SELECT recipes.id, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.animal, recipes.gluten_free, recipes.garlic_free, recipes.allium_free, recipes.low_fodmap, recipes.active, recipes.image,
                                            (SELECT COUNT(*) FROM recipe_ingredients WHERE recipe_ingredients.recipe_id = recipes.id) AS ingredient_count
                                     FROM recipes
                                     WHERE recipes.family_id = :family_id AND recipes.name LIKE :term
-                                    AND 1 = 1" . DietNeeds::sql($needs) . ($favourites ? ' AND recipes.favourite = 1' : '') . ($slot ? " AND recipes.meal IN ('both', :slot)" : '') . "
+                                    AND 1 = 1" . Diet::sql($need ?? Diet::none()) . ($favourites ? ' AND recipes.favourite = 1' : '') . ($slot ? " AND recipes.meal IN ('both', :slot)" : '') . "
                                     ORDER BY recipes.active DESC, recipes.favourite DESC, recipes.name ASC LIMIT 300");
         $statement->bindValue(':family_id', $family_id);
         $statement->bindValue(':term', '%' . $term . '%');
@@ -98,30 +100,75 @@ class Recipe extends DbModel
     /**
      * The active recipes the roll may choose from
      *
-     * @param      string[]  $needs  keep only recipes meeting all of these ( DietNeeds )
+     * @param      array  $need  keep only recipes that suit this Diet need
      *
      * @return     array  rows ( id, meal, favourite )
      */
-    public static function rollable(int $family_id, array $needs = []): array
+    public static function rollable(int $family_id, ?array $need = null): array
     {
         $statement = self::prepare("SELECT id, meal, favourite FROM recipes
-                                    WHERE family_id = :family_id AND active = 1" . DietNeeds::sql($needs) . " LIMIT 1000");
+                                    WHERE recipes.family_id = :family_id AND recipes.active = 1" . Diet::sql($need ?? Diet::none()) . " LIMIT 1000");
         $statement->bindValue(':family_id', $family_id);
         $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
     /**
-     * The three derived facts about a recipe: gluten_free and low_fodmap come from its diet label, garlic_free from its ingredients.
-     * Also: the backfill in setup_db.sql Part 4 and build_recipe_seed.py::flags(), the same rule.
+     * A recipe's name as people read it. The tier is part of a stored name only to keep two versions of one dish apart
+     * ( "Red lentil soup, gluten free" ), the flags already say it, so it is not shown twice.
+     */
+    public static function title(?string $name): string
+    {
+        return preg_replace('/,\s*(gluten free|low FODMAP)$/i', '', (string) $name);
+    }
+
+    /**
+     * The method as a list of steps: one per line, or ( for an older recipe stored as a paragraph ) one per sentence
      *
-     * @return     array  [ gluten_free, garlic_free, low_fodmap ] as 0 or 1
+     * @return     string[]  steps
+     */
+    public static function steps(?string $method): array
+    {
+        $method = trim((string) $method);
+        if ($method === '') {
+            return [];
+        }
+        $parts = str_contains($method, "\n") ? preg_split('/\R+/', $method) : preg_split('/(?<=[.!?])\s+(?=[A-Z])/', $method);
+        return array_values(array_filter(array_map('trim', $parts), fn($step) => $step !== ''));
+    }
+
+    /**
+     * Prep and cook time as one phrase for a person: "25 min", "1 h 10 min", or null when neither is known
+     */
+    public function timeLabel(): ?string
+    {
+        $total = (int) $this->prep_minutes + (int) $this->cook_minutes;
+        if ($total <= 0) {
+            return null;
+        }
+        return $total >= 60 ? intdiv($total, 60) . ' h' . ($total % 60 ? ' ' . ($total % 60) . ' min' : '') : $total . ' min';
+    }
+
+    /**
+     * The web path of a recipe's photo, or null when it has none
+     */
+    public static function imageUrl(?string $file): ?string
+    {
+        return $file ? '/assets/media/recipes/' . rawurlencode($file) : null;
+    }
+
+    /**
+     * The derived facts about a recipe: gluten_free and low_fodmap come from its diet label, garlic_free and allium_free from its ingredients.
+     * Also: dev/SQL/refresh_flags.sql, the same rule for every recipe at once. Keep the two in step.
+     *
+     * @return     array  [ gluten_free, garlic_free, allium_free, low_fodmap ] as 0 or 1
      */
     public static function flagsFor(string $diet, array $lines): array
     {
         return [
             'gluten_free' => (int) in_array($diet, ['vegan_gf', 'vegan_gf_fodmap'], true),
             'garlic_free' => (int) !self::hasGarlic($lines),
+            'allium_free' => (int) !self::hasAllium($lines),
             'low_fodmap' => (int) ($diet === 'vegan_gf_fodmap'),
         ];
     }
@@ -136,7 +183,7 @@ class Recipe extends DbModel
             return;
         }
         $flags = self::flagsFor($recipe->diet, self::lines($id));
-        $statement = self::prepare("UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, low_fodmap = :low_fodmap
+        $statement = self::prepare("UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, allium_free = :allium_free, low_fodmap = :low_fodmap
                                     WHERE id = :id AND family_id = :family_id");
         foreach ($flags as $key => $value) {
             $statement->bindValue(':' . $key, $value);
@@ -161,6 +208,19 @@ class Recipe extends DbModel
     }
 
     /**
+     * Does a list of ingredient lines have any allium ( garlic, onion, shallot, leek, chive, scallion; spring onion and garlic oil count )
+     */
+    public static function hasAllium(array $lines): bool
+    {
+        foreach ($lines as $line) {
+            if (preg_match('/garlic|onion|shallot|leek|chive|scallion/i', (string) $line['name'])) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
      * Flip a recipe's favourite flag
      */
     public static function toggleFavourite(int $family_id, int $id): bool
@@ -178,7 +238,7 @@ class Recipe extends DbModel
      */
     public static function lines(int $recipe_id): array
     {
-        $statement = self::prepare("SELECT ingredients.name, recipe_ingredients.quantity, recipe_ingredients.unit
+        $statement = self::prepare("SELECT ingredients.name, ingredients.whole, recipe_ingredients.quantity, recipe_ingredients.unit
                                     FROM recipe_ingredients
                                     JOIN ingredients ON ingredients.id = recipe_ingredients.ingredient_id
                                     WHERE recipe_ingredients.recipe_id = :recipe_id

@@ -13,8 +13,11 @@
 namespace homeadmin\models\planning;
 
 use homeadmin\models\Absence;
+use homeadmin\models\Diet;
+use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
 use homeadmin\models\MealPlan;
+use homeadmin\models\PlanWeek;
 use homeadmin\models\Person;
 use homeadmin\models\Recipe;
 use homeadmin\models\ShoppingItem;
@@ -52,18 +55,24 @@ final class Plan
     }
 
     /**
-     * Monday of the week holding a date ( today when the date is blank or not a date )
+     * The first day of the week holding a date ( today when the date is blank or not a date ). A week starts on the family's
+     * week_start_day ( 1 Monday .. 7 Sunday ) and runs seven days.
+     *
+     * @param      int|null  $start_day  1 to 7, or null for the family's
      */
-    public static function monday(?string $date): string
+    public static function weekStart(?string $date, ?int $start_day = null): string
     {
+        $start_day = min(7, max(1, $start_day ?? (int) Family::current()->week_start_day));
         $time = ($date && preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) && strtotime($date)) ? strtotime($date) : time();
-        return date('Y-m-d', strtotime('monday this week', $time));
+        $back = ((int) date('N', $time) - $start_day + 7) % 7;
+        return date('Y-m-d', strtotime("-$back days", $time));
     }
 
     /**
      * Everything the planner page draws for a date range
      *
-     * @return     array  people, dates, plan ( "date|slot" => row ), eating ( "date|slot" => [ person id => serving ] ), absences
+     * @return     array  people, dates, plan ( "date|slot" => row ), ingredients ( recipe id => [ ingredient id => name ] ), eating ( "date|slot" => [ person id => serving ] ), absences,
+     *                    person_needs ( person id => Diet need ), needs ( "date|slot" => the Diet need that meal must suit: everyone eating it, plus the week's extras )
      */
     public static function view(int $family_id, string $from, string $to): array
     {
@@ -71,96 +80,121 @@ final class Plan
         $absences = Absence::overlapping($family_id, $from, $to);
         $dates = self::dates($from, $to);
 
+        $person_needs = Person::needsOf($people);
+        $extras = [];
         $eating = [];
+        $needs = [];
         foreach ($dates as $date) {
+            $week = self::weekStart($date);
+            $extras[$week] ??= DietNeeds::toNeed(PlanWeek::extras($family_id, $week));
             foreach (array_keys(MealPlan::SLOTS) as $slot) {
-                $eating[$date . '|' . $slot] = Eating::at($people, $absences, $date, $slot);
+                $key = $date . '|' . $slot;
+                $eating[$key] = Eating::at($people, $absences, $date, $slot);
+                $needs[$key] = Diet::combine($extras[$week], ...array_map(fn($id) => $person_needs[$id], array_keys($eating[$key])));
             }
+        }
+
+        $plan = MealPlan::between($family_id, $from, $to);
+        // what is in each planned recipe ( id => name ), so a meal can be checked against the ingredients people avoid
+        $ingredients = [];
+        foreach (Recipe::linesFor(array_filter(array_column($plan, 'recipe_id'))) as $recipe_id => $lines) {
+            $ingredients[$recipe_id] = array_column($lines, 'name', 'ingredient_id');
         }
 
         return [
             'people' => $people,
             'dates' => $dates,
-            'plan' => MealPlan::between($family_id, $from, $to),
+            'plan' => $plan,
+            'ingredients' => $ingredients,
             'eating' => $eating,
             'absences' => $absences,
+            'person_needs' => $person_needs,
+            'needs' => $needs,
         ];
     }
 
     /**
      * Roll: fill every empty, unlocked slot in a range. With $redo the unlocked meals are cleared first, so the
-     * whole range is dealt again and only locked meals stay.
+     * whole range is dealt again and only locked meals stay. Never touches today or earlier.
+     *
+     * Each meal is rolled for who is eating it ( their needs together, plus the week's extras ), so a dinner without Holly can
+     * be gluten free-less, and a week marked "also low FODMAP" is low FODMAP throughout.
      *
      * @param      string|null  $only_slot  fill just lunch or dinner ( the re-roll of one slot )
-     * @param      string[]     $needs      only recipes meeting all of these ( DietNeeds ), none for every recipe
      *
-     * @return     int  slots filled
+     * @return     array  [ slots filled, slots left empty because no recipe suited them ]
      */
-    public static function roll(int $family_id, string $from, string $to, bool $redo, ?string $only_slot = null, array $needs = []): int
+    public static function roll(int $family_id, string $from, string $to, bool $redo, ?string $only_slot = null): array
     {
         // never today or earlier, whatever range was asked for
         $from = max($from, self::firstRollableDate());
         if ($to < $from) {
-            return 0;
-        }
-
-        $gap = max(0, (int) (Family::current()->repeat_gap ?? 7));
-        $pool = Recipe::rollable($family_id, $needs);
-        $recipes = array_column($pool, 'meal', 'id');
-        $weights = array_map(fn($row) => $row['favourite'] ? Roller::FAVOURITE_WEIGHT : 1, array_column($pool, null, 'id'));
-        if (!$recipes) {
-            return 0;
+            return [0, 0];
         }
 
         if ($redo) {
             MealPlan::clearRange($family_id, $from, $to);
         }
 
-        $plan = MealPlan::between($family_id, $from, $to);
-        $slots = [];
-        foreach (self::dates($from, $to) as $date) {
+        $view = self::view($family_id, $from, $to);
+        // the slots to fill, grouped by what they must suit ( one pool of recipes per group )
+        $groups = [];
+        foreach ($view['dates'] as $date) {
             foreach (array_keys(MealPlan::SLOTS) as $slot) {
-                if (($only_slot === null || $only_slot === $slot) && empty($plan[$date . '|' . $slot]['recipe_id'])) {
-                    $slots[] = ['date' => $date, 'slot' => $slot];
+                $key = $date . '|' . $slot;
+                if (($only_slot === null || $only_slot === $slot) && empty($view['plan'][$key]['recipe_id'])) {
+                    $groups[Diet::signature($view['needs'][$key])]['need'] = $view['needs'][$key];
+                    $groups[Diet::signature($view['needs'][$key])]['slots'][] = ['date' => $date, 'slot' => $slot];
                 }
             }
         }
 
-        // meals already planned in the range, and those either side of it, all count towards the gap
-        $around = MealPlan::recipesBetween(
-            $family_id,
-            date('Y-m-d', strtotime("$from -$gap days")),
-            date('Y-m-d', strtotime("$to +$gap days"))
-        );
+        $gap = max(0, (int) (Family::current()->repeat_gap ?? 7));
+        // meals already planned in the range, and those either side of it, all count towards the gap ( and so do the ones this roll places )
+        $around = MealPlan::recipesBetween($family_id, date('Y-m-d', strtotime("$from -$gap days")), date('Y-m-d', strtotime("$to +$gap days")));
 
-        $filled = (new Roller())->fill($slots, $around, $recipes, $gap, $weights);
-        foreach ($filled as $key => $recipe_id) {
-            [$date, $slot] = explode('|', $key);
-            MealPlan::place($family_id, $date, $slot, $recipe_id, false);
+        $filled = 0;
+        $wanted = 0;
+        foreach ($groups as $group) {
+            $wanted += count($group['slots']);
+            $pool = Recipe::rollable($family_id, $group['need']);
+            if (!$pool) {
+                continue;
+            }
+            $recipes = array_column($pool, 'meal', 'id');
+            $weights = array_map(fn($row) => $row['favourite'] ? Roller::FAVOURITE_WEIGHT : 1, array_column($pool, null, 'id'));
+            foreach ((new Roller())->fill($group['slots'], $around, $recipes, $gap, $weights) as $key => $recipe_id) {
+                [$date, $slot] = explode('|', $key);
+                MealPlan::place($family_id, $date, $slot, $recipe_id, false);
+                $around[] = ['date' => $date, 'recipe_id' => $recipe_id];
+                $filled++;
+            }
         }
 
-        return count($filled);
+        return [$filled, $wanted - $filled];
     }
 
     /**
-     * Build the shopping list for a range from the plan, scaled by who is eating each meal
+     * Build a shop's list for a range from the plan, scaled by who is eating each meal. A meal that has already been eaten
+     * ( an earlier day, or today once its time has come ) adds nothing.
      *
-     * @return     int  rows on the list from the plan
+     * @return     array  [ things on the list from the plan, meals counted ]
      */
-    public static function buildShopping(int $family_id, string $from, string $to): int
+    public static function buildShopping(int $family_id, int $shop_id, string $from, string $to, MealTimes $times, \DateTimeInterface $now): array
     {
         $view = self::view($family_id, $from, $to);
 
         $meals = [];
         foreach ($view['plan'] as $key => $row) {
-            if (!empty($row['recipe_id'])) {
-                $meals[] = ['recipe_id' => (int) $row['recipe_id'], 'factor' => array_sum($view['eating'][$key] ?? [])];
+            if (empty($row['recipe_id']) || $times->isPast($row['plan_date'], $row['slot'], $now)) {
+                continue;
             }
+            $meals[] = ['recipe_id' => (int) $row['recipe_id'], 'factor' => array_sum($view['eating'][$key] ?? [])];
         }
 
         $rows = Shopping::build($meals, Recipe::linesFor(array_column($meals, 'recipe_id')));
-        ShoppingItem::replacePlanRows($family_id, $rows);
+        ShoppingItem::replacePlanRows($family_id, $shop_id, $rows);
 
-        return count($rows);
+        return [count($rows), count($meals)];
     }
 }

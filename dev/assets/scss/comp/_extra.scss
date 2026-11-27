@@ -125,3 +125,212 @@ a.round { text-decoration: none; font: 600 var(--t-h3)/1 var(--display); }
 .day.past .day-head { opacity: .5; }
 .hero.is-done { opacity: .72; }
 .hero .meal-label .when { font: 500 var(--t-lead) var(--body); opacity: .85; margin-left: var(--s2); }
+
+// ---- shopping: which shop this is
+.shop-for { font-size: var(--t-lead); color: var(--text); margin-top: var(--s2); }
+.shop-for b { font-family: var(--display); }
+.page-head .muted { margin-top: var(--s1); }
+.finish-hint { margin: calc(var(--s3) * -1) 0 var(--s4); }
+a.chip { display: inline-flex; align-items: center; text-decoration: none; }
+
+// ---- the roll's "recipes must be" checkboxes
+fieldset.needs { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s2); }
+fieldset.needs legend { padding: 0; }
+.pill.need { font-size: var(--t-small); }
+
+// ---- this week's diet: visible, above the week
+.diet-bar .diet-label { font: 600 var(--t-lead)/1 var(--display); }
+.diet-bar .chips .chip { min-height: 48px; padding: 0 var(--s4); }
+.roll-btn small { font: 500 var(--t-small)/1.1 var(--body); opacity: .8; }
+// a planned meal that does not meet the week's diet
+.m-warn { display: inline-flex; align-items: center; gap: var(--s1); color: var(--rose); font: 600 var(--t-small)/1.2 var(--body); }
+.m-warn .icon { width: 18px; height: 18px; }
+
+// ---- the planner controls: two fixed rows. Nothing in them changes size when the diet changes, so the week never moves.
+// Row 1: "This week is" + the four diet chips + a fixed-width slot ( the household pill, or the way back ).
+// Row 2: Roll ( one fixed width, its second line cut with an ellipsis, the whole sentence is the tooltip ) + Options, and Shop.
+.week-controls { display: flex; flex-direction: column; gap: var(--s3); margin: 0 0 var(--s5); }
+.diet-bar { display: grid; grid-template-columns: auto 1fr 15rem; align-items: center; gap: var(--s3) var(--s5); padding: var(--s3) var(--s5); background: var(--surface); border-radius: var(--r); min-height: 80px; }
+.diet-bar .diet-source { display: flex; justify-content: flex-end; }
+.diet-bar .diet-source .btn { min-height: 48px; padding: 0 var(--s4); }
+.week-actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s3); min-height: 72px; }
+.week-actions .roll-form { flex: none; display: flex; align-items: center; gap: var(--s2); }
+.week-actions > form:last-child { margin-left: auto; }
+.roll-btn { width: 21rem; justify-content: flex-start; min-height: 72px; }
+.roll-btn > span { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.roll-btn small { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 900px) { .diet-bar { grid-template-columns: 1fr; } .diet-bar .diet-source { justify-content: flex-start; } .week-actions > form:last-child { margin-left: 0; } }
+
+// ---- the top bar must fit a laptop: the clock goes first, then the nav tightens
+.diet-bar .diet-source { min-height: 48px; align-items: center; }
+@media (max-width: 1280px) {
+    .clock { display: none; }
+    .nav { margin-left: var(--s2); }
+    .nav a { padding: 0 var(--s4); font-size: var(--t-body); }
+    .topbar { padding-left: var(--s5); padding-right: var(--s5); gap: var(--s4); }
+}
+@media (max-width: 1040px) {
+    .nav a { padding: 0 var(--s3); }
+    .logo { font-size: 1.625rem; }
+}
+
+// ---- a recipe: who it is cooked for
+.cooking-for { display: flex; flex-direction: column; gap: var(--s3); margin: 0 0 var(--s4); padding: var(--s4) var(--s5); background: var(--surface); border-radius: var(--r); }
+.cooking-for .eaters { gap: var(--s4); }
+.cooking-for .eater { flex-direction: row; gap: var(--s2); min-width: 0; }
+.cooking-for .eater .badge { --badge: 44px; }
+.cooking-for .portions { font-size: var(--t-lead); }
+.cooking-for .portions b { font: 700 var(--t-h3)/1 var(--display); }
+.portions-form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.portions-form .field { width: 8rem; min-height: 48px; }
+.portions-form .btn { min-height: 48px; padding: 0 var(--s4); }
+
+// ---- People
+.people-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: var(--s5); align-items: start; margin-top: var(--s5); }
+.person-card { display: flex; flex-direction: column; gap: var(--s4); padding: var(--s5) var(--s6); background: var(--surface); border-radius: var(--r-lg); border-top: 8px solid var(--p, var(--line)); }
+.person-card h2 { font-size: var(--t-h3); display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; }
+.person-card h3 { font: 600 var(--t-lead)/1.2 var(--display); }
+.person-card .form { max-width: none; }
+.person-top { display: flex; align-items: center; gap: var(--s5); }
+.person-top .badge { --badge: 96px; }
+.person-top .photo-pick { flex: 1; display: flex; flex-direction: column; gap: var(--s2); }
+.needs-set { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s2); }
+.needs-set legend { padding: 0; margin-bottom: var(--s2); }
+.flags { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s4); }
+.flags .switch { min-height: 52px; font-size: var(--t-body); }
+.avoid-set { display: flex; flex-direction: column; gap: var(--s3); padding-top: var(--s4); border-top: 2px solid var(--line); }
+.avoid-set .chips form.inline { display: contents; }
+.avoid-set .chip { display: inline-flex; align-items: center; gap: var(--s2); min-height: 48px; }
+.avoid-set .chip .icon { width: 18px; height: 18px; }
+.avoid-add { display: flex; gap: var(--s2); }
+.avoid-add .field { flex: 1; }
+@media (max-width: 560px) { .people-grid { grid-template-columns: 1fr; } .flags { grid-template-columns: 1fr; } }
+
+// ---- Ingredients
+.rows-head, .ing-edit { display: grid; grid-template-columns: minmax(0, 1fr) 220px 150px 150px; gap: var(--s4); align-items: center; }
+.rows-head { padding: 0 var(--s5); color: var(--muted); font: 600 var(--t-small)/1 var(--display); margin-bottom: var(--s2); }
+.rows-head span:nth-child(n+3), .ing-edit .switch { justify-self: center; }
+.ing-edit { min-height: 72px; }
+.ing-edit .field { min-height: 52px; font-size: var(--t-body); }
+.ing-edit .name { font: 600 var(--t-lead)/1.2 var(--display); }
+@media (max-width: 800px) { .rows-head { display: none; } .ing-edit { grid-template-columns: 1fr 1fr; } .ing-edit .name { grid-column: 1 / -1; } }
+
+// ---- Away grid: a dot is a button ( a 44px target around the 22px dot )
+.pip-btn { display: grid; place-items: center; width: 40px; height: 40px; margin: 0; padding: 0; background: none; border: 0; border-radius: 50%; cursor: pointer; }
+.pip-btn:hover .pip, .pip-btn:focus-visible .pip { transform: scale(1.25); }
+.pip-btn:focus-visible { outline: 3px solid var(--focus, var(--primary)); outline-offset: -2px; }
+.pip-btn .pip { transition: transform .12s ease; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .pip-btn .pip { transition: none; } }
+
+// ---- People: expanders, and the picture's camera
+.fold { margin-top: var(--s5); }
+.fold > summary { list-style: none; cursor: pointer; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s4); flex-wrap: wrap; padding: var(--s4) var(--s6); background: var(--surface); border-radius: var(--r-lg); font: 600 var(--t-h3)/1.2 var(--display); }
+.fold-head .muted { font: 400 var(--t-body)/1.3 var(--body); }
+.fold-head::after { content: "Edit"; margin-left: auto; font: 600 var(--t-body)/1 var(--body); color: var(--primary); }
+.fold[open] > .fold-head { border-radius: var(--r-lg) var(--r-lg) 0 0; }
+.fold[open] > .fold-head::after { content: "Close"; }
+.fold[open] > .person-card { margin-top: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
+.fold-add > summary { display: inline-flex; }
+.fold-add[open] > summary { margin-bottom: var(--s4); }
+.fold-add > .person-card { max-width: 640px; }
+.photo-edit { position: relative; flex: none; }
+.photo-btn { position: absolute; right: -6px; bottom: -6px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--primary); color: var(--primary-ink); cursor: pointer; border: 3px solid var(--surface); }
+.photo-btn .icon { width: 22px; height: 22px; }
+.photo-btn:focus-within { outline: 3px solid var(--focus, var(--primary)); outline-offset: 2px; }
+.photo-btn:hover { filter: brightness(1.1); }
+.photo-note { display: flex; flex-direction: column; gap: var(--s2); }
+
+// ---- a date range in a page header ( Away, Planner ): bold and in the text colour
+.page-head .range { font-weight: 700; color: var(--text); }
+
+// ---- Away grid: air between the weekday and the date ( the weekday is a pill on today, so it gets padding of its own too )
+.matrix .col-h b { margin-bottom: var(--s2); padding: var(--s1) 0; }
+
+// ---- a long drop-down turned into a searchable list ( 96_search_select.script.js ); the real <select> stays, hidden, holding the value
+.ss { position: relative; flex: 1; min-width: 0; }
+.ss-native { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.ss-btn { width: 100%; text-align: left; cursor: pointer; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-right: var(--s7);
+          background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+          background-repeat: no-repeat; background-position: right var(--s4) center; background-size: 20px; }
+.ss-panel { position: absolute; z-index: 30; left: 0; min-width: min(320px, 90vw); width: max-content; max-width: 90vw; top: calc(100% + var(--s1)); display: flex; flex-direction: column; gap: var(--s2); padding: var(--s2);
+            background: var(--surface-2, var(--surface)); border: 2px solid var(--line); border-radius: var(--r); box-shadow: 0 12px 32px rgba(0, 0, 0, .35); }
+.ss-panel[hidden] { display: none; }
+.ss-search { min-height: 48px; }
+.ss-list { list-style: none; margin: 0; padding: 0; max-height: 320px; overflow-y: auto; }
+.ss-list li { display: flex; align-items: center; min-height: 44px; padding: 0 var(--s4); border-radius: var(--r-sm); cursor: pointer; }
+.ss-list li.on { background: var(--primary); color: var(--primary-ink); }
+.ss-list li[aria-selected="true"]::after { content: "\2713"; margin-left: auto; }
+.ss-list li.ss-none { color: var(--muted); cursor: default; }
+
+// ---- the planner's "nothing planned" note: air between it and the week
+.week-empty { margin-bottom: var(--s6); }
+
+// ---- Ingredients filter bar
+.list-filter { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); margin: 0 0 var(--s5); }
+.list-filter .field { width: auto; flex: 1 1 260px; max-width: 360px; }
+.list-filter select.field { flex: 0 0 220px; }
+.list-filter .muted { margin-left: auto; }
+.rows .ing-edit[hidden] { display: none; }
+
+// the Ingredients rows are a grid ( the older .rows li rule makes every list row a flex row, so this needs the extra class to win )
+.rows .ing-edit { display: grid; grid-template-columns: minmax(0, 1fr) 220px 150px 150px; gap: var(--s4); align-items: center; }
+@media (max-width: 800px) { .rows .ing-edit { grid-template-columns: 1fr 1fr; } }
+
+// ---- a pip with a picture: the person's face in a ring of their colour ( Ui::pip )
+.pip.has-photo { width: 28px; height: 28px; padding: 0; background: var(--p); }
+.matrix .pip.has-photo { width: 32px; height: 32px; }
+.pip.has-photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.pip.has-photo.away { background: transparent; opacity: .55; }
+.pip.has-photo.away img { filter: grayscale(1); opacity: .6; }
+.pips:has(.has-photo) { gap: var(--s1); }
+// a hidden note must stay hidden ( .empty is a flex box, which would otherwise win )
+.empty[hidden] { display: none; }
+
+// ---- Planner: nothing moves. A meal card has fixed rows ( label with the warning beside it, a name with room for two lines, the pips )
+// so a warning, a long name or a missing picture never changes a card's height or pushes the next one down.
+.meal { height: 168px; min-height: 168px; align-items: center; }
+.meal .m-text { flex: 1; height: 100%; justify-content: center; gap: var(--s2); }
+.meal .m-label { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); height: 22px; min-width: 0; }
+.meal .m-when { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.meal .m-warn-row { display: flex; align-items: center; height: 20px; min-width: 0; }
+.meal .m-warn { display: block; max-width: 100%; padding-bottom: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.meal .m-warn::after { bottom: 1px; }
+.meal .m-warn .icon { flex: none; vertical-align: -3px; margin-right: var(--s1); }
+.meal .m-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; height: calc(2 * 1.15em); }
+.meal .pips { display: flex; align-items: center; gap: var(--s1); height: 30px; }
+// the one-line hint sits in the controls row ( which has a fixed height ), between Roll and Shop
+.week-hint { flex: 1 1 0; min-width: 0; margin: 0; padding: 0 var(--s3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+// ---- hover on a pip names the person ( and says when they are away ). Shown on the meal cards; the Away grid has its own titles.
+.pips .pip { position: relative; }
+.pips .pip[data-tip]::after {
+  content: attr(data-tip); position: absolute; left: 50%; bottom: calc(100% + var(--s2)); transform: translateX(-50%);
+  padding: var(--s1) var(--s3); border-radius: var(--r-sm); background: var(--text); color: var(--bg); font: 600 var(--t-small)/1.4 var(--body);
+  white-space: nowrap; pointer-events: none; opacity: 0; z-index: 20; transition: opacity .1s ease;
+}
+.pips .pip[data-tip]:hover::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .pips .pip[data-tip]::after { transition: none; } }
+
+// air under the last day, before the footer
+.week { margin-bottom: var(--s7); }
+
+// an orange heads-up ( someone away for this meal could not eat it ) beside the red warning ( someone eating it could not )
+.meal .m-warn-row { gap: var(--s3); }
+.meal .m-warn.m-note { color: var(--orange); flex: 0 1 auto; }
+.meal .m-warn:not(.m-note) { flex: 0 1 auto; }
+
+// ---- Profile
+.profile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: var(--s5); align-items: start; margin-top: var(--s5); max-width: 1100px; }
+.profile-grid .person-card { border-top-color: var(--p, var(--line)); }
+.who { display: flex; align-items: center; gap: var(--s5); }
+.who .badge { --badge: 96px; flex: none; }
+.who-text { display: flex; flex-direction: column; gap: var(--s2); min-width: 0; }
+.who-name { font: 700 var(--t-h3)/1.2 var(--display); }
+.who-text p { margin: 0; overflow-wrap: anywhere; }
+
+// ---- Away grid: every dot ( plain or a picture ) is the same size and the same step, so rows are level and nothing overlaps
+.matrix .pip, .matrix .pip.has-photo { width: 30px; height: 30px; }
+.matrix .cell { gap: var(--s1); padding: var(--s1) 0; }
+.matrix > .badge { justify-self: center; }

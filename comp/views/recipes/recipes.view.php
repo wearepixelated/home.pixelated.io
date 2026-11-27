@@ -8,16 +8,20 @@
  * @Project: home.pixelated.io
 
  * Recipes: cards with a photo or a plate, a heart on each, one filter at a time.
- * Needs: $recipes, $total, $limit, $term, $filter.
+ * Needs: $recipes, $total, $limit, $term, $needs, $favourites, $suits ( "us" and each person's name => the chip keys they need ).
 
 ------------------------------------------------------------------------------*/
 
 use homeadmin\core\Ui;
+use homeadmin\models\DietNeeds;
 use homeadmin\models\Recipe;
 
 $this->title = 'Recipes';
 $csrf = Ui::csrf();
-$filters = ['' => 'All', 'fav' => 'Favourites'] + Recipe::FILTERS;
+// every chip is a link to the same page with one thing switched: toggles that combine ( gluten free AND garlic free AND favourites )
+// "needs" is always present, even empty: that is how the page ( and 97_home.script.js, which remembers the selection ) tells "All" from "never chose"
+$url = fn(array $n, bool $fav, int $limit = 0) => '/recipes?' . http_build_query(array_filter(['q' => $term, 'fav' => $fav ? 1 : null, 'n' => $limit ?: null], fn($v) => $v !== null && $v !== '') + ['needs' => DietNeeds::query($n)]);
+$none = !$needs && !$favourites;
 
 ?>
 <div class="page-head">
@@ -31,15 +35,21 @@ $filters = ['' => 'All', 'fav' => 'Favourites'] + Recipe::FILTERS;
 <form class="toolbar" method="get" action="/recipes" role="search">
     <label class="visually-hidden" for="recipe-q">Search recipes</label>
     <input class="field" id="recipe-q" name="q" type="search" value="<?= Ui::e($term); ?>" placeholder="Search recipes or where they are from">
-    <div class="chips" role="group" aria-label="Filter">
-        <?php foreach ($filters as $value => $label) { ?>
-            <button class="chip" type="submit" name="f" value="<?= Ui::e($value); ?>" aria-pressed="<?= (string) $filter === (string) $value ? 'true' : 'false'; ?>"><?= Ui::e($label); ?></button>
+    <input type="hidden" name="needs" value="<?= Ui::e(DietNeeds::query($needs)); ?>"><input type="hidden" name="fav" value="<?= $favourites ? 1 : ''; ?>">
+    <div class="chips" role="group" aria-label="Filter recipes">
+        <a class="chip" href="<?= $url([], false); ?>" aria-pressed="<?= $none ? 'true' : 'false'; ?>">All</a>
+        <?php foreach ($suits as $who => $keys) { if (!$keys) { continue; } // someone who needs nothing would be the same as All ?>
+            <a class="chip" href="<?= $url($keys, false); ?>" aria-pressed="<?= ($needs === $keys && !$favourites) ? 'true' : 'false'; ?>" title="<?= Ui::e(implode(', ', array_map(fn($k) => DietNeeds::LABELS[$k], $keys)) ?: 'Anything'); ?>">Suits <?= Ui::e($who); ?></a>
+        <?php } ?>
+        <a class="chip" href="<?= $url($needs, !$favourites); ?>" aria-pressed="<?= $favourites ? 'true' : 'false'; ?>">Favourites</a>
+        <?php foreach (DietNeeds::LABELS as $key => $label) { ?>
+            <a class="chip" href="<?= $url(DietNeeds::toggled($needs, $key), $favourites); ?>" aria-pressed="<?= in_array($key, $needs, true) ? 'true' : 'false'; ?>"><?= Ui::e($label); ?></a>
         <?php } ?>
     </div>
 </form>
 
 <?php if (!$recipes) { ?>
-    <div class="empty"><p><?= $term === '' && $filter === '' ? 'No recipes yet.' : 'Nothing matches that.'; ?></p><a class="btn" href="/recipe/edit">Add a recipe</a></div>
+    <div class="empty"><p><?= $term === '' && $none ? 'No recipes yet.' : 'Nothing meets all of those. Switch one off.'; ?></p><a class="btn" href="/recipe/edit">Add a recipe</a></div>
 <?php } else { ?>
     <div class="grid" data-region="recipes">
         <?php foreach ($recipes as $recipe) { ?>
@@ -48,7 +58,7 @@ $filters = ['' => 'All', 'fav' => 'Favourites'] + Recipe::FILTERS;
                     <?= Ui::dish($recipe, '', true); ?>
                     <div class="c-body">
                         <span class="c-name"><?= Ui::e(Recipe::title($recipe['name'])); ?></span>
-                        <span class="pill diet-<?= Ui::e($recipe['diet']); ?>"><?= Ui::e(Recipe::DIETS[$recipe['diet']] ?? ''); ?></span>
+                        <span class="chips"><?= Ui::needs($recipe); ?></span>
                     </div>
                 </a>
                 <form method="post" action="/recipe/favourite">
@@ -59,6 +69,6 @@ $filters = ['' => 'All', 'fav' => 'Favourites'] + Recipe::FILTERS;
         <?php } ?>
     </div>
     <?php if ($total > count($recipes)) { ?>
-        <div class="more"><a class="btn" href="/recipes?q=<?= urlencode($term); ?>&f=<?= urlencode($filter); ?>&n=<?= $limit + 48; ?>">Show more</a></div>
+        <div class="more"><a class="btn" href="<?= $url($needs, $favourites, $limit + 48); ?>">Show more</a></div>
     <?php } ?>
 <?php } ?>

@@ -29,9 +29,10 @@ class IngredientsController extends HomeController
         $this->guard();
         $aisles = $this->list('aisle');
         $staples = $this->list('staple');
+        $wholes = $this->list('whole');
 
         foreach ($aisles as $id => $aisle) {
-            Ingredient::classify($this->family(), (int) $id, (string) $aisle, isset($staples[$id]));
+            Ingredient::classify($this->family(), (int) $id, (string) $aisle, isset($staples[$id]), isset($wholes[$id]));
         }
         return $this->go('/ingredients', 'Saved');
     }

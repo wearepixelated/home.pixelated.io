@@ -50,7 +50,8 @@ class MealPlan extends DbModel
      */
     public static function between(int $family_id, string $from, string $to): array
     {
-        $statement = self::prepare("SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image, recipes.image_credit AS recipe_credit, recipes.diet AS recipe_diet
+        $statement = self::prepare("SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image, recipes.image_credit AS recipe_credit, recipes.diet AS recipe_diet,
+                                           recipes.animal AS recipe_animal, recipes.gluten_free AS recipe_gluten_free, recipes.garlic_free AS recipe_garlic_free, recipes.allium_free AS recipe_allium_free, recipes.low_fodmap AS recipe_low_fodmap
                                     FROM meal_plan
                                     LEFT JOIN recipes ON recipes.id = meal_plan.recipe_id
                                     WHERE meal_plan.family_id = :family_id AND meal_plan.plan_date BETWEEN :from_date AND :to_date

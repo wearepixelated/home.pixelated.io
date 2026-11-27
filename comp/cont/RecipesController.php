@@ -12,7 +12,12 @@
 
 namespace homeadmin\cont;
 
+use homeadmin\models\Diet;
+use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
+use homeadmin\models\Person;
+use homeadmin\models\MealPlan;
+use homeadmin\models\planning\Plan;
 use homeadmin\models\Ingredient;
 use homeadmin\models\Recipe;
 
@@ -31,7 +36,15 @@ class RecipesController extends HomeController
         $needs = $this->needs('needs', []);
         $favourites = $this->text('fav', 1) === '1';
         $limit = max(self::PAGE_SIZE, min(300, $this->int('n') ?: self::PAGE_SIZE));
-        $all = Recipe::find($this->family(), $term, $needs, $favourites);
+        $all = Recipe::find($this->family(), $term, DietNeeds::toNeed($needs), $favourites);
+
+        // the chips "Suits us" and "Suits <name>": what the table, or one person, needs
+        $people = Person::forFamily($this->family());
+        $person_needs = Person::needsOf($people);
+        $suits = ['us' => DietNeeds::fromNeed(Diet::combine(...array_values($person_needs)))];
+        foreach ($people as $person) {
+            $suits[$person['name']] = DietNeeds::fromNeed($person_needs[(int) $person['id']]);
+        }
 
         return $this->render('recipes/recipes', [
             'recipes' => array_slice($all, 0, $limit),
@@ -40,7 +53,7 @@ class RecipesController extends HomeController
             'term' => $term,
             'needs' => $needs,
             'favourites' => $favourites,
-            'household' => Family::current()->needs(),
+            'suits' => $suits,
         ]);
     }
 
@@ -55,11 +68,30 @@ class RecipesController extends HomeController
         }
 
         $lines = Recipe::lines((int) $recipe->id);
+
+        // who is it cooked for: the people eating ( or the people eating that meal, when opened from a meal ), or a number typed in
+        $date = $this->date('date');
+        $slot = $this->text('slot', 6);
+        $meal = ($date && isset(MealPlan::SLOTS[$slot])) ? [$date, $slot] : null;
+        $view = Plan::view($this->family(), $meal[0] ?? date('Y-m-d'), $meal[0] ?? date('Y-m-d'));
+        $eating_ids = $meal ? array_keys($view['eating'][$meal[0] . '|' . $meal[1]] ?? []) : array_map(fn($p) => (int) $p['id'], $view['people']);
+        $factor = $meal ? array_sum($view['eating'][$meal[0] . '|' . $meal[1]] ?? []) : array_sum(array_column($view['people'], 'serving'));
+        $override = (float) str_replace(',', '.', $this->text('portions', 6));
+        if ($override > 0) {
+            $factor = min(40.0, round($override * 4) / 4);
+        }
+
         return $this->render('recipes/recipe', [
             'recipe' => $recipe,
             'lines' => $lines,
             'steps' => Recipe::steps($recipe->method),
             'has_garlic' => Recipe::hasGarlic($lines),
+            'people' => $view['people'],
+            'eating_ids' => $eating_ids,
+            'factor' => $factor > 0 ? $factor : 1.0,
+            'nobody' => $factor <= 0 && $override <= 0,
+            'override' => $override > 0,
+            'meal' => $meal,
         ]);
     }
 

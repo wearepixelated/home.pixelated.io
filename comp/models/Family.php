@@ -23,9 +23,7 @@ class Family extends DbModel
     public int $id = 0;
     public string $name = '';
     public int $repeat_gap = 7;
-    public int $need_gluten_free = 1;
-    public int $need_garlic_free = 1;
-    public int $need_low_fodmap = 0;
+    public int $week_start_day = 1;
     public string $lunch_time = '12:00:00';
     public string $dinner_time = '17:00:00';
 
@@ -36,7 +34,7 @@ class Family extends DbModel
 
     public function attributes(): array
     {
-        return ['name', 'repeat_gap', 'need_gluten_free', 'need_garlic_free', 'need_low_fodmap', 'lunch_time', 'dinner_time'];
+        return ['name', 'repeat_gap', 'week_start_day', 'lunch_time', 'dinner_time'];
     }
 
     public function assigners(): array
@@ -54,16 +52,6 @@ class Family extends DbModel
         return [
             'name' => [self::RULE_REQUIRED, [self::RULE_MAX, 'max' => 80]],
         ];
-    }
-
-    /**
-     * What this household needs from its recipes ( DietNeeds keys ), the default for the roll and for "Suits us"
-     *
-     * @return     string[]
-     */
-    public function needs(): array
-    {
-        return DietNeeds::clean(array_keys(array_filter(array_combine(array_keys(DietNeeds::LABELS), array_map(fn($need) => $this->{'need_' . $need}, array_keys(DietNeeds::LABELS))))));
     }
 
     /**

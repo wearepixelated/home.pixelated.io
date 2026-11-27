@@ -22,8 +22,11 @@ CREATE TABLE IF NOT EXISTS families (
     name        VARCHAR(80)  NOT NULL,
     -- how many recent days the roll avoids repeating a recipe over
     repeat_gap  TINYINT UNSIGNED NOT NULL DEFAULT 7,
+    -- the day a planning week starts on ( 1 Monday .. 7 Sunday, as PHP's date('N') ); it runs seven days, so it ends the day before
+    week_start_day TINYINT UNSIGNED NOT NULL DEFAULT 1,
     -- when each meal is eaten: a meal is past once its time has gone ( the planner dims it, Today marks it Done ). The roll never touches today or earlier.
     -- what this household needs from its recipes: the roll and "Suits us" use these unless told otherwise. Everything is vegan already.
+    need_vegan       TINYINT(1) NOT NULL DEFAULT 1,
     need_gluten_free TINYINT(1) NOT NULL DEFAULT 1,
     need_garlic_free TINYINT(1) NOT NULL DEFAULT 1,
     need_low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
@@ -63,6 +66,12 @@ CREATE TABLE IF NOT EXISTS people (
     serving     DECIMAL(4,2) NOT NULL DEFAULT 1.00,
     hue         ENUM('rose','teal','sun','sage','plum') NOT NULL DEFAULT 'sage',
     photo       VARCHAR(80)  NULL,
+    -- what this person eats ( strictest first ) and avoids. A meal must suit everyone eating it: see Diet::combine().
+    eats        ENUM('vegan','vegetarian','pescatarian','everything') NOT NULL DEFAULT 'vegan',
+    need_gluten_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_garlic_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_allium_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
     active      TINYINT(1)   NOT NULL DEFAULT 1,
     PRIMARY KEY (id),
     KEY people_family (family_id),
@@ -97,10 +106,12 @@ CREATE TABLE IF NOT EXISTS recipes (
     meal        ENUM('lunch','dinner','both') NOT NULL DEFAULT 'dinner',
     diet        ENUM('vegan','vegan_gf','vegan_gf_fodmap') NOT NULL DEFAULT 'vegan',
     favourite   TINYINT(1) NOT NULL DEFAULT 0,
-    -- what a recipe is, as three independent facts ( every recipe is vegan ). DERIVED, never typed: gluten_free and low_fodmap from diet,
+    -- what a recipe is: animal ( the most permissive diet that can eat it ) and four flags. The flags are DERIVED, never typed: DERIVED, never typed: gluten_free and low_fodmap from diet,
     -- garlic_free from the ingredients. Set by Recipe::refreshFlags() on every save, and by the backfill in Part 4. Also: build_recipe_seed.py.
+    animal      ENUM('vegan','vegetarian','pescatarian','meat') NOT NULL DEFAULT 'vegan',
     gluten_free TINYINT(1) NOT NULL DEFAULT 0,
     garlic_free TINYINT(1) NOT NULL DEFAULT 0,
+    allium_free TINYINT(1) NOT NULL DEFAULT 0,
     low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
     image        VARCHAR(120) NULL,
     image_credit VARCHAR(300) NULL,
@@ -125,9 +136,22 @@ CREATE TABLE IF NOT EXISTS ingredients (
     name        VARCHAR(100) NOT NULL,
     aisle       VARCHAR(40)  NOT NULL DEFAULT 'Other',
     staple      TINYINT(1)   NOT NULL DEFAULT 0,
+    -- a thing that cannot be used in part ( a tortilla, a bun ): a recipe always rounds it UP to a whole one. An onion can be a quarter.
+    whole       TINYINT(1)   NOT NULL DEFAULT 0,
     PRIMARY KEY (id),
     UNIQUE KEY ingredients_family_name (family_id, name),
     CONSTRAINT ingredients_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
+) ENGINE=InnoDB;
+
+-- Specific ingredients a person avoids ( an allergy or a dislike ), chosen from the ingredients. A recipe containing one does not suit
+-- that person, so it does not suit any meal they are eating.
+CREATE TABLE IF NOT EXISTS person_avoids (
+    person_id     INT UNSIGNED NOT NULL,
+    ingredient_id INT UNSIGNED NOT NULL,
+    PRIMARY KEY (person_id, ingredient_id),
+    KEY person_avoids_ingredient (ingredient_id),
+    CONSTRAINT pa_person_fk FOREIGN KEY (person_id) REFERENCES people (id) ON DELETE CASCADE,
+    CONSTRAINT pa_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
 -- quantity is for ONE adult portion, in unit ( g, kg, ml, l, or a count word: each, tin, bunch ... ).
@@ -140,6 +164,20 @@ CREATE TABLE IF NOT EXISTS recipe_ingredients (
     KEY recipe_ingredients_ingredient (ingredient_id),
     CONSTRAINT ri_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE CASCADE,
     CONSTRAINT ri_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id)
+) ENGINE=InnoDB;
+
+-- A week's EXTRA requirements, on top of what the people eating each meal need: "this week is also low FODMAP", "this week everyone eats vegan".
+-- No row means no extra. The roll and the meal picker for any day in the week use it. A week is named by its Monday.
+CREATE TABLE IF NOT EXISTS plan_weeks (
+    family_id        INT UNSIGNED NOT NULL,
+    week_start       DATE NOT NULL,
+    eats             ENUM('vegan','vegetarian','pescatarian','everything') NOT NULL DEFAULT 'everything',
+    need_gluten_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_garlic_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_allium_free TINYINT(1) NOT NULL DEFAULT 0,
+    need_low_fodmap  TINYINT(1) NOT NULL DEFAULT 0,
+    PRIMARY KEY (family_id, week_start),
+    CONSTRAINT plan_weeks_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
 ) ENGINE=InnoDB;
 
 -- Two slots a day. locked keeps a meal through the next roll.
@@ -157,11 +195,27 @@ CREATE TABLE IF NOT EXISTS meal_plan (
     CONSTRAINT meal_plan_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
+-- A shop: one trip's list and the days it covers. One is open at a time ( the list you are using ); finishing it closes it,
+-- carries what was not bought to the next one, and keeps the old one as history.
+CREATE TABLE IF NOT EXISTS shops (
+    id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    family_id   INT UNSIGNED NOT NULL,
+    date_from   DATE NULL,
+    date_to     DATE NULL,
+    status      ENUM('open','done') NOT NULL DEFAULT 'open',
+    created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    completed   DATETIME NULL,
+    PRIMARY KEY (id),
+    KEY shops_family_status (family_id, status),
+    CONSTRAINT shops_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
+) ENGINE=InnoDB;
+
 -- The shopping list: rows built from the plan ( source 'plan' ) and one-off extras ( 'manual' ).
 -- A rebuild replaces the 'plan' rows and keeps a tick on a row that comes back the same.
 CREATE TABLE IF NOT EXISTS shopping_items (
     id            INT UNSIGNED NOT NULL AUTO_INCREMENT,
     family_id     INT UNSIGNED NOT NULL,
+    shop_id       INT UNSIGNED NULL,
     ingredient_id INT UNSIGNED NULL,
     name          VARCHAR(100) NOT NULL,
     quantity      DECIMAL(10,3) NOT NULL DEFAULT 0,
@@ -169,10 +223,14 @@ CREATE TABLE IF NOT EXISTS shopping_items (
     aisle         VARCHAR(40) NOT NULL DEFAULT 'Other',
     source        ENUM('plan','manual') NOT NULL DEFAULT 'manual',
     ticked        TINYINT(1) NOT NULL DEFAULT 0,
+    -- already in the cupboard: not bought this time, and not counted as left to get. ( "Always have it" is ingredients.staple. )
+    have          TINYINT(1) NOT NULL DEFAULT 0,
     created       DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id),
     KEY shopping_family (family_id, ticked),
+    KEY shopping_shop (shop_id),
     CONSTRAINT shopping_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
+    CONSTRAINT shopping_shop_fk FOREIGN KEY (shop_id) REFERENCES shops (id) ON DELETE CASCADE,
     CONSTRAINT shopping_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
@@ -192,18 +250,28 @@ ALTER TABLE recipes ADD COLUMN IF NOT EXISTS prep_minutes SMALLINT UNSIGNED NULL
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS cook_minutes SMALLINT UNSIGNED NULL AFTER prep_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS tip VARCHAR(240) NULL AFTER cook_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS source VARCHAR(200) NULL AFTER tip;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS week_start_day TINYINT UNSIGNED NOT NULL DEFAULT 1 AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS lunch_time TIME NOT NULL DEFAULT '12:00:00' AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS dinner_time TIME NOT NULL DEFAULT '17:00:00' AFTER lunch_time;
-ALTER TABLE families ADD COLUMN IF NOT EXISTS need_gluten_free TINYINT(1) NOT NULL DEFAULT 1 AFTER repeat_gap;
-ALTER TABLE families ADD COLUMN IF NOT EXISTS need_garlic_free TINYINT(1) NOT NULL DEFAULT 1 AFTER need_gluten_free;
-ALTER TABLE families ADD COLUMN IF NOT EXISTS need_low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER need_garlic_free;
-ALTER TABLE recipes ADD COLUMN IF NOT EXISTS gluten_free TINYINT(1) NOT NULL DEFAULT 0 AFTER favourite;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS animal ENUM('vegan','vegetarian','pescatarian','meat') NOT NULL DEFAULT 'vegan' AFTER favourite;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS gluten_free TINYINT(1) NOT NULL DEFAULT 0 AFTER animal;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS garlic_free TINYINT(1) NOT NULL DEFAULT 0 AFTER gluten_free;
-ALTER TABLE recipes ADD COLUMN IF NOT EXISTS low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER garlic_free;
--- backfill the derived flags for every recipe ( safe to re-run ). Also: Recipe::flagsFor() is the same rule in PHP.
-UPDATE recipes SET gluten_free = (diet IN ('vegan_gf', 'vegan_gf_fodmap')), low_fodmap = (diet = 'vegan_gf_fodmap');
-UPDATE recipes r SET r.garlic_free = NOT EXISTS (SELECT 1 FROM recipe_ingredients ri JOIN ingredients i ON i.id = ri.ingredient_id
-                                                 WHERE ri.recipe_id = r.id AND i.name LIKE '%garlic%' AND i.name NOT LIKE '%infused%');
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS allium_free TINYINT(1) NOT NULL DEFAULT 0 AFTER garlic_free;
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER allium_free;
+-- ( the derived flags are filled in by dev/SQL/refresh_flags.sql, which bring-up-dev.sh runs after this file )
+ALTER TABLE people ADD COLUMN IF NOT EXISTS eats ENUM('vegan','vegetarian','pescatarian','everything') NOT NULL DEFAULT 'vegan' AFTER photo;
+ALTER TABLE people ADD COLUMN IF NOT EXISTS need_gluten_free TINYINT(1) NOT NULL DEFAULT 0 AFTER eats;
+ALTER TABLE people ADD COLUMN IF NOT EXISTS need_garlic_free TINYINT(1) NOT NULL DEFAULT 0 AFTER need_gluten_free;
+ALTER TABLE people ADD COLUMN IF NOT EXISTS need_allium_free TINYINT(1) NOT NULL DEFAULT 0 AFTER need_garlic_free;
+ALTER TABLE people ADD COLUMN IF NOT EXISTS need_low_fodmap TINYINT(1) NOT NULL DEFAULT 0 AFTER need_allium_free;
+ALTER TABLE plan_weeks ADD COLUMN IF NOT EXISTS eats ENUM('vegan','vegetarian','pescatarian','everything') NOT NULL DEFAULT 'everything' AFTER week_start;
+ALTER TABLE plan_weeks ADD COLUMN IF NOT EXISTS need_allium_free TINYINT(1) NOT NULL DEFAULT 0 AFTER need_garlic_free;
+ALTER TABLE shopping_items ADD COLUMN IF NOT EXISTS shop_id INT UNSIGNED NULL AFTER family_id;
+ALTER TABLE shopping_items ADD COLUMN IF NOT EXISTS have TINYINT(1) NOT NULL DEFAULT 0 AFTER ticked;
+-- every family has an open shop, and every item belongs to one ( safe to re-run )
+INSERT INTO shops (family_id) SELECT f.id FROM families f WHERE NOT EXISTS (SELECT 1 FROM shops s WHERE s.family_id = f.id AND s.status = 'open');
+UPDATE shopping_items si SET si.shop_id = (SELECT s.id FROM shops s WHERE s.family_id = si.family_id AND s.status = 'open' LIMIT 1) WHERE si.shop_id IS NULL;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS whole TINYINT(1) NOT NULL DEFAULT 0 AFTER staple;
 -- a person's picture: a file name in public/assets/media/images/people/ ( see PersonPhoto )
 ALTER TABLE people ADD COLUMN IF NOT EXISTS photo VARCHAR(80) NULL AFTER hue;
 
@@ -222,7 +290,8 @@ VALUES (1, 1, 'Scott', 'Alexander', 'scott@pixelated.io', '!', 'admin');
 INSERT IGNORE INTO users (id, family_id, firstname, lastname, email, password, role)
 VALUES (2, 1, 'Holly', 'Partridge', 'holly@hollyp.co.uk', '$2y$12$hA96GppDV5.ziDsoXOXv7eDoT1SJyFzgs2oC6VqZiyWmli509SoIa', 'admin');
 
-INSERT IGNORE INTO people (id, family_id, user_id, name, kind, serving, hue) VALUES
-    (1, 1, 1,    'Scott',  'adult', 1.00, 'teal'),
-    (2, 1, 2,    'Holly',  'adult', 1.00, 'rose'),
-    (3, 1, NULL, 'Bonnie', 'child', 0.50, 'sun');
+-- What each person eats applies to a NEW database only ( INSERT IGNORE never changes a row that is there ): edit people on the People page.
+INSERT IGNORE INTO people (id, family_id, user_id, name, kind, serving, hue, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap) VALUES
+    (1, 1, 1,    'Scott',  'adult', 1.00, 'teal', 'vegan',       0, 0, 0, 0),
+    (2, 1, 2,    'Holly',  'adult', 1.00, 'rose', 'vegan',       1, 1, 0, 0),
+    (3, 1, NULL, 'Bonnie', 'child', 0.50, 'sun',  'pescatarian', 0, 0, 0, 0);

@@ -95,6 +95,30 @@ class Absence extends DbModel
     }
 
     /**
+     * Switch one meal of one person between here and away ( see Away for the ranges it splits and adds )
+     */
+    public static function toggleMeal(int $family_id, int $person_id, string $date, string $slot): void
+    {
+        $rows = array_values(array_filter(self::overlapping($family_id, $date, $date), fn($a) => (int) $a['person_id'] === $person_id));
+        $change = \homeadmin\models\planning\Away::toggle($rows, $date, $slot);
+
+        foreach ($change['delete'] as $id) {
+            $statement = self::prepare("DELETE absences FROM absences JOIN people ON people.id = absences.person_id WHERE absences.id = :id AND people.family_id = :family_id");
+            $statement->bindValue(':id', $id);
+            $statement->bindValue(':family_id', $family_id);
+            $statement->execute();
+        }
+        foreach ($change['insert'] as $row) {
+            $statement = self::prepare("INSERT INTO absences (person_id, start_date, end_date, slot, note) VALUES (:person_id, :start_date, :end_date, :slot, :note)");
+            $statement->bindValue(':person_id', $person_id);
+            foreach ($row as $key => $value) {
+                $statement->bindValue(':' . $key, $value);
+            }
+            $statement->execute();
+        }
+    }
+
+    /**
      * Ones that have not finished yet, soonest first, with the person's name and colour
      *
      * @return     array  rows

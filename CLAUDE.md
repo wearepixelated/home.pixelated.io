@@ -43,7 +43,8 @@ Repeated **CSS** becomes a token, a mixin or one rule with a list of selectors.
 5. **Name the copy.** If you must repeat a fact ( enum / constant / CSS ), put a comment at each copy: `// also: setup_db.sql recipes.diet, _base.scss .pill.diet-*`.
 6. **Prefer deleting to adding.** Remove dead code and unused CSS when you touch the area. Do not leave a second way of doing the same thing.
 7. **A new class gets one job and one name for it.** Keep files small and findable ( `comp/cont/`, `comp/models/`, `comp/models/planning/`, `comp/core/`, `comp/views/<area>/` ).
-8. **Check before done.** Lint ( `php -l` ), build ( `yarn build` ), load the page and look at the **content** ( this app returns HTTP 200 even on an error page, so a status code proves nothing ), and for schema changes run `dev/bin/bring-up-dev.sh root` ( a code change that adds a column fails with "Column not found" until you do ).
+8. **Schema and code move together.** The moment `dev/SQL/setup_db.sql` changes, apply it ( `dev/bin/bring-up-dev.sh root` on the dev DB, and the throwaway copy ) in the *same step*, before any code that reads the new column or table is written or run. Running code ahead of the schema has shown the owner "Column not found" five times. A fresh-database check ( `sed s/home_pixelated_io/x/ setup_db.sql | mariadb` ) must also pass, so the file builds a new database as well as upgrading one.
+9. **Check before done.** Lint ( `php -l` ), build ( `yarn build` ), load the page and look at the **content** ( this app returns HTTP 200 even on an error page, so a status code proves nothing ), and for schema changes run `dev/bin/bring-up-dev.sh root` ( a code change that adds a column fails with "Column not found" until you do ).
 
 ## Known debt ( fix as you touch it, in this order )
 

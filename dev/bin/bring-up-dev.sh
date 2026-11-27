@@ -30,6 +30,7 @@ echo "Running the schema and creating $APP_USER as $ADMIN ( you may be asked for
 # One session: the schema file, then the user. The password goes in on stdin, never on a command line.
 {
     cat "$ROOT/dev/SQL/setup_db.sql"
+    cat "$ROOT/dev/SQL/refresh_flags.sql"
     cat <<SQL
 CREATE USER IF NOT EXISTS '$APP_USER'@'localhost' IDENTIFIED BY '$APP_PASSWORD';
 ALTER USER '$APP_USER'@'localhost' IDENTIFIED BY '$APP_PASSWORD';

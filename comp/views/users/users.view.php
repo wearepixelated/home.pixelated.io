@@ -28,7 +28,7 @@ include Application::$ROOT_DIR . "/comp/views/shared/pagehead.view.php";
             <tbody>
                 <?php foreach ($users as $user) { ?>
                     <tr>
-                        <td><a class="cell" href="/user?id=<?= (int) $user->id; ?>"><?= Tools::e(trim($user->firstname . ' ' . $user->lastname)); ?></a></td>
+                        <td><a class="cell link-grow" href="/user?id=<?= (int) $user->id; ?>"><?= Tools::e(trim($user->firstname . ' ' . $user->lastname)); ?></a></td>
                         <td><?= Tools::e($user->email); ?></td>
                         <td><span class="pill <?= $user->role === 'admin' ? 'lilac' : 'sky'; ?>"><?= Tools::e(User::ROLES[$user->role]); ?></span><?= $user->active ? '' : ' <span class="pill danger">Off</span>'; ?></td>
                         <td><?= $user->last_login ? Dates::format($user->last_login, true) : '<span class="muted">Never</span>'; ?></td>

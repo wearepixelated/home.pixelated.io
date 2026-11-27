@@ -34,6 +34,7 @@ $app->router->get('/fourofour', [FourofourController::class, 'index']);
 // Planner
 $app->router->get('/planner', [PlannerController::class, 'index']);
 $app->router->get('/planner/change', [PlannerController::class, 'change']);
+$app->router->post('/planner/needs', [PlannerController::class, 'needsAction']);
 $app->router->post('/planner/roll', [PlannerController::class, 'roll']);
 $app->router->post('/planner/reroll', [PlannerController::class, 'reroll']);
 $app->router->post('/planner/set', [PlannerController::class, 'set']);
@@ -54,20 +55,26 @@ $app->router->post('/ingredients', [IngredientsController::class, 'save']);
 // Shopping
 $app->router->get('/shopping', [ShoppingController::class, 'index']);
 $app->router->post('/shopping/build', [ShoppingController::class, 'build']);
+$app->router->post('/shopping/finish', [ShoppingController::class, 'finish']);
 $app->router->post('/shopping/add', [ShoppingController::class, 'add']);
 $app->router->post('/shopping/tick', [ShoppingController::class, 'tick']);
+$app->router->post('/shopping/have', [ShoppingController::class, 'have']);
+$app->router->post('/shopping/staple', [ShoppingController::class, 'staple']);
 $app->router->post('/shopping/remove', [ShoppingController::class, 'remove']);
 $app->router->post('/shopping/clear', [ShoppingController::class, 'clear']);
 
 // Away ( fasts, trips )
 $app->router->get('/absences', [AbsencesController::class, 'index']);
 $app->router->post('/absence', [AbsencesController::class, 'create']);
+$app->router->post('/absence/toggle', [AbsencesController::class, 'toggle']);
 $app->router->post('/absence/delete', [AbsencesController::class, 'delete']);
 
 // Admin: the family and its people, and the logins
 $app->router->get('/people', [PeopleController::class, 'index']);
 $app->router->post('/people/family', [PeopleController::class, 'saveFamily']);
 $app->router->post('/person', [PeopleController::class, 'save']);
+$app->router->post('/person/avoid', [PeopleController::class, 'avoid']);
+$app->router->post('/person/avoid/remove', [PeopleController::class, 'avoidRemove']);
 $app->router->post('/person/delete', [PeopleController::class, 'delete']);
 $app->router->get('/users', [UsersController::class, 'index']);
 $app->router->get('/user', [UsersController::class, 'get']);

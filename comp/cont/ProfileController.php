@@ -14,6 +14,7 @@ namespace homeadmin\cont;
 
 use homeadmin\core\Application;
 use homeadmin\core\Tools;
+use homeadmin\models\Person;
 use homeadmin\models\User;
 
 /**
@@ -23,7 +24,10 @@ class ProfileController extends HomeController
 {
     public function index(): string
     {
-        return $this->render('profile/profile', ['user' => Application::$app->user]);
+        $user = Application::$app->user;
+        // the household member this login belongs to ( a child has no login, so this can be nobody )
+        $person = current(array_filter(Person::forFamily($this->family(), true), fn($p) => (int) $p['user_id'] === (int) $user->id)) ?: null;
+        return $this->render('profile/profile', ['user' => $user, 'person' => $person]);
     }
 
     public function password(): string

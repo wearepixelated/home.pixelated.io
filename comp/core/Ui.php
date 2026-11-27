@@ -12,7 +12,7 @@
 
 namespace homeadmin\core;
 
-use homeadmin\models\DietNeeds;
+use homeadmin\models\Diet;
 use homeadmin\models\PersonPhoto;
 use homeadmin\models\Recipe;
 
@@ -79,6 +79,20 @@ final class Ui
     }
 
     /**
+     * A person as a small dot in their colour, or their picture when they have one: who is eating a meal, at a glance
+     *
+     * @param      array  $person  row with hue, photo
+     * @param      bool   $away    drawn dashed and faded, for someone not eating
+     */
+    public static function pip(array $person, bool $away = false): string
+    {
+        $photo = PersonPhoto::url($person['photo'] ?? null);
+        // data-tip is the hover label ( .pips .pip in _extra.scss ): who it is, and that they are away when they are
+        return '<i class="pip' . ($away ? ' away' : '') . ($photo ? ' has-photo' : '') . '" data-hue="' . self::e($person['hue']) . '" data-tip="' . self::e(($person['name'] ?? '') . ($away ? ', away' : '')) . '">'
+            . ($photo ? '<img src="' . self::e($photo) . '" alt="" width="48" height="48" loading="lazy" decoding="async">' : '') . '</i>';
+    }
+
+    /**
      * A dish's picture: the photo, or a plate in a colour taken from its id with the first letter
      *
      * @param      array   $recipe  row with id, name, and image ( the file name ) if it has a photo
@@ -104,12 +118,13 @@ final class Ui
     public static function needs(array $row): string
     {
         $out = '';
-        foreach (DietNeeds::LABELS as $key => $label) {
-            if (!empty($row[$key])) {
+        foreach (Diet::FLAGS as $key => $label) {
+            // no alliums says no garlic as well, so the garlic chip would be a repeat
+            if (!empty($row[$key]) && !($key === 'garlic_free' && !empty($row['allium_free']))) {
                 $out .= '<span class="pill need need-' . $key . '">' . self::e($label) . '</span>';
             }
         }
-        return $out !== '' ? $out : '<span class="pill need">Vegan</span>';
+        return $out !== '' ? $out : '<span class="pill need">' . self::e(Diet::ANIMAL[$row['animal'] ?? 'vegan'] ?? 'Vegan') . '</span>';
     }
 
     /**
@@ -118,12 +133,12 @@ final class Ui
     public static function needsText(array $row): string
     {
         $words = [];
-        foreach (DietNeeds::LABELS as $key => $label) {
-            if (!empty($row[$key])) {
+        foreach (Diet::FLAGS as $key => $label) {
+            if (!empty($row[$key]) && !($key === 'garlic_free' && !empty($row['allium_free']))) {
                 $words[] = $key === 'low_fodmap' ? $label : lcfirst($label);
             }
         }
-        return $words ? ucfirst(implode(', ', $words)) : 'Vegan';
+        return $words ? ucfirst(implode(', ', $words)) : (Diet::ANIMAL[$row['animal'] ?? 'vegan'] ?? 'Vegan');
     }
 
     /**

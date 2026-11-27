@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * The shopping list: big tap targets, by aisle, what is left first and what is in the trolley below.
- * Needs: $items, $from, $to, $aisles.
+ * Needs: $shop ( the open Shop ), $last ( the last finished one, or null ), $meals, $items, $weeks, $aisles.
 
 ------------------------------------------------------------------------------*/
 
@@ -44,27 +44,48 @@ $row = function (array $item) use ($csrf) { ?>
 <?php };
 
 ?>
+<?php
+$label = $shop->rangeLabel();
+$all_done = $items && !$to_get;
+?>
 <div class="page-head">
     <div>
         <h1>Shopping</h1>
-        <p><?= $items ? count($to_get) . ' to get, ' . count($in_trolley) . ' in the trolley.' : 'Nothing on the list yet. Build it from the plan.'; ?></p>
+        <?php if ($label) { ?>
+            <p class="shop-for"><b>For <?= Ui::e($label); ?>.</b> <?= $shop->days(); ?> <?= $shop->days() === 1 ? 'day' : 'days'; ?>, <?= (int) $meals; ?> <?= $meals === 1 ? 'meal' : 'meals'; ?> planned.</p>
+        <?php } else { ?>
+            <p class="shop-for"><b>Not built from the plan yet.</b> Choose how long this shop is for.</p>
+        <?php } ?>
+        <?php if ($items) { ?><p class="muted"><?= count($to_get); ?> to get, <?= count($in_trolley); ?> in the trolley.</p><?php } ?>
+        <?php if ($last && $last->rangeLabel()) { ?><p class="muted">Last shop: <?= Ui::e($last->rangeLabel()); ?>, finished <?= date('D j M', strtotime($last->completed)); ?>.</p><?php } ?>
     </div>
     <div class="actions">
         <details class="roll-options">
-            <summary class="btn btn-primary"><?= Ui::icon('planner'); ?>Build from the plan</summary>
+            <summary class="btn<?= $label ? '' : ' btn-primary'; ?>"><?= Ui::icon('planner'); ?><?= $label ? 'Change the days' : 'Build from the plan'; ?></summary>
             <form class="roll-panel" method="post" action="/shopping/build">
                 <?= $csrf; ?>
-                <label class="lbl" for="b-from">From</label><input class="field" type="date" id="b-from" name="from" value="<?= Ui::e($from); ?>">
-                <label class="lbl" for="b-to">To</label><input class="field" type="date" id="b-to" name="to" value="<?= Ui::e($to); ?>">
-                <p class="hint">Scaled for who is eating each meal, staples left off. Rebuilding keeps what you have ticked. Up to 31 days.</p>
+                <label class="lbl" for="b-weeks">How long is this shop for</label>
+                <select class="field" id="b-weeks" name="weeks">
+                    <?php foreach ($weeks as $w) { ?><option value="<?= $w; ?>"><?= $w === 1 ? '1 week' : $w . ' weeks'; ?>, from today</option><?php } ?>
+                </select>
+                <p class="lbl" style="margin-bottom:0">Or exact days</p>
+                <div class="grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)">
+                    <input class="field" type="date" name="from" aria-label="From" value="<?= Ui::e($shop->date_from ?? ''); ?>">
+                    <input class="field" type="date" name="to" aria-label="To" value="<?= Ui::e($shop->date_to ?? ''); ?>">
+                </div>
+                <p class="hint">Scaled for who is eating each meal, staples left off. Meals already eaten add nothing. Rebuilding keeps what you have ticked.</p>
                 <button class="btn btn-primary" type="submit">Build the list</button>
             </form>
         </details>
         <?php if ($in_trolley) { ?>
-            <form method="post" action="/shopping/clear"><?= $csrf; ?><input type="hidden" name="what" value="ticked"><button class="btn" type="submit">Clear what is ticked</button></form>
+            <form method="post" action="/shopping/clear"><?= $csrf; ?><input type="hidden" name="what" value="ticked"><button class="btn btn-quiet" type="submit">Clear what is ticked</button></form>
+        <?php } ?>
+        <?php if ($items) { ?>
+            <form method="post" action="/shopping/finish"><?= $csrf; ?><button class="btn<?= $all_done ? ' btn-primary' : ''; ?>" type="submit"><?= Ui::icon('check'); ?>Finish this shop</button></form>
         <?php } ?>
     </div>
 </div>
+<?php if ($items) { ?><p class="hint finish-hint">Finish this shop when you are back: what you ticked is done, and anything you did not get carries over to the next one.</p><?php } ?>
 
 <?php if ($items) { ?><div class="progress" role="progressbar" aria-valuenow="<?= $percent; ?>" aria-valuemin="0" aria-valuemax="100" aria-label="In the trolley"><i style="width:<?= $percent; ?>%"></i></div><?php } ?>
 

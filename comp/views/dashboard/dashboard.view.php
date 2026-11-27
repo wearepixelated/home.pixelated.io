@@ -39,7 +39,7 @@ $hero = function (string $slot, bool $small) use ($plan, $today, $people, $eater
         <div class="hero-body">
             <p class="meal-label"><?= ucfirst($slot); ?> <span class="when"><?= $done ? 'done' : ($slot === $next_slot ? 'next, ' : 'later, ') . $times->at($slot); ?></span></p>
             <?php if ($has) { ?>
-                <a class="meal-name" href="/recipe?id=<?= (int) $row['recipe_id']; ?>"><?= Ui::e(Recipe::title($row['recipe_name'])); ?></a>
+                <a class="meal-name" href="/recipe?id=<?= (int) $row['recipe_id']; ?>&date=<?= $today; ?>&slot=<?= $slot; ?>"><?= Ui::e(Recipe::title($row['recipe_name'])); ?></a>
                 <span class="pill diet-<?= Ui::e($row['recipe_diet']); ?>"><?= Ui::e(Recipe::DIETS[$row['recipe_diet']] ?? ''); ?></span>
             <?php } else { ?>
                 <a class="meal-name" href="/planner/change?date=<?= $today; ?>&slot=<?= $slot; ?>">Nothing planned. Choose <?= $slot; ?></a>

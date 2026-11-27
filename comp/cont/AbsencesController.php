@@ -23,13 +23,15 @@ use homeadmin\models\Person;
  */
 class AbsencesController extends HomeController
 {
-    /** Days shown in the grid */
-    private const DAYS = 10;
+    /** Days shown in the grid: one week */
+    private const DAYS = 7;
 
     public function index(): string
     {
         $today = date('Y-m-d');
-        $view = Plan::view($this->family(), $today, date('Y-m-d', strtotime($today . ' +' . (self::DAYS - 1) . ' days')));
+        $from = Plan::weekStart($this->text('week', 10));
+        $to = date('Y-m-d', strtotime("$from +" . (self::DAYS - 1) . ' days'));
+        $view = Plan::view($this->family(), $from, $to);
 
         return $this->render('absences/absences', [
             'people' => $view['people'],
@@ -37,6 +39,11 @@ class AbsencesController extends HomeController
             'eating' => $view['eating'],
             'absences' => Absence::upcoming($this->family()),
             'today' => $today,
+            'from' => $from,
+            'to' => $to,
+            'previous' => date('Y-m-d', strtotime("$from -" . self::DAYS . ' days')),
+            'next' => date('Y-m-d', strtotime("$from +" . self::DAYS . ' days')),
+            'this_week' => $from === Plan::weekStart($today),
             // where a tap on a person on Today sent them: that person, that meal
             'pick_person' => $this->int('person'),
             'pick_meal' => isset(MealPlan::SLOTS[$this->text('meal', 6)]) ? $this->text('meal', 6) : 'both',
@@ -67,6 +74,26 @@ class AbsencesController extends HomeController
 
         $absence->create();
         return $this->go('/absences', 'Saved');
+    }
+
+    /**
+     * One dot on the grid: switch that person's lunch or dinner on that day between here and away
+     */
+    public function toggle(): string
+    {
+        $this->guard();
+        [$person_id, $date, $slot] = array_pad(explode('|', $this->text('cell', 40)), 3, '');
+        $ok = in_array((int) $person_id, array_map('intval', array_column(Person::forFamily($this->family()), 'id')), true)
+            && preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) && strtotime($date) !== false && isset(MealPlan::SLOTS[$slot]);
+        // from the planner: only a later day ( not today, not the past ), like the roll
+        $from_planner = $this->text('back', 8) === 'planner';
+        if ($ok && $from_planner && $date <= date('Y-m-d')) {
+            return $this->go('/planner?week=' . Plan::weekStart($date), null, 'Today and earlier days cannot be changed here. Use Away.');
+        }
+        if ($ok) {
+            Absence::toggleMeal($this->family(), (int) $person_id, $date, $slot);
+        }
+        return $this->go(($from_planner ? '/planner?week=' : '/absences?week=') . Plan::weekStart($date ?? '') . ($from_planner ? '#day-' . $date : ''));
     }
 
     public function delete(): string

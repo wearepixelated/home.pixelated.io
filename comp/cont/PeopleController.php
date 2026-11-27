@@ -13,7 +13,9 @@
 namespace homeadmin\cont;
 
 use homeadmin\core\middlewares\AdminMiddleware;
+use homeadmin\models\Diet;
 use homeadmin\models\Family;
+use homeadmin\models\Ingredient;
 use homeadmin\models\Person;
 use homeadmin\models\planning\MealTimes;
 use homeadmin\models\PersonPhoto;
@@ -34,6 +36,8 @@ class PeopleController extends HomeController
             'family' => Family::current(),
             'people' => Person::forFamily($this->family(), true),
             'person' => new Person(),
+            'ingredients' => Ingredient::forFamily($this->family()),
+            'avoids' => Person::avoidsFor(array_column(Person::forFamily($this->family(), true), 'id')),
         ]);
     }
 
@@ -43,6 +47,7 @@ class PeopleController extends HomeController
         $family = Family::current();
         $family->name = $this->text('name', 80);
         $family->repeat_gap = max(0, min(30, $this->int('repeat_gap')));
+        $family->week_start_day = max(1, min(7, $this->int('week_start_day') ?: 1));
 
         $lunch = $this->text('lunch_time', 5);
         $dinner = $this->text('dinner_time', 5);
@@ -73,6 +78,14 @@ class PeopleController extends HomeController
         $person->kind = $this->text('kind', 5);
         $person->serving = $this->text('serving', 5);
         $person->hue = $this->text('hue', 5);
+        $person->eats = isset(Diet::LEVELS[$this->text('eats', 12)]) ? $this->text('eats', 12) : 'vegan';
+        foreach (array_keys(Diet::FLAGS) as $flag) {
+            $person->{'need_' . $flag} = (int) isset($_POST['flags'][$flag]);
+        }
+        // no alliums means no garlic, so a person who needs the first needs the second
+        if ($person->need_allium_free) {
+            $person->need_garlic_free = 1;
+        }
         $person->active = (int) isset($_POST['active']);
         $person->normalise();
 
@@ -103,6 +116,27 @@ class PeopleController extends HomeController
             return $this->go('/people', null, 'Saved ' . $person->name . ', but the picture was not: ' . $e->getMessage());
         }
         return $this->go('/people', ($id ? 'Saved ' : 'Added ') . $person->name);
+    }
+
+    /**
+     * Add an ingredient a person avoids, picked from the drop-down
+     */
+    public function avoid(): string
+    {
+        $this->guard();
+        $person = $this->owned(Person::class, $this->int('person_id'));
+        if (!$person) {
+            return $this->missing('/people', 'person');
+        }
+        Person::addAvoid($this->family(), (int) $person->id, $this->int('ingredient_id'));
+        return $this->go('/people#person-' . (int) $person->id);
+    }
+
+    public function avoidRemove(): string
+    {
+        $this->guard();
+        Person::removeAvoid($this->family(), $this->int('person_id'), $this->int('ingredient_id'));
+        return $this->go('/people#person-' . $this->int('person_id'));
     }
 
     public function delete(): string

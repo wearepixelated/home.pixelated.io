@@ -70,7 +70,7 @@ class Ingredient extends DbModel
      */
     public static function forFamily(int $family_id): array
     {
-        $statement = self::prepare("SELECT id, name, aisle, staple FROM ingredients WHERE family_id = :family_id ORDER BY aisle ASC, name ASC LIMIT 1000");
+        $statement = self::prepare("SELECT id, name, aisle, staple, whole FROM ingredients WHERE family_id = :family_id ORDER BY aisle ASC, name ASC LIMIT 1000");
         $statement->bindValue(':family_id', $family_id);
         $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
@@ -79,11 +79,24 @@ class Ingredient extends DbModel
     /**
      * Set the aisle and staple flag of one ingredient
      */
-    public static function classify(int $family_id, int $id, string $aisle, bool $staple): bool
+    public static function classify(int $family_id, int $id, string $aisle, bool $staple, bool $whole): bool
     {
         $aisle = in_array($aisle, self::AISLES, true) ? $aisle : 'Other';
-        $statement = self::prepare("UPDATE ingredients SET aisle = :aisle, staple = :staple WHERE id = :id AND family_id = :family_id");
+        $statement = self::prepare("UPDATE ingredients SET aisle = :aisle, staple = :staple, whole = :whole WHERE id = :id AND family_id = :family_id");
         $statement->bindValue(':aisle', $aisle);
+        $statement->bindValue(':staple', (int) $staple);
+        $statement->bindValue(':whole', (int) $whole);
+        $statement->bindValue(':id', $id);
+        $statement->bindValue(':family_id', $family_id);
+        return $statement->execute();
+    }
+
+    /**
+     * Mark an ingredient as one the household always has ( a staple: never put on a list ), or not
+     */
+    public static function setStaple(int $family_id, int $id, bool $staple): bool
+    {
+        $statement = self::prepare("UPDATE ingredients SET staple = :staple WHERE id = :id AND family_id = :family_id");
         $statement->bindValue(':staple', (int) $staple);
         $statement->bindValue(':id', $id);
         $statement->bindValue(':family_id', $family_id);
