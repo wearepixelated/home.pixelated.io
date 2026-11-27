@@ -1,2 +1,229 @@
-# home.pixelated.io
-home.pixelated.io
+# Home
+
+A family meal planner for **home.io.pixelated.io**. A household of people ( two adults and a child ) with recipes,
+a two-meals-a-day plan that can be rolled, and a shopping list built from the plan and scaled by who is actually eating.
+
+Plain PHP ( a small framework in `comp/`, namespace `homeadmin\` ), plain SCSS, almost no JavaScript, no front end framework, no CDN.
+It started as a copy of the `admin.islington.works` framework with the Crouch End Studios code, teams and groups removed.
+
+## Contents
+
+1. [What it does](#what-it-does)
+2. [First time setup](#first-time-setup)
+3. [Building the CSS and JS ( `yarn watch` )](#building-the-css-and-js)
+4. [Users and sign in](#users-and-sign-in)
+5. [How the planner works](#how-the-planner-works)
+6. [Recipes, diets and photos](#recipes-diets-and-photos)
+7. [Design](#design)
+8. [Hosting and deploy](#hosting-and-deploy)
+9. [File map](#file-map)
+10. [Things that have bitten us](#things-that-have-bitten-us)
+11. [Known gaps](#known-gaps)
+
+## What it does
+
+| Page | URL | Who | What |
+|---|---|---|---|
+| Today | `/` | everyone | today's and tomorrow's lunch and dinner, who is eating each, who is away |
+| Planner | `/planner` | everyone | a week at a time, two meals a day. Roll, set, change, lock, re-roll, clear |
+| Recipes | `/recipes` `/recipe` | everyone | search, filter by diet or favourites, heart a favourite, edit ingredients |
+| Shopping | `/shopping` | everyone | build from the plan for a date range, add extras, tick off, clear |
+| Away | `/absences` | everyone | a person not eating for a while ( a fast, a trip ): date range and which meals |
+| Ingredients | `/ingredients` | everyone | each ingredient's shop aisle, and whether it is a **staple** ( always in, never listed ) |
+| People | `/people` | admin | the family, its repeat gap, and the people who eat ( colour, adult or child, serving size ) |
+| Users | `/users` | admin | the logins: name, email, role, on or off, password |
+| Profile | `/profile` | everyone | change your own password |
+
+Two roles only: **admin** ( everything, including People and Users ) and **user** ( everything else ).
+A *person* is someone who eats; a *user* is someone who signs in. They are separate: the child has no login. The last active admin can never be demoted, switched off or deleted.
+
+## First time setup
+
+You need PHP 8.2+ with PDO MySQL, MariaDB, nginx with PHP-FPM, Node 20+ and yarn.
+
+```bash
+# 1. PHP dependencies. comp/vendor is not in git. Copy it from a sibling project or run:
+composer install --no-dev --optimize-autoloader
+composer dump-autoload --optimize --no-dev     # again whenever you add a class
+
+# 2. Settings
+cp .env.example .env                            # then see step 3, it fills in the DB part
+
+# 3. The database, its limited app user, and .env
+dev/bin/bring-up-dev.sh root                    # asks for your DB admin password, shows nothing secret
+
+# 4. Recipes ( 200 ) and their photos
+python3 dev/bin/build_recipe_seed.py            # only if the data files changed
+mariadb -u <app user> -p home_pixelated_io < dev/SQL/seed_recipes.sql   # or use the admin login
+
+# 5. Scott's password ( the seed has none )
+php dev/set_password.php scott@pixelated.io     # prints an UPDATE, you run it
+
+# 6. CSS and JS
+yarn && yarn build
+```
+
+**After pulling or changing code, run `dev/bin/bring-up-dev.sh root` again.** It is safe to re-run: the schema file only creates what is missing
+and adds new columns ( `ALTER TABLE ... ADD COLUMN IF NOT EXISTS`, Part 4 of `dev/SQL/setup_db.sql` ), and it rotates the app user's password and rewrites `.env`.
+Skipping it is how you get `SQLSTATE[42S22] Column not found`.
+
+`public/index.php` shows a holding page ( HTTP 503, `comp/holding.php` ) until `.env` has `DB_USER` and `DB_DSN`, so a half set up copy is never exposed.
+
+### `.env`
+
+| Key | Meaning |
+|---|---|
+| `ENV` | `DEV`, `TEST` or `LIVE`. Changes error reporting and which favicon set loads ( `public/assets/media/favicons/dev` has a blue dot, `test` an amber one ) |
+| `DB_DSN` `DB_USER` `DB_PASSWORD` | the database. The user should only have `SELECT, INSERT, UPDATE, DELETE` on `home_pixelated_io` |
+| `SESSION_COOKIE_DOM` | blank on dev, the live domain on the server |
+| `SESSION_EN_ROLLING` | `1` = rolling cookie, which is `Secure` + `SameSite=None`, so serve over HTTPS |
+| `SESSION_TIMEOUT` | seconds, default 86400 |
+
+`.env` is git ignored. Never commit it. The live copy is `dev/deploy/env/env-live-home`, also git ignored.
+
+## Building the CSS and JS
+
+No gulp. Two small packages ( `sass` and `terser` ) and a six line Node script, all driven by `package.json` scripts:
+
+| Command | What it does |
+|---|---|
+| `yarn` | install the two packages ( once ) |
+| `yarn build` | build CSS then JS, once |
+| `yarn build:css` | `dev/assets/scss/main.scss` to `public/assets/css/main.css` ( minified ) |
+| `yarn build:js` | `dev/assets/scripts/*.script.js` to `public/assets/scripts/site.min.js` ( files joined in name order, then minified ) |
+| **`yarn watch`** | **rebuilds the CSS and the JS every time you save a source file. Leave it running in one terminal while you work** |
+| `yarn watch:css` | just the CSS watcher ( `sass --watch` ) |
+| `yarn watch:js` | just the JS watcher ( Node's own `--watch-path`, no extra package ) |
+
+`yarn watch` simply starts `watch:css` and `watch:js` together ( `yarn watch:css & yarn watch:js` ). I tested it: saving a `.scss` file rebuilt `main.css`, and saving a `.script.js` file rebuilt `site.min.js`, both within a few seconds.
+
+- Stop it with **Ctrl-C** in that terminal. Both watchers share the terminal, so both stop. If you ever start it in the background or kill only the parent, a watcher can be left running: `pkill -f 'node --watch-path'` ( and `pkill -f 'sass --silence'` for the other ).
+- The watcher needs the whole tree to compile. A missing `@import` shows as `Error: Can't find stylesheet to import`: every partial named in `main.scss` must exist in `dev/assets/scss/comp/`.
+- `main.scss` uses `@import`, which Dart Sass has deprecated. It still works, and the scripts pass `--silence-deprecation=import,if-function,global-builtin` to keep the output readable. Moving to `@use` is a later, mechanical job.
+- Terser has no watch mode of its own, which is why `yarn watch:js` goes through `dev/bin/build-js.mjs` and Node restarts it when a script changes.
+- After a build, hard refresh. `Tools::asset()` adds the file's modified time to the URL, so a normal reload picks a new build up too.
+
+Source layout:
+
+```
+dev/assets/scss/main.scss          imports, in order: fonts tokens base shell ui forms home responsive
+dev/assets/scss/comp/_tokens.scss  colours ( light and dark ), the spacing scale, radii
+dev/assets/scripts/97_home.script.js   auto-submit selects, close the More menu on an outside click
+dev/assets/scripts/98_layout.script.js theme button, dialogs, tabs ( from the framework )
+dev/assets/scripts/99_main.script.js   flash messages, live search, toggles ( from the framework )
+```
+
+Fonts are self hosted in `public/assets/fonts/`: **Gabarito** ( headings ), **Figtree** ( text ), and two small Roboto files for the "Powered by PIXEL/\TED" credit. All SIL OFL or Apache 2.0, latin subset only.
+
+## Users and sign in
+
+- Seeded by `dev/SQL/setup_db.sql`: Scott ( `scott@pixelated.io` ) and Holly ( `holly@hollyp.co.uk` ), both admin. Scott's seeded password is `!`, which can never match, so set it with `php dev/set_password.php scott@pixelated.io` and run the `UPDATE` it prints.
+- Holly's row holds a bcrypt hash only. **Change it from her Profile page.** The file is committed, so treat that hash as known.
+- Sign in is `POST /login`. A switched off or deleted user is signed out on their next request.
+- **Form input is read raw from `$_POST`, not through `Request::getBody()`**, because `getBody()` HTML-encodes `& < > ' "` and would silently change a password. Output is escaped with `Tools::e()`.
+- Every POST except `/login` carries a CSRF token ( `Controller::csrfField()` / `checkCsrf()` ).
+
+## How the planner works
+
+**Serving size.** Each person has a *serving*: a share of one adult ( adult `1.00`, child `0.50` ). Recipe quantities are stored **for one adult**.
+A meal's factor is the sum of the servings of the people eating it. Dropping an adult for a fast takes `1.0` off, so the shopping list shrinks by exactly that.
+
+**Away.** An absence is a person, a date range ( inclusive ) and `lunch`, `dinner` or `both`. `Eating::at()` removes anyone whose absence covers that date and meal.
+
+**The roll** ( `Roller`, `Plan::roll()` ). It fills empty, unlocked slots in a range:
+
+- only recipes that suit the slot ( a lunch recipe never lands at dinner; "lunch or dinner" goes in either );
+- the same recipe is kept at least **repeat gap** days apart ( default 7, set on People ) counting meals already planned either side of the range. If there are too few recipes it relaxes the gap rather than leave holes;
+- a **favourite** is about three times as likely to be picked, but the gap still wins, so a favourite never comes round two days running;
+- a **locked** meal is never touched. A meal you choose yourself is locked automatically;
+- the roll can be limited to a diet: *gluten free or stricter*, *gluten free no garlic*, *low FODMAP only*;
+- "fill the empty meals" keeps what is there, "deal everything again" clears the unlocked meals first;
+- one roll covers at most 4 weeks ( `Plan::MAX_DAYS` is 31 ).
+
+**Shopping** ( `Shopping::build()`, `Plan::buildShopping()` ). For a date range it takes every planned meal, multiplies each ingredient by that meal's factor, and adds them up:
+
+- `g` and `kg` merge ( kept as grams ), `ml` and `l` merge ( millilitres ). Any other unit ( each, tin, bunch ... ) only adds to itself, so "cucumber 1.25" and "cucumber 400 g" stay two lines;
+- **staples** are left off, and a meal nobody is eating adds nothing;
+- the list **rounds up what you buy whole** ( 3.75 avocados is 4, 1.25 tins is 2 ). The stored amount stays exact, only the display rounds ( `Units::display()` );
+- rebuilding replaces the lines that came from the plan but **keeps a tick** on a line that comes back the same, so rebuilding half way round the shop loses nothing. Your own extras are never touched;
+- the list shows what is left to buy first, then what is in the trolley.
+
+The maths ( `comp/models/planning/Units`, `Eating`, `Roller`, `Shopping` ) is pure PHP with no database, so it is easy to test on its own.
+
+## Recipes, diets and photos
+
+200 recipes are seeded from `dev/SQL/data/recipes_*.json` by `dev/bin/build_recipe_seed.py`:
+
+| Tier ( `diet` ) | Count | Meaning |
+|---|---|---|
+| `vegan` | 67 | no animal products. Gluten, garlic and onion allowed |
+| `vegan_gf` | 67 | vegan and gluten free ( tamari, gluten-free pasta and bread, and so on ) |
+| `vegan_gf_fodmap` | 66 | vegan, gluten free, low FODMAP, **no garlic and no onion** ( garlic-infused oil and spring-onion greens are used for flavour ) |
+
+Each tier also meets the ones before it, so a diet filter means "this or stricter". The *gluten free, no garlic* filter is gluten free or stricter **and** no ingredient with garlic in its name.
+A recipe that has garlic shows a swap note on its page: garlic-infused olive oil, about 1 teaspoon a clove.
+
+**How accurate is it?** The recipes were written by an AI and checked by a strict ingredient-word validator ( no meat, dairy, egg, wheat, soy sauce, garlic, onion, and the usual high FODMAP foods in the right tiers ). It is a good starting point, **not dietitian checked**. In particular, stock cubes often contain onion or garlic, so read the label. Fresh herbs sit under *Fruit & veg*.
+
+- The builder cleans wording, writes names in sentence case, and when the same dish exists in two tiers labels the stricter one ", gluten free" or ", low FODMAP". The recipe's name is stored with that label; **the app hides it** ( `Recipe::title()` ) because the diet chip already says it.
+- The seed is **re-runnable**: a recipe whose name already exists is skipped.
+- Ingredient aisle and staple flag come from the most common value the recipes gave them. Staples: salt, black pepper, olive oil, vegetable oil, water.
+
+**Photos** come from **Wikimedia Commons** only, with `dev/bin/fetch_recipe_images.py`. Only CC0, public domain, CC BY and CC BY-SA files are used, and the photographer credit is stored ( `image_credit`, `image_source` ) and **shown under the photo**, which those licences require. A photo is kept only when its file name really matches the dish and does not name meat, fish, egg or dairy. Files are resized to 900px wide JPEGs in `public/assets/media/recipes/`.
+Expect roughly half the recipes to find a match; the rest show a coloured tile with their first letter. Look at the photos before you keep them: the matching is strict but a human check is better. Re-run `build_recipe_seed.py` after a fetch, then load `seed_recipes.sql` ( it ends with one `UPDATE` per photo ).
+
+Recipes from cookbooks you own ( Meera Sodha, Kaushy Patel ) are **not** included. Their text is copyrighted. Add your own favourites on the Recipes page.
+
+## Design
+
+The look is **the fridge door**: cool enamel, a framed whiteboard for the planner, paper lists held up with magnets, and a round colour magnet for each person ( Holly rose, Scott teal, Bonnie sun ).
+The full rules, including the spacing scale and what not to do, are in **`.claude/skills/home-design/SKILL.md`**. Read it before changing a view or a stylesheet. The short version:
+
+- every gap is one of `--s1` to `--s7`; the page column sets the rhythm once; sheets are grids with a gap;
+- no handwriting font, no cream-and-serif look, no single brand accent;
+- Gabarito for headings, Figtree for text; sentence case; plain verbs;
+- check it in a browser, light and dark.
+
+## Hosting and deploy
+
+**nginx.** `dev/nginx/home.io.pixelated.io.conf` is the vhost ( copied to `/etc/nginx/sites-available/` and symlinked into `sites-enabled/` ). It serves `public/`, sends everything else to `public/index.php`, and passes `.php` to PHP-FPM. It reuses the `*.io.pixelated.io` mkcert wildcard certificate, which already covers `home.io.pixelated.io`. After editing: `sudo nginx -t && sudo systemctl reload nginx`. Reloading nginx is **not** how you bring the site up: that is `.env`.
+
+**Deploy.** `dev/deploy/deploy-local-live-home.sh` is a `dialog` menu over `rsync`: a dry run first, then the real run only if you type `yes`. It deploys the site ( minus `dev/`, `.env`, `node_modules`, `storage/`, uploaded images, see `dev/deploy/excludelist` ) and, separately, the live env file.
+**Set `REMOTE` at the top before first use**: it refuses to run while it is the placeholder, and refuses if `comp/vendor` or the built CSS and JS are missing.
+
+## File map
+
+```
+public/index.php              front controller ( holding page until .env is filled in )
+comp/core/                    the framework: Application, Router, Request, Session, Model, DbModel, Controller, middlewares
+comp/routes/routes.php        every route
+comp/cont/                    controllers. HomeController is the base ( family scope, raw input, CSRF, flash and redirect )
+comp/models/                  User Family Person Absence Recipe Ingredient MealPlan ShoppingItem SideBar
+comp/models/planning/         Units Eating Roller Shopping ( pure ), Plan ( ties them to the database )
+comp/views/                   pages, layouts, shared partials ( pagehead, eaters )
+dev/SQL/setup_db.sql          schema, upgrades ( Part 4 ) and seed. Safe to re-run
+dev/SQL/seed_recipes.sql      GENERATED by dev/bin/build_recipe_seed.py, do not edit by hand
+dev/SQL/data/                 recipes_*.json ( the source ) and images.json ( found photos )
+dev/bin/                      bring-up-dev.sh, build_recipe_seed.py, fetch_recipe_images.py, build-js.mjs
+dev/set_password.php          prints an UPDATE to set a user's password ( never touches a database )
+dev/deploy/                   deploy script, excludelist, env files
+dev/nginx/                    the vhost
+.claude/skills/home-design/   the design skill
+```
+
+## Things that have bitten us
+
+- **Reserved words.** `portion` and `lines` are reserved in current MariaDB. The serving column is `serving`; the ingredient count is `ingredient_count`. Check a new column or alias against the keyword list.
+- **A model method that shadows a framework one.** `DbModel::search()` is non-static; a static `Recipe::search()` is a fatal error. It is `Recipe::find()`.
+- **`array + array` keeps the left side.** `Plan::view()` returns an `absences` key, so adding a different `absences` on the right was silently dropped. The dashboard's list is `away`.
+- **`backdrop-filter` traps `position: fixed`.** A fixed child of an element with `backdrop-filter` is fixed to that element, not the screen. The phone tab bar broke on it ( `_responsive.scss` removes the blur on phones ).
+- **Hidden inputs are siblings.** "Margin between siblings" spacing pushed the first heading down in every form because of the CSRF input. Panels are `display: grid; gap` instead.
+- **Schema and code out of step** gives `Column not found`. Run `dev/bin/bring-up-dev.sh root`.
+
+## Known gaps
+
+- **Sign in has no rate limiting or login CSRF** ( inherited from the framework ). Add it before the site is reachable from outside.
+- **Breakfast** is not a slot. The planner is two meals a day ( lunch, dinner ). A third slot touches the planner, absences, the roll and the shopping maths, and needs breakfast recipes.
+- The **phone layout** ( bottom tab bar, stacked planner ) is built but has not been checked on a real phone since the last changes.
+- Recipe **photos can't be uploaded** yet, only fetched. There is no source field for cookbook recipes.
+- Tests: none are committed. The planning maths is pure and easy to cover.

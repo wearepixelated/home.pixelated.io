@@ -1,0 +1,195 @@
+// The frame around every page: the top bar ( tabs, theme, who ), the flash note, the page column and the credit.
+// On a phone the tabs leave the top bar and sit along the bottom ( see _responsive.scss ).
+//
+// SPACING: every gap in the app is one of --s1 ... --s7 ( _tokens.scss ). The page column sets the rhythm once:
+// anything that sits directly in <main> is --s5 below the one before it. Never add a margin to a page element to
+// space it from its neighbour, put the thing in <main> or in a stack and let the rule do it.
+
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+// ---------- top bar ----------
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: var(--top);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+}
+
+.topbar-in {
+    display: flex;
+    align-items: center;
+    gap: var(--s5);
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: var(--s3) var(--s5);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex: none;
+    gap: var(--s2);
+    text-decoration: none;
+
+    img { display: block; width: 2.25rem; height: 2.25rem; }
+    b { font: 700 1.5rem/1 var(--display); letter-spacing: -.02em; }
+}
+
+.tabs {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: var(--s1);
+    min-width: 0;
+}
+
+.tab {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--s2) var(--s4);
+    border-radius: 62.4375rem;
+    color: var(--muted);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    list-style: none;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+
+    &::-webkit-details-marker { display: none; }
+    &:hover { background: var(--track); color: var(--ink); }
+    &[aria-current="page"] { background: var(--ink); color: var(--on-ink); }
+}
+
+// More: a <details>, so it works with no script
+.more {
+    position: relative;
+
+    > summary::after {
+        content: "";
+        width: 0.4rem;
+        height: 0.4rem;
+        margin: -0.2rem 0 0 var(--s2);
+        border: solid currentColor;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
+    &[open] > summary::after { margin-top: 0.2rem; transform: rotate(-135deg); }
+}
+
+.more-sheet {
+    position: absolute;
+    top: calc(100% + var(--s2));
+    left: 0;
+    z-index: 40;
+    display: grid;
+    gap: var(--s1);
+    min-width: 15rem;
+    padding: var(--s3);
+    background: var(--board);
+    border: 1px solid var(--line-strong);
+    border-radius: 1rem;
+    box-shadow: 0 0.75rem 2rem rgba(27, 43, 51, .16);
+
+    .grp { padding: var(--s3) var(--s3) var(--s1); color: var(--muted); font-size: 0.8125rem; font-weight: 600; }
+    .grp:first-child { padding-top: var(--s1); }
+    a { padding: var(--s2) var(--s3); border-radius: 0.625rem; text-decoration: none; }
+    a:hover { background: var(--track); }
+    a[aria-current="page"] { background: var(--track); font-weight: 700; }
+}
+
+.topbar-end {
+    display: flex;
+    align-items: center;
+    flex: none;
+    gap: var(--s3);
+    margin-left: auto;
+}
+
+.icon-btn {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background: var(--board);
+    border: 1px solid var(--line-strong);
+    border-radius: 50%;
+    cursor: pointer;
+
+    &:hover { border-color: var(--ink); }
+}
+
+.who {
+    display: flex;
+    align-items: center;
+    gap: var(--s2);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+// ---------- the page column ----------
+#main {
+    flex: 1;
+    width: 100%;
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: var(--s6) var(--s5) var(--s7);
+}
+
+// the rhythm: one gap between everything that sits in the page column
+#main > * + * { margin-top: var(--s5); }
+
+.foot { padding: var(--s5) var(--s5) var(--s6); text-align: center; }
+
+// ---------- the page heading ----------
+.page-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--s3) var(--s5);
+
+    h1 { font: 700 clamp(1.875rem, 1.5rem + 1.6vw, 2.625rem)/1.05 var(--display); letter-spacing: -.02em; }
+    .sub { max-width: 44rem; margin-top: var(--s2); color: var(--muted); }
+    .page-actions { display: flex; flex-wrap: wrap; gap: var(--s2); }
+}
+
+// the breadcrumb belongs to the heading above it, so it sits close
+#main > .crumb { margin-top: calc(var(--s4) * -1); color: var(--muted); font-size: 0.9rem; }
+.crumb a { text-decoration: none; }
+.crumb a:hover { text-decoration: underline; }
+
+// ---------- flash note ----------
+#flash-banner {
+    position: fixed;
+    top: 4.5rem;
+    left: 50%;
+    z-index: 60;
+    width: min(32rem, calc(100% - var(--s5)));
+    transform: translateX(-50%);
+    pointer-events: none;
+
+    &.flash-fade-out { opacity: 0; transition: opacity .6s; }
+}
+
+.flash {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s4);
+    padding: var(--s3) var(--s4);
+    background: var(--ink);
+    color: var(--on-ink);
+    border-radius: 0.875rem;
+    box-shadow: 0 0.75rem 2rem rgba(27, 43, 51, .22);
+    pointer-events: auto;
+
+    &.fail { background: var(--danger-fill); color: var(--danger-ink); box-shadow: inset 0 0 0 1.5px var(--danger-mid), 0 0.75rem 2rem rgba(27, 43, 51, .14); }
+    .flash-close { font-size: 1.5rem; line-height: 1; text-decoration: none; }
+}

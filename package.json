@@ -1,0 +1,20 @@
+{
+  "name": "home.pixelated.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Home: family, recipes, meal planner and shopping",
+  "scripts": {
+    "build:css": "sass --silence-deprecation=import,if-function,global-builtin --no-source-map --style=compressed dev/assets/scss/main.scss public/assets/css/main.css",
+    "build:js": "node dev/bin/build-js.mjs",
+    "build": "yarn build:css && yarn build:js",
+    "watch:css": "sass --watch --no-source-map dev/assets/scss/main.scss public/assets/css/main.css",
+    "watch:js": "node --watch-path=dev/assets/scripts --watch-preserve-output dev/bin/build-js.mjs",
+    "watch": "yarn watch:css & yarn watch:js"
+  },
+  "author": "scott@pixelated.io",
+  "license": "BSD-2-Clause",
+  "devDependencies": {
+    "sass": "^1.80.0",
+    "terser": "^5.36.0"
+  }
+}

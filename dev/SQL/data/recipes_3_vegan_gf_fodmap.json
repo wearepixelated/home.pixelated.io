@@ -1,0 +1,4870 @@
+[
+ {
+  "name": "Thai peanut rice paper rolls",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Soak each rice paper wrapper in warm water for 10 seconds until pliable. Fill with shredded carrot, cucumber matchsticks, lettuce, mint and strips of firm tofu, then roll up tightly. Whisk the peanut butter with tamari, lime juice, maple syrup and water to make a dipping sauce. Serve the rolls with the sauce.",
+  "ingredients": [
+   {
+    "name": "Rice paper wrappers",
+    "qty": 4,
+    "unit": "",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Vietnamese tofu vermicelli bowl",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Soak the rice vermicelli in boiling water for 4 minutes, then drain and rinse under cold water. Pan-fry cubes of firm tofu in vegetable oil for 6 minutes until golden. Pile the noodles into a bowl with cucumber, carrot, lettuce, mint and the tofu. Dress with tamari, lime juice, rice vinegar and a little maple syrup, and top with crushed peanuts.",
+  "ingredients": [
+   {
+    "name": "Rice vermicelli",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Peanuts",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Jacket potato with chives and coconut yoghurt",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Prick the baking potato and bake at 200C for 60 to 70 minutes until the skin is crisp and the middle is soft. Split it open and fork in vegan butter with a pinch of salt. Spoon over vegan coconut yoghurt, a handful of baby spinach and plenty of snipped chives. Finish with black pepper and a squeeze of lemon.",
+  "ingredients": [
+   {
+    "name": "Baking potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Chives",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Spiced tofu corn tortilla tacos",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Crumble the firm tofu and fry in olive oil with cumin, smoked paprika and a pinch of salt for 8 minutes. Warm the corn tortillas in a dry pan for 30 seconds a side. Fill with lettuce, diced tomato and the spiced tofu. Top with coconut yoghurt, fresh coriander and a squeeze of lime.",
+  "ingredients": [
+   {
+    "name": "Corn tortillas",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Greek-style tofu salad",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cube the firm tofu and toss with lemon juice, dried oregano, olive oil and salt. Chop the cucumber, tomato and red pepper into bite-sized pieces. Combine in a bowl with the olives and leave the tofu to marinate for 10 minutes. Toss everything together and finish with black pepper and fresh parsley.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olives",
+    "qty": 8,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Carrot and ginger soup",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Warm the olive oil and garlic-infused olive oil in a pan and stir in the grated ginger for 1 minute. Add chopped carrots, diced potato and the gluten-free stock cube dissolved in 400 ml water. Simmer for 20 minutes until the carrots are very soft, then blend until smooth. Season and stir in the lemon juice before serving.",
+  "ingredients": [
+   {
+    "name": "Carrot",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Potato",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Tomato and basil soup with gluten-free toast",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Warm garlic-infused olive oil in a pan and add the chopped tomatoes, passata and water. Simmer for 15 minutes with a pinch of salt and a little maple syrup. Add the basil and blend until smooth. Toast the gluten-free bread and serve alongside for dipping.",
+  "ingredients": [
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Gluten-free bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Quinoa herb salad with lemon",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Rinse the quinoa and simmer in water for 15 minutes, then drain and cool. Finely chop the parsley, mint, tomato and cucumber. Toss everything with the quinoa, lemon juice and olive oil. Season with salt and pepper and serve cool.",
+  "ingredients": [
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Sesame tamari rice bowl with green beans",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the brown rice following the packet instructions. Steam the green beans for 5 minutes and slice the carrot into matchsticks. Mix the tamari, rice vinegar, toasted sesame oil and ginger into a dressing. Pile the rice, beans and carrot into a bowl, pour over the dressing and scatter with sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Potato and kale soup",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Warm olive oil and garlic-infused olive oil in a pan. Add diced potato, the gluten-free stock cube and 400 ml water and simmer for 15 minutes. Stir in the sliced kale and cook for 5 more minutes. Lightly mash some of the potato to thicken, then season and finish with lemon juice.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Peanut noodle salad, low FODMAP",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice noodles following the packet, then rinse in cold water. Whisk peanut butter, tamari, lime juice, maple syrup and warm water into a smooth sauce. Toss the noodles with shredded carrot, cucumber and sliced spring onion green tops. Top with chopped peanuts and fresh coriander.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Spring onion (green tops)",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Peanuts",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Smoked paprika chickpea lettuce cups",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Pat the tinned chickpeas dry and fry in olive oil with smoked paprika and cumin for 6 minutes until crisp at the edges. Mix diced cucumber, tomato and parsley in a bowl. Spoon the cucumber salad and warm chickpeas into lettuce leaves. Drizzle with tahini loosened with lemon juice and water.",
+  "ingredients": [
+   {
+    "name": "Tinned chickpeas",
+    "qty": 45,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tahini",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Stuffed sweet potato with tahini and spinach",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Bake the sweet potato at 200C for 45 minutes until soft. Wilt the baby spinach in olive oil in a pan with a pinch of salt. Split the potato and fill with the spinach and pumpkin seeds. Drizzle with tahini mixed with lemon juice and a splash of water.",
+  "ingredients": [
+   {
+    "name": "Sweet potato",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pumpkin seeds",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tahini",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Tofu scramble on gluten-free toast, low FODMAP",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Crumble the firm tofu into a pan with vegetable oil and cook for 5 minutes. Stir in turmeric, a pinch of salt and chopped cherry tomatoes and cook for 3 more minutes. Toast the gluten-free bread and spoon the scramble on top. Finish with chives and black pepper.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Gluten-free bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Chives",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Japanese-style tofu rice bowl",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the sushi rice following the packet. Simmer cubed firm tofu in tamari, maple syrup, grated ginger and water for 5 minutes until glazed. Steam the pak choi for 3 minutes. Serve the rice topped with tofu, pak choi, sesame seeds and the pan sauce.",
+  "ingredients": [
+   {
+    "name": "Sushi rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 2,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pak choi",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Spiced lentil and tomato soup",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Warm olive oil in a pan and fry the cumin, turmeric and grated ginger for 1 minute. Add the tinned lentils, chopped tomatoes, gluten-free stock cube and 300 ml water. Simmer for 20 minutes, then blend half the soup for a thicker texture. Stir in lemon juice and fresh coriander before serving.",
+  "ingredients": [
+   {
+    "name": "Tinned green lentils",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Cucumber and sesame noodle salad",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice noodles following the packet and rinse until cold. Slice the cucumber and red pepper into thin strips. Whisk tamari, rice vinegar, toasted sesame oil and maple syrup into a dressing. Toss everything together and scatter with sesame seeds and green spring onion tops.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Spring onion (green tops)",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Walnut and spinach gluten-free pasta salad",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook 75 g gluten-free pasta following the packet, drain and cool under cold water. Toss with baby spinach, halved cherry tomatoes and chopped walnuts. Dress with garlic-infused olive oil, lemon juice and a little mustard. Season and serve cold.",
+  "ingredients": [
+   {
+    "name": "Gluten-free pasta",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Walnuts",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Mustard",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Roasted red pepper and tomato soup",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Roast the red pepper and tomatoes in olive oil at 200C for 25 minutes. Tip into a pan with the gluten-free stock cube and 250 ml water. Simmer for 10 minutes, add basil and blend until smooth. Season with salt and pepper.",
+  "ingredients": [
+   {
+    "name": "Red pepper",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Vietnamese tofu lettuce wraps",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry strips of firm tofu in vegetable oil with tamari and grated ginger for 6 minutes until sticky. Spoon into lettuce leaves with grated carrot, cucumber, mint and coriander. Add a squeeze of lime and a few crushed peanuts. Eat with your hands.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 130,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Peanuts",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Mexican rice and pepper bowl",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the white rice following the packet and stir through lime juice and coriander. Fry strips of red pepper and courgette in olive oil with cumin and smoked paprika for 8 minutes. Spoon the vegetables over the rice. Top with diced tomato and coconut yoghurt.",
+  "ingredients": [
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Courgette",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Potato salad with chives and mustard",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Boil the diced potatoes for 12 minutes until tender, then drain and cool. Mix vegan coconut yoghurt with mustard, lemon juice and olive oil. Fold through the potatoes with chives and chopped cucumber. Season well and chill briefly.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Chives",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Basil pumpkin seed pesto rice salad",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the white rice following the packet and let it cool. Blend basil, pumpkin seeds, olive oil, lemon juice and nutritional yeast into a pesto. Stir the pesto through the rice with halved cherry tomatoes and baby spinach. Season with salt and serve at room temperature.",
+  "ingredients": [
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pumpkin seeds",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Coconut ginger rice soup",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Simmer the rice in water with grated ginger and the gluten-free stock cube for 12 minutes. Add the coconut milk and carrot and simmer 6 minutes more. Stir in baby spinach until wilted. Finish with lime juice and fresh coriander.",
+  "ingredients": [
+   {
+    "name": "Basmati rice",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 350,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 60,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Crispy tempeh salad",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Slice the tempeh thinly and fry in vegetable oil with tamari for 6 minutes until crisp. Arrange lettuce, cucumber, cherry tomatoes and carrot ribbons in a bowl. Top with the warm tempeh. Dress with lime juice, toasted sesame oil and sunflower seeds.",
+  "ingredients": [
+   {
+    "name": "Tempeh",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lettuce",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Sunflower seeds",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Pineapple tofu fried rice",
+  "meal": "lunch",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry diced firm tofu in vegetable oil for 6 minutes until golden. Add cooked cold rice, pineapple pieces, diced red pepper and the green spring onion tops. Stir-fry for 4 minutes with tamari and ginger. Serve with a squeeze of lime.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Pineapple",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Spring onion (green tops)",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Thai-style coconut tofu curry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry the grated ginger, red chilli and ground coriander in garlic-infused olive oil for 1 minute. Add cubed firm tofu, red pepper and green beans and stir for 3 minutes. Pour in the coconut milk and tamari and simmer for 10 minutes. Finish with lime juice and fresh basil and serve over the rice.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 60,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red chilli",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground coriander",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Spiced potato and spinach curry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook cumin seeds and black mustard seeds in vegetable oil until they pop. Add turmeric, garam masala and diced potato and stir to coat. Pour in the chopped tomatoes and water, cover and simmer for 20 minutes until the potato is tender. Fold through the baby spinach and serve with rice.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cumin seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Black mustard seeds",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Chickpea and spinach curry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry the grated ginger and cumin seeds in garlic-infused olive oil for 1 minute. Add turmeric, garam masala, chopped tomatoes and the tinned chickpeas and simmer for 15 minutes. Stir in the baby spinach and coconut milk until wilted. Serve over the rice with fresh coriander.",
+  "ingredients": [
+   {
+    "name": "Tinned chickpeas",
+    "qty": 45,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 50,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cumin seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Tofu Pad Thai, low FODMAP",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice noodles following the packet and drain. Fry cubed firm tofu in vegetable oil until golden, then add bean sprouts and carrot for 2 minutes. Toss in the noodles with tamari, lime juice, maple syrup and peanut butter. Serve topped with crushed peanuts and green spring onion tops.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 130,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Bean sprouts",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Peanuts",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Spring onion (green tops)",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Polenta with roasted tomatoes and olives",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Roast the tomatoes in olive oil at 200C for 20 minutes. Bring water to the boil with salt and whisk in the polenta, then stir over low heat for 5 to 8 minutes. Beat in vegan butter and nutritional yeast. Spoon the roasted tomatoes and olives over the polenta with basil.",
+  "ingredients": [
+   {
+    "name": "Polenta",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olives",
+    "qty": 8,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Gluten-free pasta with tomato and basil",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook 75 g gluten-free pasta following the packet and drain. Warm garlic-infused olive oil, add the chopped tomatoes and simmer for 12 minutes. Stir in the basil and a pinch of salt. Toss the gluten-free pasta through the sauce and add black pepper.",
+  "ingredients": [
+   {
+    "name": "Gluten-free pasta",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Aubergine and tomato gluten-free pasta",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry diced aubergine in olive oil for 8 minutes until golden. Add garlic-infused olive oil, chopped tomatoes and oregano and simmer for 12 minutes. Meanwhile cook 75 g gluten-free pasta following the packet. Combine the gluten-free pasta with the sauce and top with parsley.",
+  "ingredients": [
+   {
+    "name": "Gluten-free pasta",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Aubergine",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Pak choi and ginger tofu stir-fry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry cubed firm tofu in vegetable oil until golden and set aside. Stir-fry the pak choi, carrot and grated ginger for 4 minutes. Return the tofu with tamari, rice vinegar and toasted sesame oil. Serve over rice noodles.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 130,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Pak choi",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Rice noodles",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Teriyaki-style tofu with rice and broccoli",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice following the packet. Simmer tamari, maple syrup, ginger and water with a little cornflour until glossy. Fry cubed firm tofu until golden, add the sauce and coat for 2 minutes. Steam the broccoli for 4 minutes and serve all together with sesame seeds.",
+  "ingredients": [
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Broccoli",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cornflour",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "West African peanut stew, low FODMAP",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry the grated ginger and cumin in garlic-infused olive oil for 1 minute. Add diced sweet potato, chopped tomatoes, peanut butter and water. Simmer for 20 minutes until the sweet potato is tender. Stir in the kale for 3 minutes and serve with rice.",
+  "ingredients": [
+   {
+    "name": "Sweet potato",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Jollof-style rice",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Blend the tomatoes, red pepper and a little water into a smooth sauce. Fry the rice briefly in vegetable oil with smoked paprika and thyme. Pour in the sauce and water, cover and cook on low for 20 minutes. Fold in green beans for the last 5 minutes and season well.",
+  "ingredients": [
+   {
+    "name": "Basmati rice",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Lentil and carrot cottage pie",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Boil the potato until soft, then mash with vegan butter, almond milk and salt. Simmer diced carrot with the tinned lentils, chopped tomatoes, thyme and tamari for 15 minutes. Spoon the filling into a dish and top with the mash. Bake at 200C for 20 minutes until golden.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tinned green lentils",
+    "qty": 45,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Almond milk",
+    "qty": 50,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Rosemary potato and carrot traybake",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cut the potatoes, carrots and parsnip into chunks and toss in olive oil, rosemary and salt on a tray. Roast at 200C for 40 minutes, turning once. Add the tofu cubes for the last 15 minutes. Serve with a squeeze of lemon.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Parsnip",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Fresh rosemary",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Sweet potato coconut stew",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry the ginger and turmeric in vegetable oil for 1 minute. Add diced sweet potato, chopped tomatoes, coconut milk and water. Simmer for 20 minutes until tender. Stir through baby spinach and finish with lime juice.",
+  "ingredients": [
+   {
+    "name": "Sweet potato",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 60,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Tempeh and green bean stir-fry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Slice the tempeh and fry in vegetable oil for 5 minutes until browned. Add green beans and sliced red pepper and stir-fry for 5 minutes. Stir in tamari, grated ginger and maple syrup. Serve over the rice with sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Tempeh",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Pepper fajita tacos with tofu",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Slice the firm tofu and red and yellow peppers into strips. Fry in olive oil with cumin, smoked paprika and oregano for 10 minutes. Warm the corn tortillas in a dry pan. Fill with the fajita mix, lettuce, coriander and lime juice.",
+  "ingredients": [
+   {
+    "name": "Corn tortillas",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 130,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Yellow pepper",
+    "qty": 35,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lettuce",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Tomato polenta bake",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the polenta in salted water for 8 minutes, then spread in a dish. Top with chopped tomatoes, oregano, olives and garlic-infused olive oil. Bake at 200C for 20 minutes. Scatter with basil and nutritional yeast.",
+  "ingredients": [
+   {
+    "name": "Polenta",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olives",
+    "qty": 8,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Indian-style tofu tikka",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Mix vegan coconut yoghurt with garam masala, cumin, turmeric and lemon juice. Coat cubed firm tofu and leave for 15 minutes. Roast at 220C for 20 minutes with red pepper chunks until charred. Serve with rice and fresh coriander.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Saag-style potato and spinach",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Boil the diced potato for 10 minutes and drain. Wilt the spinach in vegetable oil with ginger, cumin and garam masala. Blend half the spinach with coconut milk and return to the pan. Add the potato and simmer for 5 minutes, then serve with rice.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 50,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Ginger tofu with sushi rice",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the sushi rice following the packet. Marinate cubed firm tofu in tamari, ginger and rice vinegar for 10 minutes. Fry the tofu in vegetable oil for 8 minutes. Serve over the rice with cucumber and sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Sushi rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Vegetable fried rice with tofu",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry crumbled firm tofu in vegetable oil until golden. Add diced carrot, green beans and red pepper and stir-fry for 5 minutes. Add cooked cold rice and tamari and fry for 4 minutes. Finish with toasted sesame oil and green spring onion tops.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Toasted sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Spring onion (green tops)",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Quinoa stuffed peppers",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the quinoa in water for 15 minutes. Mix with chopped tomatoes, oregano, pumpkin seeds and parsley. Halve the red pepper, fill with the quinoa mixture and drizzle with olive oil. Bake at 190C for 25 minutes.",
+  "ingredients": [
+   {
+    "name": "Red pepper",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Quinoa",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Pumpkin seeds",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Potato and kale patties",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Boil and mash the potato, then mix with chopped cooked kale, cornflour and salt. Shape into patties and fry in vegetable oil for 4 minutes a side. Serve with a mustard and coconut yoghurt dip. Add a side of cherry tomatoes.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cornflour",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Lemon herb quinoa traybake",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Roast carrots, courgette and potato in olive oil at 200C for 30 minutes. Cook the quinoa in water for 15 minutes. Toss the quinoa with lemon juice, parsley and thyme. Serve the roast vegetables over the quinoa.",
+  "ingredients": [
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Courgette",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Potato",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Sticky maple tamari tempeh with rice",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice following the packet. Slice the tempeh and fry in vegetable oil for 5 minutes. Add tamari, maple syrup and ginger and bubble until sticky. Serve with the rice and steamed pak choi.",
+  "ingredients": [
+   {
+    "name": "Tempeh",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pak choi",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Gluten-free pesto pasta with green beans",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook 75 g gluten-free pasta following the packet, adding the green beans for the last 4 minutes. Blend basil, pine nuts, olive oil, lemon juice and nutritional yeast into a pesto. Drain and toss the gluten-free pasta and beans with the pesto. Season with pepper.",
+  "ingredients": [
+   {
+    "name": "Gluten-free pasta",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pine nuts",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Spiced lentil and spinach dal",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry cumin seeds, ginger and turmeric in vegetable oil for 1 minute. Add the tinned lentils, chopped tomatoes and water and simmer for 15 minutes. Stir in baby spinach and a squeeze of lemon. Serve with rice.",
+  "ingredients": [
+   {
+    "name": "Tinned green lentils",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cumin seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Moroccan-style carrot and chickpea tagine",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry cumin, cinnamon and ginger in olive oil for 1 minute. Add sliced carrots, tinned chickpeas, chopped tomatoes and water. Simmer for 25 minutes until the carrots are tender. Serve over quinoa with parsley and lemon.",
+  "ingredients": [
+   {
+    "name": "Carrot",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tinned chickpeas",
+    "qty": 45,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground cinnamon",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground ginger",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Vegetable hotpot with potato top",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Simmer carrots, parsnip and green beans in water with the gluten-free stock cube and thyme for 10 minutes. Thicken with cornflour mixed with a little cold water. Pour into a dish and cover with overlapping potato slices brushed with olive oil. Bake at 190C for 40 minutes.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Parsnip",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Cornflour",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Smoky lentil chilli with rice",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry smoked paprika, cumin and chilli flakes in garlic-infused olive oil for 1 minute. Add chopped tomatoes, tinned lentils, red pepper and water. Simmer for 25 minutes until thick. Serve over the rice with coriander.",
+  "ingredients": [
+   {
+    "name": "Tinned green lentils",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Chilli flakes",
+    "qty": 0.25,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Vietnamese tofu noodle soup",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Simmer water with the gluten-free stock cube, ginger and tamari for 10 minutes. Add pak choi and cubed firm tofu for 4 minutes. Pour over cooked rice noodles. Top with bean sprouts, coriander and lime juice.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Pak choi",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Bean sprouts",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Thai basil tofu stir-fry",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Fry cubed firm tofu in vegetable oil until golden. Add green beans, red pepper and chilli and stir-fry for 5 minutes. Add tamari, maple syrup and a big handful of basil. Serve over jasmine-style rice.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red chilli",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "White rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Satay tofu with rice",
+  "meal": "dinner",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice following the packet. Roast cubed firm tofu at 200C for 20 minutes. Warm peanut butter with tamari, lime juice, coconut milk and a little water into a sauce. Pour over the tofu and rice and serve with cucumber.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 40,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Roasted tomato soup with rice",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Roast the tomatoes in olive oil at 200C for 25 minutes. Simmer with the gluten-free stock cube, water and cooked rice for 10 minutes. Add the basil and blend until smooth. Season with pepper.",
+  "ingredients": [
+   {
+    "name": "Tomato",
+    "qty": 4,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Gluten-free stock cube",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "White rice",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Peanut butter rice noodles",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the rice noodles following the packet. Warm peanut butter, tamari, rice vinegar and water into a sauce. Toss with the noodles, sliced cucumber and carrot. Top with sesame seeds and chives.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chives",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Ginger rice congee with tofu",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Simmer the rice in water with grated ginger for 35 minutes, stirring now and then, until creamy. Fry cubed firm tofu in vegetable oil until golden. Stir tamari into the congee. Top with the tofu, spinach and sesame seeds.",
+  "ingredients": [
+   {
+    "name": "White rice",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 500,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Fresh ginger",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Crispy potato pancakes",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Grate the potato, squeeze dry and mix with rice flour, chives and salt. Fry spoonfuls in vegetable oil for 4 minutes a side until crisp. Serve with vegan coconut yoghurt and a handful of rocket. Add a squeeze of lemon.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Rice flour",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chives",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Vegan coconut yoghurt",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Rocket",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Greek lemon potatoes with tomato salad",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cut the potatoes into wedges and toss with olive oil, lemon juice, oregano and salt. Roast at 200C for 40 minutes, adding a splash of water halfway. Chop tomatoes and cucumber with olives for a salad. Serve with the potatoes.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 300,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Water",
+    "qty": 50,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olives",
+    "qty": 8,
+    "unit": "",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Quinoa vegetable pilaf",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the quinoa in water with turmeric for 15 minutes. Fry diced carrot, courgette and green beans in garlic-infused olive oil for 6 minutes. Fold the quinoa through the vegetables. Finish with lemon juice, parsley and toasted pumpkin seeds.",
+  "ingredients": [
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Ground turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Courgette",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green beans",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic-infused olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 5,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pumpkin seeds",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Savoury walnut rice bowl",
+  "meal": "both",
+  "diet": "vegan_gf_fodmap",
+  "method": "Cook the brown rice following the packet. Fry sliced kale and cherry tomatoes in olive oil with a pinch of salt. Toast the chopped walnuts in a dry pan for 2 minutes. Pile everything over the rice and dress with tamari and lemon.",
+  "ingredients": [
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Walnuts",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Tamari",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Other",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ }
+]

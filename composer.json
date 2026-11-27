@@ -1,0 +1,26 @@
+{
+    "name": "pixelated/home.pixelated.io",
+    "description": "Home",
+    "type": "project",
+    "license": "BSD 3-Clause License",
+    "authors": [
+        {
+            "name": "Scott Alexander",
+            "email": "scott@pixelated.io"
+        }
+    ],
+    "config": {
+        "vendor-dir": "comp/vendor"
+    },
+    "require": {
+        "vlucas/phpdotenv": "^5.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "homeadmin\\": "./comp"
+        }
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.10"
+    }
+}

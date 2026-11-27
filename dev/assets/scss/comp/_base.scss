@@ -1,0 +1,125 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: $ui-scale;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.55 var(--body);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+    font-family: var(--display);
+    margin: 0;
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+}
+
+p { margin: 0; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+
+:focus-visible {
+    outline: 3px solid var(--marker);
+    outline-offset: 0.125rem;
+    border-radius: 0.375rem;
+}
+
+svg.i {
+    width: 1.125rem;
+    height: 1.125rem;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.skip {
+    position: absolute;
+    left: -62.4375rem;
+    top: 0.5rem;
+    z-index: 100;
+    padding: 0.5rem 0.875rem;
+    border-radius: 0.5rem;
+    background: var(--ink);
+    color: var(--on-ink);
+
+    &:focus { left: 0.5rem; }
+}
+
+.muted { color: var(--muted); }
+.spacer { flex: 1; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+}
+
+// "Powered by: PIXEL/\TED", copied from the islingtonradio.co.uk footer ( weight 300, muted link, underline on hover )
+// 1px underline that grows left-to-right on hover. Add class="link-grow" to any <a>.
+// Self-contained: no parent/page selectors, colour follows the link (currentColor).
+// Override padding-bottom on the element if the gap needs to differ.
+// One copy per repo, kept identical: jtcguitar.com ( dev/assets/scss/comp/elements/_text.scss ), crouchendstudios.co.uk ( components/_links.scss, as a mixin ),
+// islingtonradio.co.uk, islington.works, home.pixelated.io and client.crouchendstudios.co.uk. Used for the "Powered by: PIXEL/\TED" credit on all of them.
+.link-grow {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 4px;
+    text-decoration: none;
+
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 0;
+        // A border, not a 1px-tall box: browsers never paint a non-zero border thinner than
+        // 1 device pixel, whereas a box sized 1px can snap to 0 at fractional zoom/positions.
+        border-bottom: 1px solid currentColor;
+        transition: width 0.3s ease;
+    }
+
+    &:hover::after,
+    &:focus-visible::after {
+        width: 100%;
+    }
+}
+
+.credit {
+    // as on jtcguitar.com: Roboto 14px, the words light ( 300 ) and the link medium ( 500 ); the colour is the site's own muted text
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px; // px, not rem: this site's root is 90%, and the credit is 14px on every site
+    line-height: 1.5;
+    font-weight: 300;
+    color: var(--muted);
+
+    a {
+        color: inherit;
+        text-decoration: none;
+        font-weight: 500;
+    }
+}

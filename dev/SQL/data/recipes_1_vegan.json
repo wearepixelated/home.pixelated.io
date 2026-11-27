@@ -1,0 +1,4318 @@
+[
+ {
+  "name": "Hummus and salad wrap",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Spread the hummus over the wrap. Layer with spinach, grated carrot and sliced cucumber. Squeeze over lemon juice and season. Roll up tightly and cut in half.",
+  "ingredients": [
+   {
+    "name": "Wholemeal wrap",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Hummus",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Coronation chickpea sandwich",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Roughly mash the chickpeas with a fork. Stir in the vegan mayonnaise, curry powder, mango chutney and raisins. Season with salt and pepper. Pile onto the bread with salad leaves.",
+  "ingredients": [
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan mayonnaise",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Curry powder",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Mango chutney",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Raisins",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sourdough bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Mixed salad leaves",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Tomato and basil soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Soften the chopped onion in olive oil for 5 minutes. Add the garlic, chopped tomatoes, stock and a pinch of salt. Simmer for 15 minutes, add the basil and blend until smooth. Serve with a bread roll.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 1,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Bread roll",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Carrot and coriander soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Fry the onion in oil for 5 minutes, then add the carrots, ground coriander and stock. Simmer for 20 minutes until the carrots are very soft. Add fresh coriander and blend until smooth. Season to taste.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground coriander",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Minestrone soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Soften the onion, carrot and celery in oil for 8 minutes. Add the garlic, chopped tomatoes, stock and mixed herbs and simmer for 10 minutes. Add the macaroni and butter beans and cook for 10 minutes more until the pasta is tender.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Celery",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Mixed herbs",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Macaroni",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Butter beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Jacket potato with baked beans",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Prick the potato and bake at 200C for 60 minutes until the skin is crisp. Split open and mash in the vegan butter. Heat the baked beans and spoon over, then top with grated vegan cheese.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 10,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Baked beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Jacket potato with black bean chilli",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Bake the pricked potato at 200C for 60 minutes. Meanwhile fry the onion and cumin in oil for 5 minutes, then add the black beans, passata and smoked paprika. Simmer for 10 minutes, then spoon over the split potato.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Black beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Soya yoghurt",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Falafel pitta with tahini",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Warm the falafel mix: mash the chickpeas with cumin, parsley, garlic and flour, shape into 4 patties and fry in oil for 3 minutes each side. Stir the lemon juice into the tahini with a splash of water. Stuff the pitta with salad, falafel and tahini sauce.",
+  "ingredients": [
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Plain flour",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Tahini",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Pitta bread",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Peanut noodle salad",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Cook the noodles as per the packet, drain and rinse in cold water. Whisk the peanut butter, soy sauce, lime juice and a little water into a sauce. Toss with the noodles, shredded carrot and cucumber, and scatter with spring onions.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Spring onions",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Greek salad with chickpeas",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Chop the tomatoes, cucumber and red onion into chunks. Toss with the chickpeas, olive oil, red wine vinegar and oregano. Crumble the vegan cheese over the top and season.",
+  "ingredients": [
+   {
+    "name": "Tomato",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red onion",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Red wine vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Avocado and tomato toast",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Toast the sourdough. Mash the avocado with lemon juice, salt and chilli flakes. Spread on the toast and top with sliced cherry tomatoes and a drizzle of olive oil.",
+  "ingredients": [
+   {
+    "name": "Sourdough bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Avocado",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chilli flakes",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 6,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Quinoa and roasted veg bowl",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Roast the diced courgette, red pepper and sweet potato in olive oil at 200C for 25 minutes. Cook the quinoa in water for 12 minutes and drain. Combine in a bowl with spinach and dress with lemon juice and tahini.",
+  "ingredients": [
+   {
+    "name": "Quinoa",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Courgette",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sweet potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tahini",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Tofu banh mi baguette",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Fry slices of tofu in oil with soy sauce until golden, about 8 minutes. Quickly pickle the carrot in rice vinegar with a pinch of salt. Fill the baguette with mayonnaise, tofu, pickled carrot, cucumber and coriander.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Baguette",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Vegan mayonnaise",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Sweetcorn fritters",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Mix the flour, oat milk, sweetcorn, chopped spring onions and smoked paprika into a thick batter. Fry spoonfuls in oil for 3 minutes each side until golden. Serve with salad leaves and a spoon of soya yoghurt.",
+  "ingredients": [
+   {
+    "name": "Plain flour",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 80,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Spring onions",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Mixed salad leaves",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Soya yoghurt",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Red lentil soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Soften the onion and carrot in oil, then stir in the cumin and turmeric. Add the red lentils and stock and simmer for 20 minutes. Blend half the soup for a creamy texture and finish with lemon juice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Red lentils",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 450,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Black bean quesadilla",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Mash half the black beans and mix with the whole beans, sweetcorn and cumin. Spread over a tortilla, scatter with vegan cheese and fold. Fry in a dry pan for 3 minutes each side until crisp, then cut into wedges.",
+  "ingredients": [
+   {
+    "name": "Tortilla wrap",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Black beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Moroccan couscous salad",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Pour hot stock over the couscous, cover and leave for 5 minutes, then fluff with a fork. Stir in the chickpeas, chopped apricots, raisins, ras el hanout and lemon juice. Finish with chopped mint.",
+  "ingredients": [
+   {
+    "name": "Couscous",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried apricots",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Raisins",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ras el hanout",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Pasta salad with basil dressing",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Cook the penne, drain and cool under cold water. Blitz the basil, pine nuts, garlic, olive oil and lemon juice into a dressing. Toss with the pasta, halved cherry tomatoes and baby spinach.",
+  "ingredients": [
+   {
+    "name": "Penne",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Pine nuts",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cherry tomatoes",
+    "qty": 8,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Edamame and rice bowl",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Cook the rice and let it cool slightly. Steam the edamame for 4 minutes. Top the rice with edamame, sliced avocado and grated carrot. Drizzle with soy sauce and sesame oil and sprinkle with sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Edamame beans",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Avocado",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Leek and potato soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Soften the sliced leek in vegan butter for 8 minutes. Add the diced potato and stock, then simmer for 20 minutes until soft. Blend until smooth and stir in the oat cream. Season well.",
+  "ingredients": [
+   {
+    "name": "Vegan butter",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Leek",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 400,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Oat cream",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Mexican bean burrito",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Fry the onion and cumin in oil, then add the kidney beans, sweetcorn and passata. Cook for 8 minutes until thick. Spoon onto the tortilla with rice and avocado, fold in the sides and roll up.",
+  "ingredients": [
+   {
+    "name": "Tortilla wrap",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Kidney beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Avocado",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Mushrooms on toast",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Fry the sliced mushrooms in oil for 6 minutes until golden. Add the garlic, thyme and a splash of soy sauce and cook for one more minute. Pile onto toasted sourdough with chopped parsley.",
+  "ingredients": [
+   {
+    "name": "Mushrooms",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sourdough bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Pea and mint soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Soften the onion in oil for 5 minutes. Add the frozen peas and stock and simmer for 8 minutes. Add the mint and blend until smooth. Season and swirl in a little oat cream.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Frozen peas",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Frozen",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 350,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Oat cream",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Tofu scramble on toast",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Crumble the tofu into a hot oiled pan with turmeric, nutritional yeast and a pinch of salt. Cook for 6 minutes, stirring, until it looks like scrambled egg. Stir in chopped tomatoes and serve on toast.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sourdough bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Roasted pepper flatbread",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Warm the flatbread in a dry pan. Spread with hummus and top with sliced roasted peppers, rocket and a drizzle of olive oil. Fold over and eat warm.",
+  "ingredients": [
+   {
+    "name": "Flatbread",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Hummus",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Peppers in jar",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Mixed salad leaves",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Cold soba noodle salad",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Cook the soba noodles for 5 minutes, drain and rinse under cold water. Mix soy sauce, rice vinegar and sesame oil for the dressing. Toss with the noodles, edamame, cucumber and carrot ribbons and top with sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Soba noodles",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rice vinegar",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Edamame beans",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Lentil and carrot salad",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Simmer the green lentils in water for 20 minutes and drain. Whisk the olive oil, cider vinegar and mustard into a dressing. Toss through the warm lentils with grated carrot and chopped parsley.",
+  "ingredients": [
+   {
+    "name": "Green lentils",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Cider vinegar",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Chana masala",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Fry the onion in oil until golden, then add the garlic, ginger, cumin and garam masala. Add the chopped tomatoes and chickpeas and simmer for 20 minutes. Serve over rice with a little fresh coriander.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 1,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Red lentil dahl",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soften the onion in oil with the garlic, ginger, turmeric and cumin. Add the red lentils, coconut milk and water and simmer for 20 minutes, stirring often. Serve with rice and a squeeze of lemon.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Turmeric",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Red lentils",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Vegetable korma",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the onion with the curry powder for 5 minutes. Add cauliflower, potato and carrot, then the coconut milk and cashew nuts. Simmer for 25 minutes until the vegetables are soft. Serve with basmati rice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Curry powder",
+    "qty": 2,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Cauliflower",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cashew nuts",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Thai green curry with tofu",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the green curry paste in oil for 1 minute. Add the coconut milk, a splash of water, cubed tofu and sliced pepper. Simmer for 12 minutes, add spinach and serve with rice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Thai green curry paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Lentil bolognese",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soften the onion, carrot and garlic in oil for 8 minutes. Add the green lentils, chopped tomatoes, tomato puree, oregano and water and simmer for 30 minutes. Serve over cooked spaghetti.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green lentils",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tomato puree",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Spaghetti",
+    "qty": 85,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Mushroom risotto",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soften the onion in vegan butter, add the sliced mushrooms and cook for 6 minutes. Stir in the risotto rice, then add hot stock a ladle at a time for 20 minutes until creamy. Finish with nutritional yeast and parsley.",
+  "ingredients": [
+   {
+    "name": "Vegan butter",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Mushrooms",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Risotto rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 450,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Aubergine parmigiana",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Slice the aubergine and roast with olive oil at 200C for 20 minutes. Layer in a dish with passata, basil and vegan cheese. Bake for 25 minutes until bubbling and golden.",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Passata",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Three bean chilli with rice",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the onion, garlic, cumin and smoked paprika in oil for 5 minutes. Add the kidney beans, black beans, butter beans and chopped tomatoes. Simmer for 25 minutes and serve with rice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Kidney beans",
+    "qty": 0.33,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Black beans",
+    "qty": 0.33,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Butter beans",
+    "qty": 0.33,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Sweet potato tacos",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Roast cubed sweet potato with cumin and smoked paprika at 200C for 25 minutes. Warm the tortillas. Fill with the potato, black beans, avocado and a squeeze of lime.",
+  "ingredients": [
+   {
+    "name": "Sweet potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tortilla wrap",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Black beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Avocado",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Tofu and vegetable stir-fry",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Press and cube the tofu and fry in oil until golden, about 8 minutes. Add broccoli, pepper and carrot and stir-fry for 4 minutes. Add soy sauce and ginger, then toss through cooked noodles.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Broccoli",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Egg-free noodles",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Vegetable fried rice",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Fry the cooked cold rice in oil over high heat for 3 minutes. Add the carrot, frozen peas and spring onions and stir-fry for 3 more minutes. Season with soy sauce and sesame oil. Add cubed tofu for protein.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Brown rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Frozen peas",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Frozen",
+    "staple": false
+   },
+   {
+    "name": "Spring onions",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Sweet potato katsu curry",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Slice the sweet potato, coat in flour paste (flour and oat milk), then panko, and bake at 200C for 30 minutes. Simmer curry powder, onion, carrot, flour and stock into a sauce for 15 minutes. Serve with rice.",
+  "ingredients": [
+   {
+    "name": "Sweet potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Plain flour",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 60,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Panko breadcrumbs",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Curry powder",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Lentil shepherd's pie",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Cook the onion, carrot and green lentils in stock with tomato puree for 25 minutes. Boil the potatoes and mash with vegan butter and oat milk. Spoon the lentils into a dish, top with mash and bake at 200C for 20 minutes.",
+  "ingredients": [
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Green lentils",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tomato puree",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Potato",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 30,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Vegan sausage and mash",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Boil the potatoes until soft, then mash with vegan butter and oat milk. Grill or fry the vegan sausages for 12 minutes. Cook the peas and serve everything with onion gravy made from fried onion and stock.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 40,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegan sausages",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Frozen peas",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Frozen",
+    "staple": false
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Plain flour",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Jollof rice",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Blend the pepper, tomato and onion with the chilli. Fry the paste with tomato puree and thyme in oil for 10 minutes. Add the rice and stock and cook covered for 20 minutes. Stir through the peas to finish.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Red pepper",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red chilli",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato puree",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Frozen peas",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Frozen",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "West African peanut stew",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soften the onion, garlic and ginger in oil. Add sweet potato, chopped tomatoes, stock and peanut butter. Simmer for 25 minutes, stir in the kale and cook 5 minutes more. Serve with rice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sweet potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Peanut butter",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Ethiopian misir wot",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Cook the onion in oil until deep golden. Add garlic, berbere spice and tomato puree. Stir in the red lentils and water and simmer for 25 minutes until thick. Serve with flatbread.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Berbere spice",
+    "qty": 2,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tomato puree",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Red lentils",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Flatbread",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Jamaican rice and peas",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Simmer the kidney beans, coconut milk, rice, thyme, garlic and allspice with water in a covered pan for 25 minutes. Season with salt and fluff with a fork. Serve with fried sweet sweet potato wedges.",
+  "ingredients": [
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Kidney beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Allspice",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Sweet potato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Moroccan chickpea tagine",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the onion, garlic and ras el hanout in oil for 5 minutes. Add chopped tomatoes, chickpeas, carrot, apricots and stock. Simmer for 25 minutes and serve on couscous.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ras el hanout",
+    "qty": 2,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Carrot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Dried apricots",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Couscous",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Vegan mac and cheese",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Cook the macaroni. Melt the vegan butter, stir in the flour, then whisk in the oat milk to make a sauce. Add the vegan cheese, nutritional yeast and mustard and stir until smooth. Fold in the pasta and serve.",
+  "ingredients": [
+   {
+    "name": "Macaroni",
+    "qty": 90,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Plain flour",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 250,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Mustard",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Broccoli",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Black bean burgers",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Mash the black beans with oats, cumin, smoked paprika and chopped onion. Shape into a patty and fry in oil for 5 minutes per side. Serve in a bun with salad leaves and tomato.",
+  "ingredients": [
+   {
+    "name": "Black beans",
+    "qty": 0.75,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Rolled oats",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Smoked paprika",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Onion",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Burger bun",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Mixed salad leaves",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Roast cauliflower and chickpea traybake",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Toss cauliflower florets and chickpeas with oil, cumin and turmeric. Roast at 220C for 30 minutes. Drizzle with tahini mixed with lemon juice and serve with couscous.",
+  "ingredients": [
+   {
+    "name": "Cauliflower",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Tahini",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Couscous",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Pad Thai with tofu",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soak the rice noodles per the packet. Fry cubed tofu in oil until golden. Add the noodles, soy sauce, lime juice, maple syrup and bean-sprout-style shredded cabbage. Toss and top with crushed peanuts.",
+  "ingredients": [
+   {
+    "name": "Rice noodles",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Maple syrup",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Cabbage",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Peanuts",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Spring onions",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Gnocchi in tomato sauce",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Simmer the passata with garlic and basil for 10 minutes. Boil the gnocchi until they float, about 3 minutes. Stir the gnocchi and baby spinach into the sauce and top with vegan cheese.",
+  "ingredients": [
+   {
+    "name": "Gnocchi",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh basil",
+    "qty": 0.25,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 30,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Pasta arrabbiata",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the garlic and chilli flakes in olive oil for 1 minute. Add the passata and simmer for 15 minutes. Toss through cooked penne and finish with parsley.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chilli flakes",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Penne",
+    "qty": 85,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Spinach and mushroom lasagne",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry mushrooms and spinach with garlic until wilted. Make a white sauce from vegan butter, flour and oat milk. Layer lasagne sheets, passata, vegetables and sauce in a dish. Bake at 190C for 35 minutes.",
+  "ingredients": [
+   {
+    "name": "Mushrooms",
+    "qty": 120,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegan butter",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Plain flour",
+    "qty": 15,
+    "unit": "g",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Oat milk",
+    "qty": 200,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Lasagne sheets",
+    "qty": 3,
+    "unit": "",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Sag aloo with chickpeas",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Boil diced potatoes for 10 minutes. Fry the onion with garlic, cumin and garam masala. Add potatoes, chickpeas and spinach and cook until wilted. Serve with flatbread.",
+  "ingredients": [
+   {
+    "name": "Potato",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Flatbread",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Stuffed peppers with rice and beans",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Halve the peppers and roast for 15 minutes at 200C. Mix cooked rice with kidney beans, sweetcorn, cumin and passata. Fill the peppers and bake for 20 minutes more.",
+  "ingredients": [
+   {
+    "name": "Red pepper",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Kidney beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Teriyaki tofu with rice",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Cube the tofu and fry in oil until golden. Pour in the teriyaki sauce and a splash of water and bubble for 3 minutes. Serve over rice with steamed broccoli and sesame seeds.",
+  "ingredients": [
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Teriyaki sauce",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Water",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Broccoli",
+    "qty": 100,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Coconut noodle soup",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry the curry paste with ginger in oil. Add the coconut milk, stock and mushrooms and simmer for 10 minutes. Add the noodles and pak choi and cook for 4 minutes. Finish with lime juice.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Curry paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Coconut milk",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 300,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Mushrooms",
+    "qty": 80,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Rice noodles",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Pak choi",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Mapo-style tofu",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry garlic, ginger and chilli bean paste in oil for 1 minute. Add stock and soy sauce and bring to a simmer. Add cubed silken tofu and cook gently for 8 minutes, thickening with cornflour. Serve over rice with spring onions.",
+  "ingredients": [
+   {
+    "name": "Vegetable oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Ginger",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chilli bean paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Silken tofu",
+    "qty": 200,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Cornflour",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Spring onions",
+    "qty": 2,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Butter bean and kale stew",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Soften the onion and garlic in oil. Add butter beans, chopped tomatoes, stock and oregano and simmer for 15 minutes. Stir in the kale for the last 5 minutes. Serve with crusty bread.",
+  "ingredients": [
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Garlic",
+    "qty": 2,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Butter beans",
+    "qty": 1,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Chopped tomatoes",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 150,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Kale",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Bread roll",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Spinach and tofu filo pie",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Wilt the spinach, squeeze dry and mix with crumbled tofu, lemon juice, nutritional yeast and parsley. Layer oiled filo sheets in a dish with the filling. Bake at 190C for 30 minutes until golden.",
+  "ingredients": [
+   {
+    "name": "Baby spinach",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Firm tofu",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Nutritional yeast",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Fresh parsley",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Filo pastry",
+    "qty": 3,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Veggie flatbread pizza",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Spread passata over the pizza base. Top with sliced pepper, mushrooms, sweetcorn and vegan cheese. Bake at 220C for 12 minutes until crisp and bubbling.",
+  "ingredients": [
+   {
+    "name": "Pizza base",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Passata",
+    "qty": 80,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Mushrooms",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 2,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Vegan cheese",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Dried oregano",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Tandoori cauliflower with rice",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Mix soya yoghurt with garam masala, turmeric and lemon juice. Coat cauliflower florets and roast at 220C for 30 minutes. Serve over rice with cucumber and coriander.",
+  "ingredients": [
+   {
+    "name": "Cauliflower",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Soya yoghurt",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Garam masala",
+    "qty": 2,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Turmeric",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Lemon",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Basmati rice",
+    "qty": 75,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Fresh coriander",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Creamy mushroom pasta",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Fry sliced mushrooms and garlic in oil for 6 minutes. Add the oat cream and thyme and simmer for 4 minutes. Toss with cooked penne and spinach until wilted.",
+  "ingredients": [
+   {
+    "name": "Mushrooms",
+    "qty": 150,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Garlic",
+    "qty": 1,
+    "unit": "clove",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Oat cream",
+    "qty": 100,
+    "unit": "ml",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Dried thyme",
+    "qty": 0.5,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Penne",
+    "qty": 85,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Veggie burrito bowl",
+  "meal": "both",
+  "diet": "vegan",
+  "method": "Cook the rice. Warm black beans with cumin. Fill a bowl with rice, beans, sweetcorn, tomato, avocado and shredded cabbage. Squeeze over lime and add a spoon of soya yoghurt.",
+  "ingredients": [
+   {
+    "name": "Brown rice",
+    "qty": 70,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Black beans",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Ground cumin",
+    "qty": 1,
+    "unit": "tsp",
+    "aisle": "Spices & oils",
+    "staple": false
+   },
+   {
+    "name": "Sweetcorn",
+    "qty": 3,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Tomato",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Avocado",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cabbage",
+    "qty": 40,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Lime",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Soya yoghurt",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Chilled",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Harissa roast veg and chickpeas",
+  "meal": "dinner",
+  "diet": "vegan",
+  "method": "Toss courgette, aubergine, pepper and chickpeas with harissa paste and olive oil. Roast at 210C for 30 minutes. Serve with couscous and fresh mint.",
+  "ingredients": [
+   {
+    "name": "Courgette",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Aubergine",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Red pepper",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Chickpeas",
+    "qty": 0.5,
+    "unit": "tin",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Harissa paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Couscous",
+    "qty": 60,
+    "unit": "g",
+    "aisle": "Grains & pasta",
+    "staple": false
+   },
+   {
+    "name": "Fresh mint",
+    "qty": 0.1,
+    "unit": "bunch",
+    "aisle": "Spices & oils",
+    "staple": false
+   }
+  ]
+ },
+ {
+  "name": "Butternut squash soup",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Roast the cubed squash with olive oil at 200C for 30 minutes. Soften the onion in a pan, add the squash and stock and simmer for 10 minutes. Blend until smooth and season.",
+  "ingredients": [
+   {
+    "name": "Butternut squash",
+    "qty": 250,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Onion",
+    "qty": 0.5,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Vegetable stock",
+    "qty": 350,
+    "unit": "ml",
+    "aisle": "Tins & dry",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   },
+   {
+    "name": "Salt",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ },
+ {
+  "name": "Beetroot and hummus sandwich",
+  "meal": "lunch",
+  "diet": "vegan",
+  "method": "Spread hummus on both slices of bread. Layer with grated beetroot, spinach and sliced cucumber. Season with pepper and press together.",
+  "ingredients": [
+   {
+    "name": "Sourdough bread",
+    "qty": 2,
+    "unit": "slice",
+    "aisle": "Bakery",
+    "staple": false
+   },
+   {
+    "name": "Hummus",
+    "qty": 50,
+    "unit": "g",
+    "aisle": "Chilled",
+    "staple": false
+   },
+   {
+    "name": "Beetroot",
+    "qty": 1,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Baby spinach",
+    "qty": 20,
+    "unit": "g",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Cucumber",
+    "qty": 0.25,
+    "unit": "",
+    "aisle": "Fruit & veg",
+    "staple": false
+   },
+   {
+    "name": "Black pepper",
+    "qty": 1,
+    "unit": "pinch",
+    "aisle": "Spices & oils",
+    "staple": true
+   }
+  ]
+ }
+]

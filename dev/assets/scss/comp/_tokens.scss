@@ -1,0 +1,87 @@
+// Design tokens. Every colour is a CSS custom property so a theme only swaps values.
+// Two themes: light and dark ( the device decides until the moon / sun button is used ).
+//
+// A hue is a pastel fill, a stronger "mid" tone for dots and bars, and an "ink" for text sitting on the fill.
+// People each carry an identity hue: holly is rose, scott is teal, bonnie is sun, then sage and plum for whoever joins next.
+// Meals: lunch is "peach", dinner is "lilac". Anything waiting is "wait", a fast or absence is "sky", and a problem is "danger".
+$hues: (
+    rose:  (light: (fill: #FBD9E0, mid: #F09AAE, ink: #9A2A4A), dark: (fill: #3A1B25, mid: #E58AA0, ink: #F8BDCB)),
+    "teal":  (light: (fill: #CDEBEA, mid: #7CCBC7, ink: #14605E), dark: (fill: #11292A, mid: #6CC1BC, ink: #B0E8E4)),
+    sun:   (light: (fill: #FDEBB4, mid: #F2C94C, ink: #7A5A00), dark: (fill: #352C0F, mid: #E6BE45, ink: #F8E39A)),
+    sage:  (light: (fill: #DCEBCB, mid: #A9CF84, ink: #3F6A1E), dark: (fill: #1D2B14, mid: #97C46F, ink: #CFE8B6)),
+    "plum":  (light: (fill: #E8D9F0, mid: #C79BDD, ink: #6A2F86), dark: (fill: #2D1B38, mid: #BA8BD2, ink: #E2C9EF)),
+    mint:  (light: (fill: #CDEEDF, mid: #9ADABD, ink: #1B6548), dark: (fill: #132A22, mid: #7FCDAA, ink: #B3EBD0)),
+    peach: (light: (fill: #FCE0C2, mid: #F5C18B, ink: #8A4F10), dark: (fill: #30241A, mid: #EFB179, ink: #F8D1A9)),
+    lilac: (light: (fill: #DCD7F7, mid: #BDB3EF, ink: #4639A0), dark: (fill: #232049, mid: #A99CF0, ink: #D1C9FB)),
+    sky:   (light: (fill: #D2E5F9, mid: #A3C9EE, ink: #22578F), dark: (fill: #15293F, mid: #84B8E8, ink: #BCDAF6)),
+    wait:  (light: (fill: #E3DEFA, mid: #BDB3EF, ink: #4639A0), dark: (fill: #26234B, mid: #A99CF0, ink: #D1C9FB)),
+    danger: (light: (fill: #FAD4D0, mid: #EE9D96, ink: #9A2A22), dark: (fill: #3A1B19, mid: #E58A82, ink: #F8BDB7))
+);
+
+// The fridge door. Light is pale enamel with a white board on it, dark is graphite appliance steel.
+// board = the wipe clean board and the paper notes, frame = the board's metal edge, marker = handwriting on it.
+$neutrals: (
+    light: (paper: #E6EEEE, surface: #FFFFFF, board: #FFFFFF, frame: #C5D3D4, ink: #1B2B33, marker: #2447A8, muted: #566A71, line: #D3DFDF, line-strong: #B4C6C8,
+            on-ink: #FFFFFF, top: rgba(230, 238, 238, .92), track: #D9E5E5, switch-off: #B9CBCD, rad-none: #CBD9DA, stripe: rgba(255, 255, 255, .7)),
+    dark:  (paper: #11191D, surface: #1A252B, board: #1F2D34, frame: #33444D, ink: #E8F0F0, marker: #8FB0FF, muted: #93A6AC, line: #26343B, line-strong: #384A53,
+            on-ink: #11191D, top: rgba(17, 25, 29, .92), track: #26343B, switch-off: #384A53, rad-none: #46606B, stripe: rgba(255, 255, 255, .1))
+);
+
+@mixin theme($mode) {
+    @each $name, $value in map-get($neutrals, $mode) {
+        --#{$name}: #{$value};
+    }
+    @each $hue, $modes in $hues {
+        $set: if(map-has-key($modes, $mode), map-get($modes, $mode), map-get($modes, light));
+        @each $part, $value in $set {
+            --#{$hue}-#{$part}: #{$value};
+        }
+    }
+    // the browser's own controls ( scrollbars, date pickers ) only have light and dark; holly is a light theme
+    color-scheme: if($mode == dark, dark, light);
+}
+
+:root {
+    @include theme(light);
+
+    --display: "Gabarito", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+    // one spacing scale: use these for every gap, never a loose number
+    --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2rem; --s7: 3rem;
+    --measure: 68rem;
+    --body: "Figtree", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+    @include theme(dark);
+}
+
+// Widths where the layout changes
+$bp-wide: 1180px;
+$bp-narrow: 900px;
+$bp-phone: 640px;
+
+@mixin below($width) {
+    @media (max-width: $width) {
+        @content;
+    }
+}
+
+// A sideways scroller shows a soft shadow on whichever edge has more to scroll to ( pure CSS, $bg is what the scroller sits on )
+@mixin scroll-hint($bg: var(--surface)) {
+    background:
+        linear-gradient(to right, $bg 30%, transparent) left center / 2rem 100% no-repeat local,
+        linear-gradient(to left, $bg 30%, transparent) right center / 2rem 100% no-repeat local,
+        radial-gradient(farthest-side at 0 50%, rgba(59, 42, 50, .22), transparent) left center / .5rem 100% no-repeat scroll,
+        radial-gradient(farthest-side at 100% 50%, rgba(59, 42, 50, .22), transparent) right center / .5rem 100% no-repeat scroll;
+}
+
+// The radius scale: small controls, panels, then the big feature cards
+$r-sm: 0.625rem;
+$r-md: 0.875rem;
+// Sizes are rem. The root font size is the one dial for the whole UI: 90% is 10% smaller than the browser default ( and still follows a user's own font size setting ).
+$ui-scale: 100%;
+
+// inputs, selects and the buttons beside them in a toolbar share one height so they sit on one line
+$control-h: 2.625rem;
+$r-lg: 1.25rem;
+$r-xl: 1.75rem;

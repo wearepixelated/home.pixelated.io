@@ -1,0 +1,22 @@
+# Not for the server: source, tooling, secrets, notes
+dev/
+.git
+.gitignore
+.claude
+.env
+.env.example
+node_modules
+package.json
+yarn.lock
+yarn-error.log
+composer.json
+composer.lock
+README.md
+LICENSE
+
+# Remote server owns these, --delete must never touch them
+storage/
+logs
+sessions
+tmp/
+public/assets/media/images/

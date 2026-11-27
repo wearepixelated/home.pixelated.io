@@ -1,0 +1,76 @@
+// Narrow screens. Three steps: the side column drops under the page ( $bp-narrow ), the tabs drop to the bottom
+// and boards stack ( $bp-phone ). Touch screens get taller targets. All gaps still come from --s1 ... --s7.
+
+@include below($bp-narrow) {
+    .layout-2 { grid-template-columns: 1fr; }
+    .topbar-in { gap: var(--s4); }
+}
+
+@include below($bp-phone) {
+    // backdrop-filter makes the top bar the containing block of anything fixed inside it, which would pin the tab bar
+    // to the top bar instead of the screen. A solid bar needs no blur anyway.
+    .topbar { background: var(--paper); backdrop-filter: none; }
+    .topbar-in { padding: var(--s2) var(--s4); gap: var(--s3); }
+    .who-name { display: none; }
+
+    // the tabs become the bar along the bottom of the screen, where a thumb reaches
+    .tabs {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 50;
+        justify-content: space-around;
+        gap: 0;
+        padding: var(--s1) var(--s2) calc(var(--s1) + env(safe-area-inset-bottom));
+        background: var(--board);
+        border-top: 1px solid var(--line-strong);
+    }
+    .tab {
+        flex: 1;
+        justify-content: center;
+        min-height: 3.25rem;
+        padding: var(--s2) var(--s1);
+        border-radius: 0.75rem;
+        font-size: 0.8125rem;
+    }
+    .more { flex: 1; }
+    .more > summary { width: 100%; }
+    .more-sheet {
+        position: fixed;
+        right: var(--s3);
+        bottom: calc(4.5rem + env(safe-area-inset-bottom));
+        left: var(--s3);
+        top: auto;
+    }
+
+    #main { padding: var(--s5) var(--s4) calc(var(--s7) + 4rem); }
+    .foot { padding-bottom: calc(var(--s7) + 3rem); }
+    #flash-banner { top: 4rem; }
+
+    .panel, .form-card, .side-card { padding: var(--s4); }
+    .board { padding: var(--s3) var(--s4); }
+    .roll-bar { padding: var(--s4); }
+    .roll-bar .inline-form { width: 100%; }
+    .roll-bar .inline-form .input { flex: 1 1 8rem; }
+
+    // the planner board: each day a block, the date on top, lunch and dinner one under the other
+    .plan-day { grid-template-columns: 1fr; }
+    .plan-date { display: flex; align-items: baseline; gap: var(--s3); padding: var(--s3) var(--s4) 0; }
+    .plan-slot { padding: var(--s3) var(--s4); border-top: 1.5px dashed var(--line); border-left: 0; }
+    .plan-date + .plan-slot { border-top: 0; }
+    .meal-row { grid-template-columns: 1fr; gap: var(--s2); }
+
+    .ing-row { grid-template-columns: minmax(0, 1fr) 4.5rem 5.5rem; }
+    .field-row { grid-template-columns: 1fr 1fr; }
+    .page-head .page-actions { width: 100%; }
+    .page-head .page-actions .btn { flex: 1 1 auto; }
+    .shop-item { grid-template-columns: auto minmax(0, 1fr) auto; }
+    .shop-remove { grid-column: 2 / -1; justify-self: start; }
+    .filters .input, .filters select { flex: 1 1 8rem; }
+}
+
+@media (pointer: coarse) {
+    .btn.small { min-height: 2.75rem; }
+    .heart { width: 2.75rem; height: 2.75rem; }
+}

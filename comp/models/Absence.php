@@ -1,0 +1,114 @@
+<?php
+
+/*------------------------------------------------------------------------------
+
+ * @Author:  Scott Alexander
+ * @Email:   scott@pixelated.io
+ * @Date:    2026-11-27 19:30:00
+ * @File:    /srv/http/pixelated/home.pixelated.io/comp/models/Absence.php
+ * @Project: home.pixelated.io
+
+------------------------------------------------------------------------------*/
+
+namespace homeadmin\models;
+
+use homeadmin\core\db\DbModel;
+
+/**
+ * Someone not eating for a while: a fast, a trip. A date range and the meals missed.
+ */
+class Absence extends DbModel
+{
+    public const SLOTS = ['both' => 'Lunch and dinner', 'lunch' => 'Lunch only', 'dinner' => 'Dinner only'];
+
+    public int $id = 0;
+    public int $person_id = 0;
+    public string $start_date = '';
+    public string $end_date = '';
+    public string $slot = 'both';
+    public string $note = '';
+
+    public static function tableName(): string
+    {
+        return 'absences';
+    }
+
+    public function attributes(): array
+    {
+        return ['person_id', 'start_date', 'end_date', 'slot', 'note'];
+    }
+
+    public function assigners(): array
+    {
+        return ['id'];
+    }
+
+    public function labels(): array
+    {
+        return ['person_id' => 'Who', 'start_date' => 'From', 'end_date' => 'To', 'slot' => 'Meals', 'note' => 'Note'];
+    }
+
+    public function rules()
+    {
+        return [
+            'person_id' => [self::RULE_REQUIRED],
+            'start_date' => [self::RULE_REQUIRED],
+            'end_date' => [self::RULE_REQUIRED],
+            'note' => [[self::RULE_MAX, 'max' => 120]],
+        ];
+    }
+
+    /**
+     * Valid dates, end not before start, a known slot
+     */
+    public function check(): bool
+    {
+        $valid = fn(string $d) => \DateTime::createFromFormat('Y-m-d', $d) !== false && \DateTime::createFromFormat('Y-m-d', $d)->format('Y-m-d') === $d;
+        if (!$valid($this->start_date) || !$valid($this->end_date)) {
+            $this->addError('start_date', 'Use real dates');
+        } elseif ($this->end_date < $this->start_date) {
+            $this->addError('end_date', 'The end cannot be before the start');
+        }
+        if (!isset(self::SLOTS[$this->slot])) {
+            $this->addError('slot', 'Pick which meals');
+        }
+        return empty($this->errors);
+    }
+
+    /**
+     * Absences that touch a date window, for people of this family. Used by the planner and the shopping list.
+     *
+     * @return     array  rows ( id, person_id, start_date, end_date, slot, note )
+     */
+    public static function overlapping(int $family_id, string $from, string $to): array
+    {
+        $statement = self::prepare("SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note
+                                    FROM absences
+                                    JOIN people ON people.id = absences.person_id
+                                    WHERE people.family_id = :family_id AND absences.end_date >= :from_date AND absences.start_date <= :to_date
+                                    ORDER BY absences.start_date ASC LIMIT 500");
+        $statement->bindValue(':family_id', $family_id);
+        $statement->bindValue(':from_date', $from);
+        $statement->bindValue(':to_date', $to);
+        $statement->execute();
+        return $statement->fetchAll(\PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * Ones that have not finished yet, soonest first, with the person's name and colour
+     *
+     * @return     array  rows
+     */
+    public static function upcoming(int $family_id): array
+    {
+        $statement = self::prepare("SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note,
+                                           people.name AS person_name, people.hue
+                                    FROM absences
+                                    JOIN people ON people.id = absences.person_id
+                                    WHERE people.family_id = :family_id AND absences.end_date >= CURDATE()
+                                    ORDER BY absences.start_date ASC LIMIT 100");
+        $statement->bindValue(':family_id', $family_id);
+        $statement->execute();
+        return $statement->fetchAll(\PDO::FETCH_ASSOC);
+    }
+}
