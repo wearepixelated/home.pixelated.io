@@ -86,14 +86,16 @@ class AbsencesController extends HomeController
         $ok = in_array((int) $person_id, array_map('intval', array_column(Person::forFamily($this->family()), 'id')), true)
             && preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) && strtotime($date) !== false && isset(MealPlan::SLOTS[$slot]);
         // from the planner: only a later day ( not today, not the past ), like the roll
-        $from_planner = $this->text('back', 8) === 'planner';
-        if ($ok && $from_planner && $date <= date('Y-m-d')) {
-            return $this->go('/planner?week=' . Plan::weekStart($date), null, 'Today and earlier days cannot be changed here. Use Away.');
+        $back = $this->text('back', 8);
+        $from_cards = in_array($back, ['planner', 'today'], true);
+        $return = $back === 'today' ? '/' : ($back === 'planner' ? '/planner?week=' . Plan::weekStart($date) . '#day-' . $date : '/absences?week=' . Plan::weekStart($date ?? ''));
+        if ($ok && $from_cards && $date <= date('Y-m-d')) {
+            return $this->go($return, null, 'Today and earlier days cannot be changed here. Use Away.');
         }
         if ($ok) {
             Absence::toggleMeal($this->family(), (int) $person_id, $date, $slot);
         }
-        return $this->go(($from_planner ? '/planner?week=' : '/absences?week=') . Plan::weekStart($date ?? '') . ($from_planner ? '#day-' . $date : ''));
+        return $this->go($return);
     }
 
     public function delete(): string

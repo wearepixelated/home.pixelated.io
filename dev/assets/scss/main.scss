@@ -1,6 +1,6 @@
 /*
 * The Home stylesheet. Standalone, no framework. Compiles to public/assets/css/main.css ( yarn build:css ).
-* Default look: Kitchen display. The other looks are themes, scoped by html[data-style="..."] in comp/themes/.
+* The look is Kitchen display, in two colour schemes ( dark and light, tokens at the top of comp/_base.scss ).
 */
 
 @import "comp/fonts";

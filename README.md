@@ -198,7 +198,7 @@ Everything here is built **SOLID and DRY from the first draft**, not tidied late
 
 - **One source of truth** for every fact ( slots, diets, hues, units, aisles, colours, spacing ). Where a copy is unavoidable ( a SQL enum, a PHP constant, a CSS class ), each copy names the others in a comment.
 - **One job per class.** Controllers read input and call models; models are one table's data access; `comp/models/planning/*` is pure logic with no database; views only present; `Ui` draws the repeated pieces.
-- **Extend by adding** ( a theme is a file, a diet is one entry, a unit is one line ), subclasses keep their parent's contract, small interfaces ( plain arrays into pure logic ), and the clock and randomness are passed in so logic is testable.
+- **Extend by adding** ( a colour scheme is a token block, a diet is one entry, a unit is one line ), subclasses keep their parent's contract, small interfaces ( plain arrays into pure logic ), and the clock and randomness are passed in so logic is testable.
 - **Check the content, not the status.** The app answers HTTP 200 even on an error page.
 
 ## File map

@@ -451,3 +451,7 @@ fieldset.needs legend { padding: 0; }
 // the die in the Roll button: sized so the hop and the squash ( up to ~40% of its height and 15% bigger ) stay inside the pill, and clear of its rounded left end
 .roll-btn { padding-left: var(--s5); }
 .roll-btn .die { --die: 1.6em; margin: 0 var(--s1) 0 0; }
+
+// ---- Today: "Coming up" ( the planner's day rows without the lock )
+.coming-up { margin: var(--s7) 0 var(--s4); font-size: var(--t-h2); }
+[data-region="coming-up"] .day { grid-template-columns: 136px 1fr 1fr; }   // the planner's label width, without its lock column

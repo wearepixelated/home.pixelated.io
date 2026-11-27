@@ -8,15 +8,19 @@
  * @Project: home.pixelated.io
 
  * Today: tonight's dinner and today's lunch, big, with who is eating. Read across a kitchen.
- * Needs: $today, $tomorrow, $people, $plan, $eating ( "date|slot" => [ person id => serving ] ), $away, $shop, $times ( MealTimes ), $now.
+ * Needs: $today, $tomorrow, $upcoming ( the dates shown under today ), $people, $plan, $needs, $person_needs, $ingredients, $eating ( "date|slot" => [ person id => serving ] ), $away, $shop, $times ( MealTimes ), $now.
 
 ------------------------------------------------------------------------------*/
 
+use homeadmin\core\Application;
 use homeadmin\core\Ui;
+use homeadmin\models\MealPlan;
 use homeadmin\models\Absence;
 use homeadmin\models\Recipe;
 
 $this->title = 'Today';
+$csrf = Ui::csrf();
+$back = 'today';   // where a tap on a person's picture on a meal card returns to ( shared/meal.card.view.php )
 
 $heading = date('l j F', strtotime($today));
 $eaters_at = fn(string $date, string $slot): array => $eating[$date . '|' . $slot] ?? [];
@@ -55,8 +59,6 @@ $hero = function (string $slot, bool $small) use ($plan, $today, $people, $eater
     </article>
 <?php };
 
-$tomorrow_lunch = $plan[$tomorrow . '|lunch']['recipe_name'] ?? null;
-$tomorrow_dinner = $plan[$tomorrow . '|dinner']['recipe_name'] ?? null;
 $next_away = null;
 foreach ($away as $absence) {
     if ($next_away === null || ($absence['start_date'] > $today && $next_away['start_date'] <= $today)) {
@@ -85,13 +87,6 @@ foreach ($away as $absence) {
         <span class="big"><?= (int) $shop['left']; ?></span>
         <span class="stack"><span class="t-title"><?= $shop['left'] === 1 ? 'thing' : 'things'; ?> left to get</span><span class="t-sub"><?= $shop['total'] ? 'Open the shopping list' : 'Build the list from the plan'; ?></span></span>
     </a>
-    <a class="tile" href="/planner?week=<?= $tomorrow; ?>#day-<?= $tomorrow; ?>">
-        <span class="stack">
-            <span class="t-title">Tomorrow, <?= date('D', strtotime($tomorrow)); ?></span>
-            <span class="t-sub"><?= Ui::e($tomorrow_lunch ? Recipe::title($tomorrow_lunch) : 'Lunch not planned'); ?></span>
-            <span class="t-sub"><?= Ui::e($tomorrow_dinner ? Recipe::title($tomorrow_dinner) : 'Dinner not planned'); ?></span>
-        </span>
-    </a>
     <a class="tile" href="/absences">
         <?php if ($next_away) { ?>
             <?= Ui::badge($next_away); ?>
@@ -103,4 +98,15 @@ foreach ($away as $absence) {
             <span class="stack"><span class="t-title">Everyone is home</span><span class="t-sub">Nobody is away</span></span>
         <?php } ?>
     </a>
+</div>
+
+<?php // tomorrow and the days after it, the same cards as the planner ( tap a meal to change it, a picture to take someone off it ) ?>
+<h2 class="sec coming-up">Coming up</h2>
+<div class="week" data-region="coming-up">
+    <?php foreach ($upcoming as $date) { ?>
+        <section class="day" id="day-<?= $date; ?>">
+            <div class="day-head"><span class="dow"><?= date('D', strtotime($date)); ?></span><span class="dom"><?= $date === $tomorrow ? 'Tomorrow' : date('j M', strtotime($date)); ?></span></div>
+            <?php foreach (MealPlan::SLOTS as $slot => $slot_label) { include Application::$ROOT_DIR . '/comp/views/shared/meal.card.view.php'; } ?>
+        </section>
+    <?php } ?>
 </div>
