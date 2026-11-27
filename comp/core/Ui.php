@@ -33,7 +33,10 @@ final class Ui
         'lockOpen' => '<rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>',
         'heart' => '<path d="M12 20.5s-8-4.9-8-11A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5c0 6.1-8 11-8 11z"/>',
         'close' => '<path d="M6 6l12 12M18 6L6 18"/>',
+        'chevronLeft' => '<path d="M14.5 5.5L8 12l6.5 6.5"/>',
+        'chevronRight' => '<path d="M9.5 5.5L16 12l-6.5 6.5"/>',
         'check' => '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+        'checkCircle' => '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16 9.5"/>',
         'plus' => '<path d="M12 5v14M5 12h14"/>',
         'theme' => '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
         'alert' => '<path d="M12 3.5l9.5 16.5h-19L12 3.5zM12 10v4.5M12 17.5v.01"/>',
@@ -61,6 +64,44 @@ final class Ui
     public static function icon(string $name, string $class = ''): string
     {
         return '<svg class="icon' . ($class !== '' ? ' ' . self::e($class) : '') . '" viewBox="0 0 24 24" aria-hidden="true">' . (self::ICONS[$name] ?? '') . '</svg>';
+    }
+
+    /**
+     * Previous and next arrows for a paged range ( a week ): two round links, the same everywhere they are used
+     *
+     * @param      string  $previous  where the previous one is
+     * @param      string  $next      where the next one is
+     * @param      string  $noun      what is being stepped through, for the screen reader ( "week" )
+     */
+    public static function stepper(string $previous, string $next, string $noun = 'week'): string
+    {
+        return '<span class="stepper">'
+            . '<a class="round step step-prev" href="' . self::e($previous) . '" aria-label="Previous ' . self::e($noun) . '" rel="prev">' . self::icon('chevronLeft') . '</a>'
+            . '<a class="round step step-next" href="' . self::e($next) . '" aria-label="Next ' . self::e($noun) . '" rel="next">' . self::icon('chevronRight') . '</a>'
+            . '</span>';
+    }
+
+    /** Which pips each face of the die has, by name ( top / middle / bottom, left / centre / right ) */
+    private const DIE_FACES = [
+        1 => ['c'],
+        2 => ['tl', 'br'],
+        3 => ['tl', 'c', 'br'],
+        4 => ['tl', 'tr', 'bl', 'br'],
+        5 => ['tl', 'tr', 'c', 'bl', 'br'],
+        6 => ['tl', 'tr', 'ml', 'mr', 'bl', 'br'],
+    ];
+
+    /**
+     * The rolling die: a cube of six pip faces. At rest it shows one face flat; 97_home.script.js tumbles it onto another when a
+     * roll button is pressed ( [data-die-roll] ). Ported from the Pathfinder die on jtcguitar.com ( pf-* classes there, die-* here ).
+     */
+    public static function die(int $face = 1): string
+    {
+        $faces = '';
+        foreach (self::DIE_FACES as $n => $pips) {
+            $faces .= '<span class="die-face die-face-' . $n . '">' . implode('', array_map(fn($p) => '<span class="die-pip die-pip-' . $p . '"></span>', $pips)) . '</span>';
+        }
+        return '<span class="die" aria-hidden="true"><span class="die-tilt"><span class="die-cube" data-face="' . $face . '">' . $faces . '</span></span></span>';
     }
 
     /**

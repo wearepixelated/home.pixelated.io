@@ -152,6 +152,7 @@ class RecipesController extends HomeController
         $recipe->tip = $this->text('tip', 240) ?: null;
         $recipe->source = $this->text('source', 200) ?: null;
         $recipe->diet = isset(Recipe::DIETS[$this->text('diet', 20)]) ? $this->text('diet', 20) : 'vegan';
+        $recipe->animal = isset(Diet::ANIMAL[$this->text('animal', 12)]) ? $this->text('animal', 12) : 'vegan';
         $recipe->favourite = (int) isset($_POST['favourite']);
         $recipe->active = (int) isset($_POST['active']);
 

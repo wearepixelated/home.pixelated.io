@@ -48,6 +48,7 @@ class ShoppingController extends HomeController
             'shop' => $shop,
             'last' => $last,
             'meals' => $meals,
+            'stale' => $shop->isStale(),
             'items' => ShoppingItem::forShop($this->family(), (int) $shop->id),
             'weeks' => self::WEEKS,
             'aisles' => Ingredient::AISLES,
@@ -76,8 +77,8 @@ class ShoppingController extends HomeController
         }
 
         $shop = Shop::current($this->family());
-        [$count, $meals] = Plan::buildShopping($this->family(), (int) $shop->id, $from, $to, Family::current()->mealTimes(), new \DateTimeImmutable('now'));
-        $shop->setRange($from, $to);
+        [$count, $meals, $signature] = Plan::buildShopping($this->family(), (int) $shop->id, $from, $to, Family::current()->mealTimes(), new \DateTimeImmutable('now'));
+        $shop->setRange($from, $to, $signature);
 
         $where = $shop->rangeLabel();
         return $this->go('/shopping', $count
@@ -93,8 +94,11 @@ class ShoppingController extends HomeController
         $this->guard();
         $shop = Shop::current($this->family());
         $label = $shop->rangeLabel();
+        // what was bought for is locked, so a roll cannot change meals that already have food in the house
+        $locked = ($shop->date_from && $shop->date_to) ? MealPlan::lockRange($this->family(), $shop->date_from, $shop->date_to) : 0;
         $carried = $shop->finish();
-        return $this->go('/shopping', 'Shop finished' . ($label ? " ($label)" : '') . '. ' . ($carried ? "$carried " . ($carried === 1 ? 'thing' : 'things') . ' you did not get carried over to the next one.' : 'Nothing left over.'));
+        return $this->go('/shopping', 'Shop finished' . ($label ? " ($label)" : '') . '. ' . ($carried ? "$carried " . ($carried === 1 ? 'thing' : 'things') . ' you did not get carried over to the next one.' : 'Nothing left over.')
+            . ($locked ? " Locked the $locked planned " . ($locked === 1 ? 'meal' : 'meals') . ' you bought for, so a roll leaves them alone. Unlock a day on the planner to change it.' : ''));
     }
 
     public function add(): string

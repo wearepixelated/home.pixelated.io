@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * The shopping list: big tap targets, by aisle, what is left first and what is in the trolley below.
- * Needs: $shop ( the open Shop ), $last ( the last finished one, or null ), $meals, $items, $weeks, $aisles.
+ * Needs: $shop ( the open Shop ), $last ( the last finished one, or null ), $meals, $stale ( the plan has changed since the list was built ), $items, $weeks, $aisles.
 
 ------------------------------------------------------------------------------*/
 
@@ -85,7 +85,15 @@ $all_done = $items && !$to_get;
         <?php } ?>
     </div>
 </div>
-<?php if ($items) { ?><p class="hint finish-hint">Finish this shop when you are back: what you ticked is done, and anything you did not get carries over to the next one.</p><?php } ?>
+<?php // one fixed-height row: the plan changed since the list was built, else the note about finishing. It is always there so nothing below it moves ?>
+<div class="shop-note<?= $stale ? ' is-stale' : ''; ?>">
+    <?php if ($stale) { ?>
+        <p><?= Ui::icon('alert'); ?>The plan has changed since this list was built. Rebuild it to match.</p>
+        <form method="post" action="/shopping/build"><?= $csrf; ?><input type="hidden" name="from" value="<?= Ui::e($shop->date_from); ?>"><input type="hidden" name="to" value="<?= Ui::e($shop->date_to); ?>"><button class="btn btn-primary" type="submit">Rebuild the list</button></form>
+    <?php } elseif ($items) { ?>
+        <p class="hint finish-hint">Finish this shop when you are back: what you ticked is done, and anything you did not get carries over to the next one. The meals you bought for are locked.</p>
+    <?php } ?>
+</div>
 
 <?php if ($items) { ?><div class="progress" role="progressbar" aria-valuenow="<?= $percent; ?>" aria-valuemin="0" aria-valuemax="100" aria-label="In the trolley"><i style="width:<?= $percent; ?>%"></i></div><?php } ?>
 

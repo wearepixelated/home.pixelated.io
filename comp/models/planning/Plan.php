@@ -175,10 +175,33 @@ final class Plan
     }
 
     /**
+     * A fingerprint of what a shopping list for a range depends on: each planned meal's recipe and how many portions are eaten.
+     * Equal fingerprints mean the list still matches the plan.
+     *
+     * @param      array  $view  the result of view() for the range
+     */
+    public static function signatureOf(array $view): string
+    {
+        $parts = [];
+        foreach ($view['plan'] as $key => $row) {
+            if (!empty($row['recipe_id'])) {
+                $parts[] = $key . '=' . (int) $row['recipe_id'] . '*' . array_sum($view['eating'][$key] ?? []);
+            }
+        }
+        sort($parts);
+        return md5(implode(';', $parts));
+    }
+
+    public static function signature(int $family_id, string $from, string $to): string
+    {
+        return self::signatureOf(self::view($family_id, $from, $to));
+    }
+
+    /**
      * Build a shop's list for a range from the plan, scaled by who is eating each meal. A meal that has already been eaten
      * ( an earlier day, or today once its time has come ) adds nothing.
      *
-     * @return     array  [ things on the list from the plan, meals counted ]
+     * @return     array  [ things on the list from the plan, meals counted, the plan's signature ]
      */
     public static function buildShopping(int $family_id, int $shop_id, string $from, string $to, MealTimes $times, \DateTimeInterface $now): array
     {
@@ -195,6 +218,6 @@ final class Plan
         $rows = Shopping::build($meals, Recipe::linesFor(array_column($meals, 'recipe_id')));
         ShoppingItem::replacePlanRows($family_id, $shop_id, $rows);
 
-        return [count($rows), count($meals)];
+        return [count($rows), count($meals), self::signatureOf($view)];
     }
 }

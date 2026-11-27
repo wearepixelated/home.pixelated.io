@@ -131,6 +131,21 @@ class MealPlan extends DbModel
     }
 
     /**
+     * Lock every planned meal in a range ( what a finished shop has bought for ), so a roll leaves them alone
+     *
+     * @return     int  meals locked
+     */
+    public static function lockRange(int $family_id, string $from, string $to): int
+    {
+        $statement = self::prepare("UPDATE meal_plan SET locked = 1 WHERE family_id = :family_id AND plan_date BETWEEN :from_date AND :to_date AND recipe_id IS NOT NULL AND locked = 0");
+        $statement->bindValue(':family_id', $family_id);
+        $statement->bindValue(':from_date', $from);
+        $statement->bindValue(':to_date', $to);
+        $statement->execute();
+        return $statement->rowCount();
+    }
+
+    /**
      * Recipes already in the plan in a window, so the roll can keep its gap across the edges of the range
      *
      * @return     array  rows ( date, recipe_id )

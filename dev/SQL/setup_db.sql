@@ -203,6 +203,8 @@ CREATE TABLE IF NOT EXISTS shops (
     date_from   DATE NULL,
     date_to     DATE NULL,
     status      ENUM('open','done') NOT NULL DEFAULT 'open',
+    -- a fingerprint of the planned meals ( and who eats them ) in date_from..date_to when the list was built: when it differs, the list is out of date
+    plan_hash   CHAR(32) NULL,
     created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     completed   DATETIME NULL,
     PRIMARY KEY (id),
@@ -271,6 +273,7 @@ ALTER TABLE shopping_items ADD COLUMN IF NOT EXISTS have TINYINT(1) NOT NULL DEF
 -- every family has an open shop, and every item belongs to one ( safe to re-run )
 INSERT INTO shops (family_id) SELECT f.id FROM families f WHERE NOT EXISTS (SELECT 1 FROM shops s WHERE s.family_id = f.id AND s.status = 'open');
 UPDATE shopping_items si SET si.shop_id = (SELECT s.id FROM shops s WHERE s.family_id = si.family_id AND s.status = 'open' LIMIT 1) WHERE si.shop_id IS NULL;
+ALTER TABLE shops ADD COLUMN IF NOT EXISTS plan_hash CHAR(32) NULL AFTER status;
 ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS whole TINYINT(1) NOT NULL DEFAULT 0 AFTER staple;
 -- a person's picture: a file name in public/assets/media/images/people/ ( see PersonPhoto )
 ALTER TABLE people ADD COLUMN IF NOT EXISTS photo VARCHAR(80) NULL AFTER hue;
@@ -293,5 +296,5 @@ VALUES (2, 1, 'Holly', 'Partridge', 'holly@hollyp.co.uk', '$2y$12$hA96GppDV5.ziD
 -- What each person eats applies to a NEW database only ( INSERT IGNORE never changes a row that is there ): edit people on the People page.
 INSERT IGNORE INTO people (id, family_id, user_id, name, kind, serving, hue, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap) VALUES
     (1, 1, 1,    'Scott',  'adult', 1.00, 'teal', 'vegan',       0, 0, 0, 0),
-    (2, 1, 2,    'Holly',  'adult', 1.00, 'rose', 'vegan',       1, 1, 0, 0),
+    (2, 1, 2,    'Holly',  'adult', 1.00, 'rose', 'vegan',       1, 1, 1, 1),   -- gluten free, no garlic, no alliums, low FODMAP
     (3, 1, NULL, 'Bonnie', 'child', 0.50, 'sun',  'pescatarian', 0, 0, 0, 0);

@@ -143,8 +143,6 @@ fieldset.needs legend { padding: 0; }
 .diet-bar .chips .chip { min-height: 48px; padding: 0 var(--s4); }
 .roll-btn small { font: 500 var(--t-small)/1.1 var(--body); opacity: .8; }
 // a planned meal that does not meet the week's diet
-.m-warn { display: inline-flex; align-items: center; gap: var(--s1); color: var(--rose); font: 600 var(--t-small)/1.2 var(--body); }
-.m-warn .icon { width: 18px; height: 18px; }
 
 // ---- the planner controls: two fixed rows. Nothing in them changes size when the diet changes, so the week never moves.
 // Row 1: "This week is" + the four diet chips + a fixed-width slot ( the household pill, or the way back ).
@@ -157,7 +155,7 @@ fieldset.needs legend { padding: 0; }
 .week-actions .roll-form { flex: none; display: flex; align-items: center; gap: var(--s2); }
 .week-actions > form:last-child { margin-left: auto; }
 .roll-btn { width: 21rem; justify-content: flex-start; min-height: 72px; }
-.roll-btn > span { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.roll-btn > span:not(.die) { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
 .roll-btn small { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 900px) { .diet-bar { grid-template-columns: 1fr; } .diet-bar .diet-source { justify-content: flex-start; } .week-actions > form:last-child { margin-left: 0; } }
 
@@ -290,14 +288,10 @@ fieldset.needs legend { padding: 0; }
 
 // ---- Planner: nothing moves. A meal card has fixed rows ( label with the warning beside it, a name with room for two lines, the pips )
 // so a warning, a long name or a missing picture never changes a card's height or pushes the next one down.
-.meal { height: 168px; min-height: 168px; align-items: center; }
+.meal { height: 148px; min-height: 148px; align-items: center; position: relative; }
 .meal .m-text { flex: 1; height: 100%; justify-content: center; gap: var(--s2); }
-.meal .m-label { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); height: 22px; min-width: 0; }
+.meal .m-label { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); height: 26px; min-width: 0; }
 .meal .m-when { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-.meal .m-warn-row { display: flex; align-items: center; height: 20px; min-width: 0; }
-.meal .m-warn { display: block; max-width: 100%; padding-bottom: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.meal .m-warn::after { bottom: 1px; }
-.meal .m-warn .icon { flex: none; vertical-align: -3px; margin-right: var(--s1); }
 .meal .m-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; height: calc(2 * 1.15em); }
 .meal .pips { display: flex; align-items: center; gap: var(--s1); height: 30px; }
 // the one-line hint sits in the controls row ( which has a fixed height ), between Roll and Shop
@@ -316,10 +310,7 @@ fieldset.needs legend { padding: 0; }
 // air under the last day, before the footer
 .week { margin-bottom: var(--s7); }
 
-// an orange heads-up ( someone away for this meal could not eat it ) beside the red warning ( someone eating it could not )
-.meal .m-warn-row { gap: var(--s3); }
-.meal .m-warn.m-note { color: var(--orange); flex: 0 1 auto; }
-.meal .m-warn:not(.m-note) { flex: 0 1 auto; }
+// a green note ( someone away for this meal could not eat it: nothing to fix ) beside the red warning ( someone eating it could not )
 
 // ---- Profile
 .profile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: var(--s5); align-items: start; margin-top: var(--s5); max-width: 1100px; }
@@ -334,3 +325,129 @@ fieldset.needs legend { padding: 0; }
 .matrix .pip, .matrix .pip.has-photo { width: 30px; height: 30px; }
 .matrix .cell { gap: var(--s1); padding: var(--s1) 0; }
 .matrix > .badge { justify-self: center; }
+
+// ---- Planner meal card ( see planner.view.php ): the whole card opens the picker through the name's stretched link; the flag and the pips sit above it
+.meal .m-name { color: inherit; text-decoration: none; }
+.meal .m-name::after { content: ""; position: absolute; inset: 0; border-radius: var(--r); }
+.meal:has(.m-name:focus-visible) { outline: 3px solid var(--focus, var(--primary)); outline-offset: 2px; }
+.meal .m-flag, .meal .pips { position: relative; z-index: 1; }
+.meal .m-issues { display: flex; align-items: center; height: 20px; min-width: 0; }
+.meal .m-flag:focus-visible { outline: 3px solid var(--focus, var(--primary)); outline-offset: 2px; }
+.meal .m-flag-pop {
+  display: none; position: absolute; z-index: 40; top: calc(100% + var(--s2)); right: 0; width: max-content; max-width: min(320px, 80vw);
+  flex-direction: column; gap: var(--s2); padding: var(--s3) var(--s4); border-radius: var(--r-sm); background: var(--text); color: var(--bg);
+  font: 500 var(--t-small)/1.4 var(--body); text-align: left; box-shadow: 0 8px 24px rgba(0, 0, 0, .4);
+}
+.meal .m-flag:hover .m-flag-pop, .meal .m-flag:focus .m-flag-pop { display: flex; }
+// a person's picture on a meal is a button where eating can be changed ( a later day ): a 32px target around the 26px dot
+.meal .pips { display: flex; align-items: center; gap: var(--s1); height: 32px; margin: 0; }
+.meal .pips .pip, .meal .pips .pip.has-photo { width: 26px; height: 26px; }
+.meal .pips .pip-btn { width: 32px; height: 32px; margin: 0 -3px; }
+.meal .pips .pip-btn:hover .pip { transform: scale(1.18); }
+
+// ---- "the plan changed since the list was built": one fixed-height row on Shopping, and the planner's hint row ( both always occupy their space )
+.shop-note { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); min-height: 56px; margin: 0 0 var(--s4); }
+.shop-note p { margin: 0; display: flex; align-items: center; gap: var(--s2); }
+.shop-note.is-stale { padding: var(--s2) var(--s4); border-radius: var(--r); background: var(--surface); color: var(--orange); }
+.shop-note.is-stale .icon { flex: none; width: 22px; height: 22px; }
+.week-hint .stale { display: inline-flex; align-items: center; gap: var(--s2); color: var(--orange); }
+.week-hint .stale .icon { width: 18px; height: 18px; }
+.week-hint .stale a { color: inherit; font-weight: 700; }
+
+// the issues line: the triangle and a few words ( "Holly can't: gluten, alliums" ), one line, ellipsis if it is too long; the hover has all of it
+.meal .m-flag { display: flex; align-items: center; gap: var(--s1); max-width: 100%; min-width: 0; height: 20px; color: var(--green); cursor: help; font: 600 var(--t-small)/1 var(--body); }
+.meal .m-flag.is-red { color: var(--rose); }
+.meal .m-flag .icon { flex: none; width: 16px; height: 16px; }
+.meal .m-flag-text { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.meal .m-flag-pop { top: calc(100% + var(--s1)); left: 0; right: auto; }
+
+// "+N": more issues than fit on the line ( the hover has them all )
+.meal .m-more { flex: none; display: inline-grid; place-items: center; min-width: 26px; height: 18px; padding: 0 var(--s1); border-radius: 9px; background: var(--raised); color: inherit; font: 700 var(--t-small)/1 var(--body); }
+
+// the issues hover sits above everything on the card ( the pips share its z-index and come later in the page, so they covered it )
+.meal .m-flag:hover, .meal .m-flag:focus { z-index: 6; }
+
+// ---- Recipe form
+.recipe-form { display: flex; flex-direction: column; gap: var(--s5); max-width: 960px; margin-top: var(--s5); }
+.recipe-form .person-card { border-top-color: var(--line); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
+.switches { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s6); }
+.ing-head, .ing-line { display: grid; grid-template-columns: minmax(0, 1fr) 120px 150px 52px; gap: var(--s3); align-items: center; }
+.ing-head { padding: 0 var(--s1); color: var(--muted); font: 600 var(--t-small)/1 var(--display); }
+.ing-lines { display: flex; flex-direction: column; gap: var(--s2); }
+.ing-line .field { min-height: 52px; font-size: var(--t-body); }
+.ing-clear { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 2px solid transparent; background: transparent; color: var(--muted); cursor: pointer; }
+.ing-clear:hover, .ing-clear:focus-visible { border-color: var(--line); color: var(--text); }
+.ing-clear .icon { width: 20px; height: 20px; }
+.recipe-form textarea.field { min-height: 280px; line-height: 1.5; }
+.recipe-actions { display: flex; gap: var(--s3); padding-bottom: var(--s6); }
+.danger-zone { max-width: 960px; margin-bottom: var(--s7); }
+.btn-danger { border-color: var(--rose); color: var(--rose); }
+.btn-danger:hover, .btn-danger:focus-visible { background: var(--rose); color: var(--rose-ink); }
+@media (max-width: 800px) { .grid-3 { grid-template-columns: 1fr; } .ing-head { display: none; } .ing-line { grid-template-columns: 1fr 1fr; } .ing-line input:first-of-type { grid-column: 1 / -1; } }
+
+// ---- The rolling die ( Ui::die(), tumbled by 97_home.script.js on a [data-die-roll] button ). Ported from the Pathfinder die on jtcguitar.com.
+// A cube of six pip faces. At rest only the face showing is drawn, so it is a flat, crisp die; rolling draws the whole cube, tilts it, and the
+// script turns it through full turns onto the face it lands on, while the die hops in the air.
+// sized in em, so it scales with whatever it sits in ( a button, a heading ): set font-size on the element, or --die on the die
+.die { --die: 2em; display: block; flex: none; width: var(--die); height: var(--die); perspective: calc(var(--die) * 11); }
+.die-tilt, .die-cube { display: block; position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
+.die-tilt { transition: transform .3s ease-out; }
+.die-cube { transition: transform 1s cubic-bezier(.34, 1.4, .5, 1); will-change: transform; }
+// resting orientation: the cube is pushed back half its depth so the face showing sits exactly at the page plane ( crisp, like a button )
+.die-cube[data-face="1"] { transform: translateZ(calc(var(--die) / -2)) rotateX(0deg) rotateY(0deg); }
+.die-cube[data-face="2"] { transform: translateZ(calc(var(--die) / -2)) rotateX(0deg) rotateY(-90deg); }
+.die-cube[data-face="3"] { transform: translateZ(calc(var(--die) / -2)) rotateX(-90deg) rotateY(0deg); }
+.die-cube[data-face="4"] { transform: translateZ(calc(var(--die) / -2)) rotateX(90deg) rotateY(0deg); }
+.die-cube[data-face="5"] { transform: translateZ(calc(var(--die) / -2)) rotateX(0deg) rotateY(90deg); }
+.die-cube[data-face="6"] { transform: translateZ(calc(var(--die) / -2)) rotateX(0deg) rotateY(180deg); }
+// each face sits half a die out from the centre, laid out like a real die: 1 opposite 6, 2 opposite 5, 3 opposite 4
+.die-face { position: absolute; inset: 0; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: calc(var(--die) * .18); border: calc(var(--die) * .07) solid currentColor; border-radius: calc(var(--die) * .24); backface-visibility: hidden; }
+.die-face-1 { transform: rotateY(0deg) translateZ(calc(var(--die) / 2)); }
+.die-face-2 { transform: rotateY(90deg) translateZ(calc(var(--die) / 2)); }
+.die-face-3 { transform: rotateX(90deg) translateZ(calc(var(--die) / 2)); }
+.die-face-4 { transform: rotateX(-90deg) translateZ(calc(var(--die) / 2)); }
+.die-face-5 { transform: rotateY(-90deg) translateZ(calc(var(--die) / 2)); }
+.die-face-6 { transform: rotateY(180deg) translateZ(calc(var(--die) / 2)); }
+// at rest, hide every face but the one showing ( the others are exactly edge-on, which browsers draw as stray hairlines )
+.die-cube[data-face="1"] .die-face:not(.die-face-1), .die-cube[data-face="2"] .die-face:not(.die-face-2), .die-cube[data-face="3"] .die-face:not(.die-face-3),
+.die-cube[data-face="4"] .die-face:not(.die-face-4), .die-cube[data-face="5"] .die-face:not(.die-face-5), .die-cube[data-face="6"] .die-face:not(.die-face-6) { visibility: hidden; }
+.die-pip { align-self: center; justify-self: center; width: calc(var(--die) * .17); height: calc(var(--die) * .17); border-radius: 50%; background: currentColor; }
+.die-pip-tl { grid-area: 1 / 1; } .die-pip-tr { grid-area: 1 / 3; } .die-pip-ml { grid-area: 2 / 1; } .die-pip-c { grid-area: 2 / 2; }
+.die-pip-mr { grid-area: 2 / 3; } .die-pip-bl { grid-area: 3 / 1; } .die-pip-br { grid-area: 3 / 3; }
+// rolling: the whole die hops, the cube is tilted and every face is drawn
+.is-rolling .die { animation: die-hop 1s ease-out 1; }
+.is-rolling .die-tilt { transform: rotateX(-16deg) rotateY(22deg); }
+// ( specificity matters here: the at-rest rule above ( one face drawn ) has four classes, so this has five or the cube tumbles as a single flat face )
+.is-rolling .die-cube[data-face] .die-face.die-face { visibility: visible; }
+// landing has to end exactly where it rests or the new die snaps into place: ease the tilt away ( settling ), then hide the edge-on faces ( landed )
+.is-rolling.is-settling .die-tilt { transform: none; }
+.is-rolling.is-landed .die-cube[data-face="1"] .die-face:not(.die-face-1), .is-rolling.is-landed .die-cube[data-face="2"] .die-face:not(.die-face-2),
+.is-rolling.is-landed .die-cube[data-face="3"] .die-face:not(.die-face-3), .is-rolling.is-landed .die-cube[data-face="4"] .die-face:not(.die-face-4),
+.is-rolling.is-landed .die-cube[data-face="5"] .die-face:not(.die-face-5), .is-rolling.is-landed .die-cube[data-face="6"] .die-face:not(.die-face-6) { visibility: hidden; }
+[data-die-roll]:disabled { opacity: 1; }   // the motion is the feedback, so the button does not fade while it rolls
+@keyframes die-hop {
+  0% { transform: translateY(0) scale(1); }
+  30% { transform: translateY(-40%) scale(1.15); }
+  65% { transform: translateY(0) scale(1.12, .86); }
+  80% { transform: translateY(-9%) scale(.98, 1.03); }
+  100% { transform: translateY(0) scale(1); }
+}
+@media (prefers-reduced-motion: reduce) { .die-cube { transition: none; } .is-rolling .die { animation: none; } }
+
+// ---- Stepper ( Ui::stepper() ): previous / next round arrows. A drawn chevron ( not a text caret, which sits off the centre line ), level with the
+// title, filling on hover while the arrow leans the way it will go, and a small press.
+.stepper { display: inline-flex; align-items: center; gap: var(--s3); }
+.page-head .actions { align-items: center; }
+.round.step { position: relative; width: 52px; height: 52px; padding: 0; color: var(--text); cursor: pointer; text-decoration: none; transition: background-color .15s ease, border-color .15s ease, transform .1s ease; }
+.round.step .icon { width: 26px; height: 26px; stroke-width: 2.4; transition: transform .18s ease; }
+.round.step:hover, .round.step:focus-visible { background: var(--primary); border-color: var(--primary); color: var(--primary-ink); }
+.round.step-prev:hover .icon, .round.step-prev:focus-visible .icon { transform: translateX(-3px); }
+.round.step-next:hover .icon, .round.step-next:focus-visible .icon { transform: translateX(3px); }
+.round.step:active { transform: scale(.93); }
+.round.step:focus-visible { outline: 3px solid var(--focus, var(--primary)); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .round.step, .round.step .icon { transition: none; } }
+
+// the die in the Roll button: sized so the hop and the squash ( up to ~40% of its height and 15% bigger ) stay inside the pill, and clear of its rounded left end
+.roll-btn { padding-left: var(--s5); }
+.roll-btn .die { --die: 1.6em; margin: 0 var(--s1) 0 0; }

@@ -20,6 +20,7 @@ use homeadmin\models\PlanWeek;
 use homeadmin\models\MealPlan;
 use homeadmin\models\planning\Plan;
 use homeadmin\models\Recipe;
+use homeadmin\models\Shop;
 
 /**
  * The meal plan: a week at a time, two meals a day. Roll fills the empty slots, you can set or clear any slot,
@@ -51,8 +52,18 @@ class PlannerController extends HomeController
             'now' => new \DateTimeImmutable('now'),
             'first_rollable' => Plan::firstRollableDate(),
             'extras' => $extras,
+            'shop_stale' => $this->shopStale($from, $to),
             'week_need' => $week_need,
         ]);
+    }
+
+    /**
+     * Is the open shop's list for days in this week out of date ( the plan changed after it was built )
+     */
+    private function shopStale(string $from, string $to): bool
+    {
+        $shop = Shop::current($this->family());
+        return $shop->date_from && $shop->date_to && $shop->date_from <= $to && $shop->date_to >= $from && $shop->isStale();
     }
 
     public function roll(): string

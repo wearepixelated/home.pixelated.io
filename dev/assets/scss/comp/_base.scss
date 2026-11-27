@@ -25,7 +25,8 @@
 
   --bg: #1d1815; --surface: #2a231e; --raised: #382f28; --line: #54483d;
   --text: #f6eee2; --muted: #c4b7a6;
-  --orange: #ffa24d; /* a heads-up: something that does not suit someone who is not at this meal */
+  --orange: #ffa24d; /* a heads-up that needs a look ( the shopping list is out of date ) */
+  --green: #6fdc8c;  /* for the record, not a problem: a meal that would not suit someone who is away for it */
   --primary: var(--text); --primary-ink: var(--bg);
   --pip-edge: transparent;
   --plate-l: 24%;
@@ -35,6 +36,7 @@
   --bg: #ece4d8; --surface: #f9f4ec; --raised: #ffffff; --line: #cfc2b0;
   --text: #211a15; --muted: #5a4e43;
   --orange: #a84e00;
+  --green: #1d7a3b;
   --primary: #211a15; --primary-ink: #f9f4ec;
   --pip-edge: rgba(33, 26, 21, .45);
   --plate-l: 78%;

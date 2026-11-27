@@ -119,20 +119,44 @@ final class Diet
         return !self::unmet($need, $recipe);
     }
 
+    /** One word for each flag, for a line that has to fit a small card ( "gluten, garlic, FODMAP" ) */
+    public const SHORT = ['gluten_free' => 'gluten', 'garlic_free' => 'garlic', 'allium_free' => 'alliums', 'low_fodmap' => 'FODMAP'];
+
     /**
-     * What a recipe fails, as short phrases: empty when it suits. Used to flag a meal that was picked by hand.
+     * What a recipe fails, as phrases: empty when it suits. Used to flag a meal that was picked by hand.
      *
      * @return     string[]
      */
     public static function unmet(array $need, array $recipe): array
     {
+        return array_column(self::issues($need, $recipe), 'long');
+    }
+
+    /**
+     * The same, in one or two words each ( "gluten", "alliums", "aubergine" ), for a line on a card
+     *
+     * @return     string[]
+     */
+    public static function unmetShort(array $need, array $recipe): array
+    {
+        return array_column(self::issues($need, $recipe), 'short');
+    }
+
+    /**
+     * What a recipe fails, each as a long and a short wording ( the one rule behind unmet() and unmetShort() )
+     *
+     * @return     array  [ [ 'long' => ..., 'short' => ... ], ... ]
+     */
+    private static function issues(array $need, array $recipe): array
+    {
         $out = [];
         if (!in_array($recipe['animal'] ?? 'vegan', self::ACCEPTS[$need['eats']] ?? [], true)) {
-            $out[] = 'Not ' . strtolower(self::LEVELS[$need['eats']]);
+            $level = strtolower(self::LEVELS[$need['eats']]);
+            $out[] = ['long' => 'Not ' . $level, 'short' => 'not ' . $level];
         }
         foreach (array_keys(self::FLAGS) as $flag) {
             if (!empty($need[$flag]) && empty($recipe[$flag])) {
-                $out[] = self::PROBLEMS[$flag];
+                $out[] = ['long' => self::PROBLEMS[$flag], 'short' => self::SHORT[$flag]];
             }
         }
         if (!empty($need['avoid'])) {
@@ -140,7 +164,7 @@ final class Diet
             $names = $recipe['ingredients'] ?? array_fill_keys(array_map('intval', $recipe['ingredient_ids'] ?? []), 'something avoided');
             foreach ($need['avoid'] as $id) {
                 if (isset($names[$id])) {
-                    $out[] = 'Has ' . mb_strtolower($names[$id]);
+                    $out[] = ['long' => 'Has ' . mb_strtolower($names[$id]), 'short' => mb_strtolower($names[$id])];
                 }
             }
         }

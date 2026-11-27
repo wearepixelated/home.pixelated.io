@@ -28,8 +28,7 @@ $default_person = $pick_person ?: (int) ($people[0]['id'] ?? 0);
     </div>
     <div class="actions">
         <?php if (!$this_week) { ?><a class="btn" href="/absences">This week</a><?php } ?>
-        <a class="round" href="/absences?week=<?= $previous; ?>" aria-label="Previous week">&lsaquo;</a>
-        <a class="round" href="/absences?week=<?= $next; ?>" aria-label="Next week">&rsaquo;</a>
+        <?= Ui::stepper('/absences?week=' . $previous, '/absences?week=' . $next); ?>
     </div>
 </div>
 

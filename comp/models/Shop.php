@@ -26,6 +26,7 @@ class Shop extends DbModel
     public ?string $date_from = null;
     public ?string $date_to = null;
     public string $status = 'open';
+    public ?string $plan_hash = null;
     public mixed $created = null;
     public ?string $completed = null;
 
@@ -36,7 +37,7 @@ class Shop extends DbModel
 
     public function attributes(): array
     {
-        return ['family_id', 'date_from', 'date_to', 'status'];
+        return ['family_id', 'date_from', 'date_to', 'status', 'plan_hash'];
     }
 
     public function assigners(): array
@@ -62,9 +63,10 @@ class Shop extends DbModel
     /**
      * Say which days this shop covers
      */
-    public function setRange(string $from, string $to): void
+    public function setRange(string $from, string $to, ?string $plan_hash = null): void
     {
-        $statement = self::prepare("UPDATE shops SET date_from = :date_from, date_to = :date_to WHERE id = :id AND family_id = :family_id");
+        $statement = self::prepare("UPDATE shops SET date_from = :date_from, date_to = :date_to, plan_hash = :plan_hash WHERE id = :id AND family_id = :family_id");
+        $statement->bindValue(':plan_hash', $plan_hash);
         $statement->bindValue(':date_from', $from);
         $statement->bindValue(':date_to', $to);
         $statement->bindValue(':id', $this->id);
@@ -72,6 +74,17 @@ class Shop extends DbModel
         $statement->execute();
         $this->date_from = $from;
         $this->date_to = $to;
+        $this->plan_hash = $plan_hash;
+    }
+
+    /**
+     * Has the plan changed since this list was built ( a meal swapped, rolled again, someone taken off a meal ).
+     * A list with no days chosen, or built before this was tracked, is never reported as out of date.
+     */
+    public function isStale(): bool
+    {
+        return $this->date_from && $this->date_to && $this->plan_hash
+            && $this->plan_hash !== \homeadmin\models\planning\Plan::signature((int) $this->family_id, $this->date_from, $this->date_to);
     }
 
     /**

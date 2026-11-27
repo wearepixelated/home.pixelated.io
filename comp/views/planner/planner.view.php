@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * The week: a row a day, lunch and dinner as big tiles, who is eating as dots, one lock a day.
- * Needs: $from, $to, $previous, $next, $today, $dates, $people, $plan, $eating, $recipes, $times ( MealTimes ), $now, $extras ( this week's extra chips ), $week_need ( what the whole table needs this week ), $needs ( "date|slot" => what that meal must suit ), $person_needs ( person id => their Diet need ), $ingredients ( planned recipe id => [ ingredient id => name ] ).
+ * Needs: $from, $to, $previous, $next, $today, $dates, $people, $plan, $eating, $recipes, $times ( MealTimes ), $now, $extras ( this week's extra chips ), $week_need ( what the whole table needs this week ), $needs ( "date|slot" => what that meal must suit ), $shop_stale ( the open shop's list for this week no longer matches the plan ), $person_needs ( person id => their Diet need ), $ingredients ( planned recipe id => [ ingredient id => name ] ).
 
 ------------------------------------------------------------------------------*/
 
@@ -30,8 +30,7 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
         <p><b class="range"><?= Ui::e($range); ?></b>. <?= $planned; ?> of 14 meals planned.</p>
     </div>
     <div class="actions">
-        <a class="round" href="/planner?week=<?= $previous; ?>" aria-label="Previous week">&lsaquo;</a>
-        <a class="round" href="/planner?week=<?= $next; ?>" aria-label="Next week">&rsaquo;</a>
+        <?= Ui::stepper('/planner?week=' . $previous, '/planner?week=' . $next); ?>
     </div>
 </div>
 
@@ -58,7 +57,7 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
         <form class="roll-form" method="post" action="/planner/roll">
             <?= $csrf; ?>
             <input type="hidden" name="week" value="<?= $from; ?>">
-            <button class="btn btn-primary roll-btn" type="submit" title="With everyone at the table: <?= Ui::e(Diet::sentence($week_need)); ?>. A meal someone is away for does not carry their needs."><?= Ui::icon('dice'); ?><span>Roll the week<small>when all eating: <?= Ui::e(Diet::sentence($week_need)); ?></small></span></button>
+            <button class="btn btn-primary roll-btn" type="submit" data-die-roll title="With everyone at the table: <?= Ui::e(Diet::sentence($week_need)); ?>. A meal someone is away for does not carry their needs."><?= Ui::die(); ?><span>Roll the week<small>when all eating: <?= Ui::e(Diet::sentence($week_need)); ?></small></span></button>
             <details class="roll-options">
                 <summary class="btn btn-quiet">Options</summary>
                 <div class="roll-panel">
@@ -71,7 +70,7 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
             </details>
         </form>
         <?php // always in the row, so the week does not move when it is filled or emptied ?>
-        <p class="week-hint muted"><?= !$recipes ? 'No recipes yet. Add the first one and the roll has something to choose from.' : (!$planned ? 'Nothing planned yet. Roll the week, or tap a meal to choose one.' : ''); ?></p>
+        <p class="week-hint muted"><?php if (!$recipes) { ?>No recipes yet. Add the first one and the roll has something to choose from.<?php } elseif (!$planned) { ?>Nothing planned yet. Roll the week, or tap a meal to choose one.<?php } elseif ($shop_stale) { ?><span class="stale"><?= Ui::icon('alert'); ?>The shopping list is out of date. <a class="link-grow" href="/shopping">Rebuild it</a></span><?php } ?></p>
         <form method="post" action="/shopping/build">
             <?= $csrf; ?><input type="hidden" name="from" value="<?= $from; ?>"><input type="hidden" name="to" value="<?= $to; ?>">
             <button class="btn" type="submit"><?= Ui::icon('shopping'); ?>Shop for this week</button>
@@ -96,17 +95,22 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
                 // who is eating can be changed ( a tap on their picture ) for a later day only: not today, not the past
                 $editable = $date > $today;
                 $facts = $has ? ['animal' => $row['recipe_animal'], 'gluten_free' => $row['recipe_gluten_free'], 'garlic_free' => $row['recipe_garlic_free'], 'allium_free' => $row['recipe_allium_free'], 'low_fodmap' => $row['recipe_low_fodmap'], 'ingredients' => $ingredients[(int) $row['recipe_id']] ?? []] : [];
+                // what does not suit: red for someone eating it, orange for someone away from it ( no problem for the table, but worth knowing ).
+                // The card shows a short line ( at most 3 items, then "+N" ); the hover has all of it in full
                 $problems = $has ? Diet::unmet($needs[$key], $facts) : [];
-                // a meal that does not suit someone who is away for it: no problem for the table, but worth knowing ( orange )
+                $lines = $problems ? [['lead' => "Doesn't suit:", 'items' => Diet::unmetShort($needs[$key], $facts)]] : [];
                 $heads_up = [];
                 if ($has) {
                     foreach ($people as $person) {
                         if (!isset($here[(int) $person['id']]) && ($missed = Diet::unmet($person_needs[(int) $person['id']], $facts))) {
-                            $heads_up[] = $person['name'] . ' could not have it: ' . implode(', ', array_map('lcfirst', $missed));
+                            $heads_up[] = $person['name'] . ' is away, so that is fine. It would not suit them: ' . implode(', ', array_map('lcfirst', $missed));
+                            $lines[] = ['lead' => $person['name'] . ' away, OK:', 'items' => Diet::unmetShort($person_needs[(int) $person['id']], $facts)];
                         }
                     }
                 }
                 $notes = array_merge($problems ? ['Does not suit who is eating: ' . implode(', ', array_map('lcfirst', $problems))] : [], $heads_up);
+                $shown_items = $lines ? array_slice($lines[0]['items'], 0, 3) : [];
+                $more = $lines ? array_sum(array_map(fn($l) => count($l['items']), $lines)) - count($shown_items) : 0;
                 ?>
                 <?php // a card is compact and its size never changes: time, name ( room for two lines ) and who is eating. Anything to flag is a small badge whose detail shows on hover ?>
                 <div class="meal<?= $has ? '' : ' is-empty'; ?><?= $past ? ' is-past' : ''; ?>" data-act="change" data-key="meal-<?= $key; ?>">
@@ -114,14 +118,15 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
                     <span class="m-text">
                         <span class="m-label">
                             <span class="m-when"><?= $slot_label; ?> at <?= $times->at($slot); ?><?= $past ? ', done' : ''; ?></span>
-                            <?php if ($notes) { ?>
-                                <span class="m-flag<?= $problems ? ' is-red' : ''; ?>" tabindex="0" role="note" aria-label="<?= Ui::e(implode('. ', $notes)); ?>">
-                                    <?= Ui::icon('alert'); ?>
-                                    <span class="m-flag-pop"><?php foreach ($notes as $note) { ?><span><?= Ui::e($note); ?></span><?php } ?></span>
-                                </span>
-                            <?php } ?>
                         </span>
                         <a class="m-name" href="/planner/change?date=<?= $date; ?>&slot=<?= $slot; ?>"><?= $has ? Ui::e(Recipe::title($row['recipe_name'])) : 'Choose ' . strtolower($slot_label); ?></a>
+                        <?php // always a row, so a card never changes height: the issues as a short line led by the triangle, the full wording on hover ?>
+                        <span class="m-issues"><?php if ($notes) { ?>
+                            <span class="m-flag<?= $problems ? ' is-red' : ''; ?>" tabindex="0" role="note" aria-label="<?= Ui::e(implode('. ', $notes)); ?>">
+                                <?= Ui::icon($problems ? 'alert' : 'checkCircle'); ?><span class="m-flag-text"><?= Ui::e($lines[0]['lead'] . ' ' . implode(', ', $shown_items)); ?></span><?php if ($more > 0) { ?><span class="m-more" aria-hidden="true">+<?= $more; ?></span><?php } ?>
+                                <span class="m-flag-pop"><?php foreach ($notes as $note) { ?><span><?= Ui::e($note); ?></span><?php } ?></span>
+                            </span>
+                        <?php } ?></span>
                         <?php if ($editable) { ?>
                             <form class="pips" method="post" action="/absence/toggle" aria-label="Eating: <?= Ui::e(implode(', ', array_column(array_filter($people, fn($p) => isset($here[(int) $p['id']])), 'name')) ?: 'nobody'); ?>. Tap a picture to change who is eating.">
                                 <?= $csrf; ?><input type="hidden" name="week" value="<?= $from; ?>"><input type="hidden" name="back" value="planner">

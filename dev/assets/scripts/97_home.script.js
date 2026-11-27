@@ -5,6 +5,8 @@
  *   toast           the message at the bottom: shows what the server flashed, hides itself, and is the place an Undo lives
  *   [data-autosubmit]  submit the form as soon as the field changes
  *   list filter     a search box, an aisle and two toggles that narrow a long list ( Ingredients ) as you type, nothing reloads
+ *   recipe form     add / clear an ingredient row, and a live step count under the method
+ *   the die         a [data-die-roll] button in a form tumbles its die ( Ui::die() ) before the form is sent, so the roll is felt, then the page loads
  *   photo preview   a picked picture shows on the badge before it is saved
  *   recipe filters  the selection ( search, diet toggles, favourites ) is remembered in this browser ( home-recipes ) and restored on a bare /recipes
  */
@@ -124,6 +126,69 @@
         } );
         narrow();
     }
+
+    // ----- the recipe form: add an ingredient row ( a copy of the blank template ), clear one, count the steps
+    var ingLines = $( '[data-ing-lines]' );
+    if ( ingLines ) {
+        var ingTemplate = $( '[data-ing-template]' );
+        document.addEventListener( 'click', function ( event ) {
+            if ( event.target.closest( '[data-ing-add]' ) && ingTemplate ) {
+                var row = ingTemplate.content.firstElementChild.cloneNode( true );
+                var n = $$( '[data-ing-row]', ingLines ).length + 1;
+                $$( '[id]', row ).forEach( function ( el ) { el.id = el.id.replace( /\d+$/, n ); } );
+                $$( 'label[for]', row ).forEach( function ( el ) { el.htmlFor = el.htmlFor.replace( /\d+$/, n ); } );
+                ingLines.appendChild( row );
+                $( 'input', row ).focus();
+            }
+            var clear = event.target.closest( '[data-ing-clear]' );
+            if ( clear ) {
+                var line = clear.closest( '[data-ing-row]' );
+                $$( 'input', line ).forEach( function ( el ) { el.value = ''; } );
+                $( 'input', line ).focus();
+            }
+        } );
+    }
+    var steps = $( '[data-step-count]' );
+    if ( steps ) {
+        var counter = $( steps.dataset.stepCount );
+        var count = function () {
+            var n = steps.value.split( '\n' ).filter( function ( l ) { return l.trim() !== ''; } ).length;
+            if ( counter ) { counter.textContent = n === 0 ? 'No steps yet.' : n + ( n === 1 ? ' step.' : ' steps.' ); }
+        };
+        steps.addEventListener( 'input', count );
+        count();
+    }
+
+    // ----- the die: throw it, let it land, then send the form ( ported from the Pathfinder die: hop, a few full turns on each axis, springy landing )
+    // Turns that bring each face to the front: [ x, y ] degrees ( the faces are laid out like a real die, 1 opposite 6 )
+    var DIE_TURN = { 1: [0, 0], 2: [0, -90], 3: [-90, 0], 4: [90, 0], 5: [0, 90], 6: [0, 180] };
+    // a die rests on the face it last landed on ( this tab ), not always on 1
+    try {
+        var landedFace = sessionStorage.getItem( 'home-die' );
+        if ( landedFace && DIE_TURN[landedFace] ) { $$( '.die-cube' ).forEach( function ( cube ) { cube.dataset.face = landedFace; } ); }
+    } catch ( e ) {}
+    document.addEventListener( 'submit', function ( event ) {
+        var form = event.target;
+        var button = form.querySelector ? form.querySelector( '[data-die-roll]' ) : null;
+        if ( !button || form.dataset.rolled === '1' ) { return; }
+        var cube = $( '.die-cube', button );
+        var still = window.matchMedia && window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+        if ( !cube || still ) { return; }
+
+        event.preventDefault();
+        if ( button.classList.contains( 'is-rolling' ) ) { return; }   // one roll at a time
+        button.classList.add( 'is-rolling' );
+        var face = 1 + Math.floor( Math.random() * 6 );
+        var turns = function () { return 360 * ( 2 + Math.floor( Math.random() * 2 ) ); };
+        cube.dataset.face = String( face );   // the face it lands on, so the edge-on faces can be hidden at the end
+        try { sessionStorage.setItem( 'home-die', String( face ) ); } catch ( e ) {}   // the next page rests on the face it landed on
+        cube.style.transform = 'translateZ(calc(var(--die) / -2)) rotateX(' + ( DIE_TURN[face][0] + turns() ) + 'deg) rotateY(' + ( DIE_TURN[face][1] + turns() ) + 'deg)';
+        // it must finish exactly as it rests ( flat, face-on, one face drawn ): ease the tilt away as it slows, then drop the edge-on faces
+        setTimeout( function () { button.classList.add( 'is-settling' ); }, 650 );
+        setTimeout( function () { button.classList.add( 'is-landed' ); }, 1000 );
+        // send the form once it has landed ( the page that loads next shows the new week )
+        setTimeout( function () { form.dataset.rolled = '1'; form.requestSubmit ? form.requestSubmit() : form.submit(); }, 1100 );
+    } );
 
     // ----- fields that submit themselves
     document.addEventListener( 'change', function ( event ) {
