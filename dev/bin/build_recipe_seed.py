@@ -108,8 +108,9 @@ def main():
 
     lines += ['', '-- Recipes and their lines']
     for r in recipes:
-        lines.append(f'INSERT INTO recipes (family_id, name, meal, diet, method)')
-        lines.append(f'SELECT {FAMILY}, {q(r["name"])}, {q(r["meal"])}, {q(r["diet"])}, {q(r["method"])} FROM DUAL')
+        # animal and source are only in the book imports ( dev/bin/extract_recipe_book.py ), the others are vegan with no source
+        lines.append(f'INSERT INTO recipes (family_id, name, meal, diet, animal, source, method)')
+        lines.append(f'SELECT {FAMILY}, {q(r["name"])}, {q(r["meal"])}, {q(r["diet"])}, {q(r.get("animal", "vegan"))}, {q(r["source"]) if r.get("source") else "NULL"}, {q(r["method"])} FROM DUAL')
         lines.append(f'WHERE NOT EXISTS (SELECT 1 FROM recipes WHERE family_id = {FAMILY} AND name = {q(r["name"])});')
         # the method is the one thing that is always brought up to date ( steps, times, tip ), even for a recipe that already exists
         lines.append(f'UPDATE recipes SET method = {q(r["method"])}, prep_minutes = {r.get("prep") if r.get("prep") is not None else "NULL"}, cook_minutes = {r.get("cook") if r.get("cook") is not None else "NULL"}, tip = {q(r["tip"]) if r.get("tip") else "NULL"} WHERE family_id = {FAMILY} AND name = {q(r["name"])};')
