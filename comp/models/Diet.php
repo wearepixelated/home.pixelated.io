@@ -38,6 +38,13 @@ final class Diet
     /** What a recipe is, most strict first. A person who eats a level accepts recipes at that level or stricter. */
     public const ANIMAL = ['vegan' => 'Vegan', 'vegetarian' => 'Vegetarian', 'pescatarian' => 'Pescatarian', 'meat' => 'Contains meat'];
 
+    /**
+     * Alliums that cannot be swapped out of a recipe. Garlic and onion ( spring onion, scallion ) can be swapped ( Recipe::GARLIC_SWAP, or leave the onion out ),
+     * so a "no garlic" or "no alliums" need keeps a recipe that has only those, and flags it ( issues() ) instead of hiding it. Used by sql() only.
+     * Also: the allium list in Recipe::hasAllium() and dev/SQL/refresh_flags.sql, which say whether a recipe has ANY allium ( the flag ), not whether it can be swapped.
+     */
+    private const HARD_ALLIUMS = 'leek|shallot|chive';
+
     /** What to say about a recipe that does not meet a flag */
     public const PROBLEMS = ['gluten_free' => 'Not gluten free', 'garlic_free' => 'Has garlic', 'allium_free' => 'Has alliums', 'low_fodmap' => 'Not low FODMAP'];
 
@@ -181,9 +188,13 @@ final class Diet
             $sql .= " AND $table.animal IN ('" . implode("','", self::ACCEPTS[$need['eats']]) . "')";
         }
         foreach (array_keys(self::FLAGS) as $flag) {
-            if (!empty($need[$flag])) {
+            // garlic_free and allium_free are not filtered on their flags: garlic and onion can be swapped, so see HARD_ALLIUMS below
+            if (!empty($need[$flag]) && $flag !== 'garlic_free' && $flag !== 'allium_free') {
                 $sql .= " AND $table.$flag = 1";
             }
+        }
+        if (!empty($need['allium_free'])) {
+            $sql .= " AND NOT EXISTS (SELECT 1 FROM recipe_ingredients al JOIN ingredients ai ON ai.id = al.ingredient_id WHERE al.recipe_id = $table.id AND ai.name REGEXP '" . self::HARD_ALLIUMS . "')";
         }
         if (!empty($need['avoid'])) {
             $sql .= " AND NOT EXISTS (SELECT 1 FROM recipe_ingredients av WHERE av.recipe_id = $table.id AND av.ingredient_id IN (" . implode(',', array_map('intval', $need['avoid'])) . '))';

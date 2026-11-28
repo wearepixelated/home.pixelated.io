@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * Recipes: cards with a photo or a plate, a heart on each, one filter at a time.
- * Needs: $recipes, $total, $limit, $term, $needs, $favourites, $suits ( "us" and each person's name => the chip keys they need ).
+ * Needs: $recipes, $total, $limit, $term, $needs, $favourites, $who, $suits ( "us" and each person => who, name and the chip keys they need ).
 
 ------------------------------------------------------------------------------*/
 
@@ -20,8 +20,9 @@ $this->title = 'Recipes';
 $csrf = Ui::csrf();
 // every chip is a link to the same page with one thing switched: toggles that combine ( gluten free AND garlic free AND favourites )
 // "needs" is always present, even empty: that is how the page ( and 97_home.script.js, which remembers the selection ) tells "All" from "never chose"
-$url = fn(array $n, bool $fav, int $limit = 0) => '/recipes?' . http_build_query(array_filter(['q' => $term, 'fav' => $fav ? 1 : null, 'n' => $limit ?: null], fn($v) => $v !== null && $v !== '') + ['needs' => DietNeeds::query($n)]);
-$none = !$needs && !$favourites;
+// "who" ( us, or a person's id ) is what makes "Suits Holly" also hide what she avoids; the other chips keep it, All clears it
+$url = fn(array $n, bool $fav, int $limit = 0, ?string $w = null) => '/recipes?' . http_build_query(array_filter(['q' => $term, 'fav' => $fav ? 1 : null, 'n' => $limit ?: null, 'who' => $w ?? $who], fn($v) => $v !== null && $v !== '') + ['needs' => DietNeeds::query($n)]);
+$none = !$needs && !$favourites && $who === '';
 
 ?>
 <div class="page-head">
@@ -35,11 +36,11 @@ $none = !$needs && !$favourites;
 <form class="toolbar" method="get" action="/recipes" role="search">
     <label class="visually-hidden" for="recipe-q">Search recipes</label>
     <input class="field" id="recipe-q" name="q" type="search" value="<?= Ui::e($term); ?>" placeholder="Search recipes or where they are from">
-    <input type="hidden" name="needs" value="<?= Ui::e(DietNeeds::query($needs)); ?>"><input type="hidden" name="fav" value="<?= $favourites ? 1 : ''; ?>">
+    <input type="hidden" name="needs" value="<?= Ui::e(DietNeeds::query($needs)); ?>"><input type="hidden" name="fav" value="<?= $favourites ? 1 : ''; ?>"><input type="hidden" name="who" value="<?= Ui::e($who); ?>">
     <div class="chips" role="group" aria-label="Filter recipes">
-        <a class="chip" href="<?= $url([], false); ?>" aria-pressed="<?= $none ? 'true' : 'false'; ?>">All</a>
-        <?php foreach ($suits as $who => $keys) { if (!$keys) { continue; } // someone who needs nothing would be the same as All ?>
-            <a class="chip" href="<?= $url($keys, false); ?>" aria-pressed="<?= ($needs === $keys && !$favourites) ? 'true' : 'false'; ?>" title="<?= Ui::e(implode(', ', array_map(fn($k) => DietNeeds::LABELS[$k], $keys)) ?: 'Anything'); ?>">Suits <?= Ui::e($who); ?></a>
+        <a class="chip" href="<?= $url([], false, 0, ''); ?>" aria-pressed="<?= $none ? 'true' : 'false'; ?>">All</a>
+        <?php foreach ($suits as $suit) { if (!$suit['keys']) { continue; } // someone who needs nothing would be the same as All ?>
+            <a class="chip" href="<?= $url($suit['keys'], false, 0, $suit['who']); ?>" aria-pressed="<?= ($who === $suit['who'] && $needs === $suit['keys'] && !$favourites) ? 'true' : 'false'; ?>" title="<?= Ui::e(implode(', ', array_map(fn($k) => DietNeeds::LABELS[$k], $suit['keys'])) ?: 'Anything'); ?>">Suits <?= Ui::e($suit['name']); ?></a>
         <?php } ?>
         <a class="chip" href="<?= $url($needs, !$favourites); ?>" aria-pressed="<?= $favourites ? 'true' : 'false'; ?>">Favourites</a>
         <?php foreach (DietNeeds::LABELS as $key => $label) { ?>

@@ -36,14 +36,22 @@ class RecipesController extends HomeController
         $needs = $this->needs('needs', []);
         $favourites = $this->text('fav', 1) === '1';
         $limit = max(self::PAGE_SIZE, min(300, $this->int('n') ?: self::PAGE_SIZE));
-        $all = Recipe::find($this->family(), $term, DietNeeds::toNeed($needs), $favourites);
 
-        // the chips "Suits us" and "Suits <name>": what the table, or one person, needs
+        // "Suits us" / "Suits <name>": the chips only show the flags, so who it is for travels as "who" ( us, or a person's id ) and
+        // brings what chips cannot say: the ingredients they avoid, and what they eat
         $people = Person::forFamily($this->family());
         $person_needs = Person::needsOf($people);
-        $suits = ['us' => DietNeeds::fromNeed(Diet::combine(...array_values($person_needs)))];
+        $who = $this->text('who', 6);
+        $who = ($who === 'us' || (ctype_digit($who) && isset($person_needs[(int) $who]))) ? $who : '';
+        $need = DietNeeds::toNeed($needs);
+        if ($who !== '') {
+            $need = Diet::combine($need, $who === 'us' ? Diet::combine(...array_values($person_needs)) : $person_needs[(int) $who]);
+        }
+        $all = Recipe::find($this->family(), $term, $need, $favourites);
+
+        $suits = ['us' => ['who' => 'us', 'name' => 'us', 'keys' => DietNeeds::fromNeed(Diet::combine(...array_values($person_needs)))]];
         foreach ($people as $person) {
-            $suits[$person['name']] = DietNeeds::fromNeed($person_needs[(int) $person['id']]);
+            $suits[(int) $person['id']] = ['who' => (string) $person['id'], 'name' => $person['name'], 'keys' => DietNeeds::fromNeed($person_needs[(int) $person['id']])];
         }
 
         return $this->render('recipes/recipes', [
@@ -52,6 +60,7 @@ class RecipesController extends HomeController
             'limit' => $limit,
             'term' => $term,
             'needs' => $needs,
+            'who' => $who,
             'favourites' => $favourites,
             'suits' => $suits,
         ]);
