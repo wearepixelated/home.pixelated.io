@@ -23,7 +23,7 @@ $this->title = 'Ingredients';
         <h1>Ingredients</h1>
         <p>Which aisle each one is in, what you always have, and what cannot be split. <?= count($ingredients); ?> ingredients.</p>
     </div>
-    <div class="actions"><a class="btn" href="/people">People</a></div>
+    <div class="actions"><a class="btn" href="/ingredients/diet">Diet facts</a><a class="btn" href="/people">People</a></div>
 </div>
 
 <?php if (!$ingredients) { ?>

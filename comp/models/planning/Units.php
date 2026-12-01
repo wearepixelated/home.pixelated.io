@@ -45,6 +45,69 @@ final class Units
         };
     }
 
+    /** Amounts that can be compared with each other: grams, millilitres and spoons ( a tbsp is 3 tsp ). Anything else ( tin, each, bunch ) can not, as it has no size. */
+    private const KINDS = ['g' => ['mass', 1], 'kg' => ['mass', 1000], 'ml' => ['volume', 1], 'l' => ['volume', 1000], 'tsp' => ['spoon', 1], 'tbsp' => ['spoon', 3]];
+
+    /**
+     * Is an amount within a limit
+     *
+     * @return     bool|null  null when the two can not be compared ( different kinds, or a unit with no size ): the caller then takes the cautious side
+     */
+    public static function within(float $quantity, string $unit, float $limit, string $limit_unit): ?bool
+    {
+        $a = self::KINDS[strtolower(trim(self::SYNONYMS[strtolower(trim($unit))] ?? $unit))] ?? null;
+        $b = self::KINDS[strtolower(trim(self::SYNONYMS[strtolower(trim($limit_unit))] ?? $limit_unit))] ?? null;
+        if (!$a || !$b || $a[0] !== $b[0]) {
+            return null;
+        }
+        return $quantity * $a[1] <= $limit * $b[1] + 1e-9;
+    }
+
+    /**
+     * An amount in grams: a weight is converted, and a tin, an "each", a spoon of this ingredient uses what one of it weighs ( ingredient_weights )
+     *
+     * @param      array  $weights  unit => grams for one of that unit, for this ingredient ( '' is "each" )
+     *
+     * @return     float|null  null when it is not a weight and this ingredient has no weight for the unit
+     */
+    public static function grams(float $quantity, string $unit, array $weights = []): ?float
+    {
+        $unit = strtolower(trim(self::SYNONYMS[strtolower(trim($unit))] ?? $unit));
+        if (isset(self::KINDS[$unit]) && self::KINDS[$unit][0] === 'mass') {
+            return $quantity * self::KINDS[$unit][1];
+        }
+        return isset($weights[$unit]) ? $quantity * (float) $weights[$unit] : null;
+    }
+
+    /**
+     * How many grams one of a mass unit is ( g: 1, kg: 1000 ), or null for a unit that is not a weight
+     */
+    public static function massSize(string $unit): ?float
+    {
+        $k = self::KINDS[strtolower(trim(self::SYNONYMS[strtolower(trim($unit))] ?? $unit))] ?? null;
+        return $k && $k[0] === 'mass' ? (float) $k[1] : null;
+    }
+
+    /**
+     * The units an amount in $unit can be compared with, each with how many of $unit it is ( for SQL that does the same comparison in the database )
+     *
+     * @return     array  unit => multiplier into $unit ( g => 1, kg => 1000 ); empty when $unit has no size
+     */
+    public static function comparable(string $unit): array
+    {
+        $kind = self::KINDS[strtolower(trim(self::SYNONYMS[strtolower(trim($unit))] ?? $unit))] ?? null;
+        if (!$kind) {
+            return [];
+        }
+        $out = [];
+        foreach (self::KINDS as $name => [$k, $size]) {
+            if ($k === $kind[0]) {
+                $out[$name] = $size / $kind[1];   // 1 of $name is this many of $unit
+            }
+        }
+        return $out;
+    }
+
     /** Things you buy whole: a list rounds them up ( 1.25 tins is 2 tins, 3.75 avocados is 4 ) */
     private const WHOLE = ['', 'tin', 'bunch', 'clove', 'slice'];
 

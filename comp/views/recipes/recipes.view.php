@@ -20,7 +20,7 @@ $this->title = 'Recipes';
 $csrf = Ui::csrf();
 // every chip is a link to the same page with one thing switched: toggles that combine ( gluten free AND garlic free AND favourites )
 // "needs" is always present, even empty: that is how the page ( and 97_home.script.js, which remembers the selection ) tells "All" from "never chose"
-// "who" ( us, or a person's id ) is what makes "Suits Holly" also hide what she avoids; the other chips keep it, All clears it
+// "who" ( us, or a person's id ) is what makes "Suits Holly" hide what she avoids ( her avoid list, so a recipe that only needs a swap still shows ); the other chips keep it, All clears it
 $url = fn(array $n, bool $fav, int $limit = 0, ?string $w = null) => '/recipes?' . http_build_query(array_filter(['q' => $term, 'fav' => $fav ? 1 : null, 'n' => $limit ?: null, 'who' => $w ?? $who], fn($v) => $v !== null && $v !== '') + ['needs' => DietNeeds::query($n)]);
 $none = !$needs && !$favourites && $who === '';
 
@@ -30,7 +30,7 @@ $none = !$needs && !$favourites && $who === '';
         <h1>Recipes</h1>
         <p><?= (int) $total; ?> <?= $total === 1 ? 'recipe' : 'recipes'; ?><?= $term !== '' ? ' matching "' . Ui::e($term) . '"' : ''; ?>. What the roll chooses from.</p>
     </div>
-    <div class="actions"><a class="btn btn-primary" href="/recipe/edit"><?= Ui::icon('plus'); ?>Add a recipe</a></div>
+    <div class="actions"><a class="btn" href="/plates">Plates</a><a class="btn btn-primary" href="/recipe/edit"><?= Ui::icon('plus'); ?>Add a recipe</a></div>
 </div>
 
 <form class="toolbar" method="get" action="/recipes" role="search">
@@ -40,7 +40,7 @@ $none = !$needs && !$favourites && $who === '';
     <div class="chips" role="group" aria-label="Filter recipes">
         <a class="chip" href="<?= $url([], false, 0, ''); ?>" aria-pressed="<?= $none ? 'true' : 'false'; ?>">All</a>
         <?php foreach ($suits as $suit) { if (!$suit['keys']) { continue; } // someone who needs nothing would be the same as All ?>
-            <a class="chip" href="<?= $url($suit['keys'], false, 0, $suit['who']); ?>" aria-pressed="<?= ($who === $suit['who'] && $needs === $suit['keys'] && !$favourites) ? 'true' : 'false'; ?>" title="<?= Ui::e(implode(', ', array_map(fn($k) => DietNeeds::LABELS[$k], $suit['keys'])) ?: 'Anything'); ?>">Suits <?= Ui::e($suit['name']); ?></a>
+            <a class="chip" href="<?= $url([], false, 0, $suit['who']); ?>" aria-pressed="<?= ($who === $suit['who'] && !$needs && !$favourites) ? 'true' : 'false'; ?>" title="<?= Ui::e(implode(', ', array_map(fn($k) => DietNeeds::LABELS[$k], $suit['keys'])) ?: 'Anything'); ?>">Suits <?= Ui::e($suit['name']); ?></a>
         <?php } ?>
         <a class="chip" href="<?= $url($needs, !$favourites); ?>" aria-pressed="<?= $favourites ? 'true' : 'false'; ?>">Favourites</a>
         <?php foreach (DietNeeds::LABELS as $key => $label) { ?>
@@ -58,7 +58,7 @@ $none = !$needs && !$favourites && $who === '';
                 <a href="/recipe?id=<?= (int) $recipe['id']; ?>">
                     <?= Ui::dish($recipe, '', true); ?>
                     <div class="c-body">
-                        <span class="c-name"><?= Ui::e(Recipe::title($recipe['name'])); ?></span>
+                        <span class="c-name link-grow"><?= Ui::e(Recipe::title($recipe['name'])); ?></span>
                         <span class="chips"><?= Ui::needs($recipe); ?><?php foreach ($recipe['versions'] as $version) { ?><span class="pill">Also <?= Ui::e(lcfirst(Recipe::versionLabel($version))); ?></span><?php } ?></span>
                     </div>
                 </a>

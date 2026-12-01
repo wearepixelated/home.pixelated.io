@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * The page you cook from: the photo, how long it takes, the ingredients, the numbered steps. Editing is /recipe/edit.
- * Needs: $recipe ( a Recipe ), $photos ( its photo rows ), $shown ( the one on show, or null ), $versions ( every way the dish is made, or none ), $lines, $steps, $has_garlic, $people, $eating_ids, $factor ( adult portions ), $nobody, $override, $meal ( [ date, slot ] or null ).
+ * Needs: $recipe ( a Recipe ), $adapted ( the lines as cooked for who is eating: RecipeAdapter ), $eating_names, $affected_names ( who something had to change for ), $photos ( its photo rows ), $shown ( the one on show, or null ), $versions ( every way the dish is made, or none ), $lines, $steps, $has_garlic, $people, $eating_ids, $factor ( adult portions ), $nobody, $override, $meal ( [ date, slot ] or null ).
 
 ------------------------------------------------------------------------------*/
 
@@ -92,11 +92,27 @@ $at = fn(int $id, ?int $photo = null) => '/recipe?' . http_build_query(array_fil
                 </form>
                 <?php if ($nobody) { ?><p class="hint">Nobody is eating this meal, so these are the amounts for one adult.</p><?php } ?>
             </div>
+            <?php
+            $changed = array_filter($adapted, fn($row) => $row['action'] !== 'keep');
+            $notes = array_values(array_unique(array_merge(...array_column($adapted, 'notes') ?: [[]])));
+            ?>
+            <?php if ($changed) { ?>
+                <p class="adapted-for" role="note"><?= Ui::icon('alert'); ?>Changed for <?= Ui::e(implode(' and ', array_filter([implode(', ', array_slice($affected_names, 0, -1)), end($affected_names) ?: '']))); ?>: <?= count(array_filter($changed, fn($r) => $r['action'] === 'swap')); ?> swapped, <?= count(array_filter($changed, fn($r) => $r['action'] === 'skip')); ?> left out<?php $blocked = count(array_filter($changed, fn($r) => $r['action'] === 'block')); ?><?= $blocked ? ', ' . $blocked . ' that cannot be changed' : ''; ?>.</p>
+            <?php } ?>
             <ul class="ing">
-                <?php foreach ($lines as $line) { ?>
-                    <li><span class="n"><?= Ui::e($line['name']); ?></span><span class="q"><?= Ui::e((float) $line['quantity'] > 0 ? Units::scaled((float) $line['quantity'] * $factor, $line['unit'], (bool) $line['whole']) : ''); ?></span></li>
+                <?php foreach ($adapted as $line) { $amount = (float) $line['quantity'] > 0 ? Units::scaled((float) $line['quantity'] * $factor, $line['unit'], (bool) $line['whole']) : ''; ?>
+                    <li class="is-<?= $line['action']; ?>">
+                        <span class="n"><?php if ($line['action'] === 'skip') { ?><s><?= Ui::e($line['name']); ?></s> <small>leave out</small>
+                            <?php } elseif ($line['action'] === 'swap') { ?><?= Ui::e($line['name']); ?> <small><?= $line['was'] ? 'instead of ' . Ui::e(mb_strtolower($line['was'])) : 'swap, see below'; ?></small>
+                            <?php } elseif ($line['action'] === 'block') { ?><?= Ui::e($line['name']); ?> <small><?= !empty($line['essential']) ? 'not suitable, and this dish needs it' : 'not suitable, and nothing can replace it'; ?></small>
+                            <?php } else { ?><?= Ui::e($line['name']); ?><?php } ?></span>
+                        <span class="q"><?= Ui::e($line['action'] === 'skip' ? '' : $amount); ?></span>
+                    </li>
                 <?php } ?>
             </ul>
+            <?php if ($notes) { ?>
+                <ul class="swap-notes"><?php foreach ($notes as $note) { ?><li><?= Ui::e($note); ?></li><?php } ?></ul>
+            <?php } ?>
             <p class="hint">Amounts change with who is eating: switch someone off on the People page, or mark them away, and they come down.</p>
         </div>
 

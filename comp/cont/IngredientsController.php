@@ -36,4 +36,23 @@ class IngredientsController extends HomeController
         }
         return $this->go('/ingredients', 'Saved');
     }
+
+    /**
+     * The diet facts of every ingredient: gluten, FODMAP level and limit, allium kind, and whether a person has checked them
+     */
+    public function diet(): string
+    {
+        return $this->render('ingredients/diet', ['ingredients' => Ingredient::dietRows($this->family())]);
+    }
+
+    public function saveDiet(): string
+    {
+        $this->guard();
+        $fodmap = $this->list('fodmap');
+        foreach ($fodmap as $id => $level) {
+            Ingredient::setDiet($this->family(), (int) $id, isset($this->list('gluten')[$id]), (string) $level, (string) ($this->list('limit')[$id] ?? ''),
+                                (string) ($this->list('unit')[$id] ?? ''), (string) ($this->list('allium')[$id] ?? 'none'), (string) ($this->list('status')[$id] ?? 'draft'));
+        }
+        return $this->go('/ingredients/diet', 'Saved');
+    }
 }

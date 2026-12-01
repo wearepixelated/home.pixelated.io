@@ -142,6 +142,15 @@ CREATE TABLE IF NOT EXISTS ingredients (
     staple      TINYINT(1)   NOT NULL DEFAULT 0,
     -- a thing that cannot be used in part ( a tortilla, a bun ): a recipe always rounds it UP to a whole one. An onion can be a quarter.
     whole       TINYINT(1)   NOT NULL DEFAULT 0,
+    -- the diet facts. Loaded from dev/SQL/data/ingredient_flags.json by build_recipe_seed.py, edited on /ingredients/diet. A person's presets select by these,
+    -- and a recipe's flags are worked out from them ( refresh_flags.sql ). Also: Ingredient::FODMAP, ::ALLIUM, ::STATUS.
+    gluten       TINYINT(1)    NOT NULL DEFAULT 0,
+    fodmap       ENUM('low','moderate','high') NOT NULL DEFAULT 'low',   -- the level ABOVE fodmap_limit
+    fodmap_limit DECIMAL(10,3) NULL,                                      -- per adult portion, up to this much is low FODMAP ( NULL: flagged at any amount )
+    fodmap_unit  VARCHAR(12)   NOT NULL DEFAULT '',
+    allium       ENUM('none','garlic','onion','other') NOT NULL DEFAULT 'none',   -- no garlic = garlic only; no alliums = all three
+    flag_status  ENUM('draft','unsure','sourced','checked') NOT NULL DEFAULT 'draft', -- sourced: looked up, with a source in flag_note; checked: a person confirmed it, the seed never overwrites it
+    flag_note    VARCHAR(240)  NULL,
     PRIMARY KEY (id),
     UNIQUE KEY ingredients_family_name (family_id, name),
     CONSTRAINT ingredients_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
@@ -160,11 +169,47 @@ CREATE TABLE IF NOT EXISTS ingredient_aliases (
     CONSTRAINT ia_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
+-- How one ingredient can be dealt with for one diet: swapped for another ingredient ( or just a note ), or left out. Loaded from
+-- dev/SQL/data/ingredient_fixes.json. A swap makes the amount quantity x ratio in swap_unit ( a clove of garlic -> 1 tsp garlic-infused oil ).
+CREATE TABLE IF NOT EXISTS ingredient_fixes (
+    id                 INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    family_id          INT UNSIGNED NOT NULL,
+    ingredient_id      INT UNSIGNED NOT NULL,
+    flag               ENUM('gluten','fodmap','garlic','allium') NOT NULL,
+    kind               ENUM('swap','skip') NOT NULL,
+    swap_ingredient_id INT UNSIGNED NULL,
+    ratio              DECIMAL(8,3) NOT NULL DEFAULT 1,
+    swap_unit          VARCHAR(12) NULL,
+    note               VARCHAR(240) NULL,
+    PRIMARY KEY (id),
+    UNIQUE KEY ingredient_fixes_flag (ingredient_id, flag),
+    CONSTRAINT if_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
+    CONSTRAINT if_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE CASCADE,
+    CONSTRAINT if_swap_fk FOREIGN KEY (swap_ingredient_id) REFERENCES ingredients (id) ON DELETE SET NULL
+) ENGINE=InnoDB;
+
+-- What one of a unit of an ingredient weighs, in grams ( a tin of chickpeas drained, a medium red pepper, a tablespoon of soy sauce ), so an amount in tins or
+-- "each" can be compared with a FODMAP limit given in grams. unit is as in recipe_ingredients.unit ( '' is "each" ). Typical supermarket sizes, estimates.
+-- Loaded from dev/SQL/data/ingredient_weights.json. Read by Person::avoidRowsFor() and Units::grams().
+CREATE TABLE IF NOT EXISTS ingredient_weights (
+    ingredient_id INT UNSIGNED NOT NULL,
+    unit          VARCHAR(12) NOT NULL DEFAULT '',
+    grams         DECIMAL(8,2) NOT NULL,
+    PRIMARY KEY (ingredient_id, unit),
+    CONSTRAINT iw_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+
 -- Specific ingredients a person avoids ( an allergy or a dislike ), chosen from the ingredients. A recipe containing one does not suit
 -- that person, so it does not suit any meal they are eating.
 CREATE TABLE IF NOT EXISTS person_avoids (
     person_id     INT UNSIGNED NOT NULL,
     ingredient_id INT UNSIGNED NOT NULL,
+    -- an allowance: "can have up to this much" ( per adult portion ). NULL: the ingredient's own FODMAP limit, or none. To allow all of it, remove the row.
+    max_quantity  DECIMAL(10,3) NULL,
+    max_unit      VARCHAR(12) NOT NULL DEFAULT '',
+    -- why it is here: picked by hand ( manual ), or put here by a diet button. The fodmap kinds are dose based: only an amount over the allowance counts. The others
+    -- count at any amount. Pressing a button adds or takes away only its own reason; the row goes when none is left. Also: DietPresets::REASONS.
+    reasons       SET('manual','gluten','garlic','allium','fodmap','fodmap_mod') NOT NULL DEFAULT 'manual',
     PRIMARY KEY (person_id, ingredient_id),
     KEY person_avoids_ingredient (ingredient_id),
     CONSTRAINT pa_person_fk FOREIGN KEY (person_id) REFERENCES people (id) ON DELETE CASCADE,
@@ -177,6 +222,7 @@ CREATE TABLE IF NOT EXISTS recipe_ingredients (
     ingredient_id INT UNSIGNED NOT NULL,
     quantity      DECIMAL(10,3) NOT NULL DEFAULT 0,
     unit          VARCHAR(12) NOT NULL DEFAULT '',
+    essential     TINYINT(1) NOT NULL DEFAULT 0,   -- this recipe can not do without it: it is never skipped or swapped ( onion in an onion bhaji )
     PRIMARY KEY (recipe_id, ingredient_id),
     KEY recipe_ingredients_ingredient (ingredient_id),
     CONSTRAINT ri_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE CASCADE,
@@ -229,6 +275,33 @@ CREATE TABLE IF NOT EXISTS meal_plan (
     KEY meal_plan_recipe (recipe_id),
     CONSTRAINT meal_plan_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
     CONSTRAINT meal_plan_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE SET NULL
+) ENGINE=InnoDB;
+
+-- A plate: a named set meal made of parts ( fish fingers, beetroot slices, cheese, blueberries ). A part is an ingredient with an amount ( for one adult
+-- serving ) and a role; there is no separate "part" table, the ingredient IS the part. audience says who it is for ( child, adult, any ); a person is given
+-- plates by people.plates. Also: Plate::AUDIENCES, Plate::ROLES.
+CREATE TABLE IF NOT EXISTS plates (
+    id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    family_id   INT UNSIGNED NOT NULL,
+    name        VARCHAR(80)  NOT NULL,
+    audience    ENUM('child','adult','any') NOT NULL DEFAULT 'child',
+    favourite   TINYINT(1)   NOT NULL DEFAULT 0,
+    active      TINYINT(1)   NOT NULL DEFAULT 1,
+    PRIMARY KEY (id),
+    KEY plates_family (family_id),
+    CONSTRAINT plates_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
+) ENGINE=InnoDB;
+
+CREATE TABLE IF NOT EXISTS plate_parts (
+    plate_id      INT UNSIGNED NOT NULL,
+    ingredient_id INT UNSIGNED NOT NULL,
+    quantity      DECIMAL(10,3) NOT NULL DEFAULT 0,
+    unit          VARCHAR(12) NOT NULL DEFAULT '',
+    role          ENUM('main','side','veg','fruit','afters') NOT NULL DEFAULT 'main',
+    PRIMARY KEY (plate_id, ingredient_id),
+    KEY plate_parts_ingredient (ingredient_id),
+    CONSTRAINT pp_plate_fk FOREIGN KEY (plate_id) REFERENCES plates (id) ON DELETE CASCADE,
+    CONSTRAINT pp_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id)
 ) ENGINE=InnoDB;
 
 -- A shop: one trip's list and the days it covers. One is open at a time ( the list you are using ); finishing it closes it,
@@ -288,9 +361,25 @@ ALTER TABLE recipes ADD COLUMN IF NOT EXISTS prep_minutes SMALLINT UNSIGNED NULL
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS cook_minutes SMALLINT UNSIGNED NULL AFTER prep_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS tip VARCHAR(240) NULL AFTER cook_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS source VARCHAR(200) NULL AFTER tip;
+-- diet facts on ingredients, an allowance on person_avoids, essential on recipe lines ( the tables above say what each is )
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS gluten TINYINT(1) NOT NULL DEFAULT 0 AFTER whole;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS fodmap ENUM('low','moderate','high') NOT NULL DEFAULT 'low' AFTER gluten;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS fodmap_limit DECIMAL(10,3) NULL AFTER fodmap;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS fodmap_unit VARCHAR(12) NOT NULL DEFAULT '' AFTER fodmap_limit;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS allium ENUM('none','garlic','onion','other') NOT NULL DEFAULT 'none' AFTER fodmap_unit;
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS flag_status ENUM('draft','unsure','sourced','checked') NOT NULL DEFAULT 'draft' AFTER allium;
+ALTER TABLE ingredients MODIFY COLUMN flag_status ENUM('draft','unsure','sourced','checked') NOT NULL DEFAULT 'draft';
+ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS flag_note VARCHAR(240) NULL AFTER flag_status;
+ALTER TABLE person_avoids ADD COLUMN IF NOT EXISTS max_quantity DECIMAL(10,3) NULL AFTER ingredient_id;
+ALTER TABLE person_avoids ADD COLUMN IF NOT EXISTS max_unit VARCHAR(12) NOT NULL DEFAULT '' AFTER max_quantity;
+ALTER TABLE person_avoids ADD COLUMN IF NOT EXISTS reasons SET('manual','gluten','garlic','allium','fodmap','fodmap_mod') NOT NULL DEFAULT 'manual' AFTER max_unit;
+ALTER TABLE recipe_ingredients ADD COLUMN IF NOT EXISTS essential TINYINT(1) NOT NULL DEFAULT 0 AFTER unit;
 -- a dish made in more than one way: see the recipes table above
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS variant_of INT UNSIGNED NULL AFTER source;
 ALTER TABLE recipes ADD CONSTRAINT recipes_variant_fk FOREIGN KEY IF NOT EXISTS (variant_of) REFERENCES recipes (id) ON DELETE SET NULL;
+-- plates: a person who is given plates ( see the plates table ), and how often the roll may serve the same plate in a week ( spread out, not the same every day )
+ALTER TABLE people ADD COLUMN IF NOT EXISTS plates TINYINT(1) NOT NULL DEFAULT 0 AFTER active;
+ALTER TABLE families ADD COLUMN IF NOT EXISTS plate_max_per_week TINYINT UNSIGNED NOT NULL DEFAULT 2 AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS week_start_day TINYINT UNSIGNED NOT NULL DEFAULT 1 AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS lunch_time TIME NOT NULL DEFAULT '12:00:00' AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS dinner_time TIME NOT NULL DEFAULT '17:00:00' AFTER lunch_time;

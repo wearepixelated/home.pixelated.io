@@ -45,7 +45,7 @@ final class DietNeeds
     {
         $keys = $need['eats'] === 'vegan' ? ['vegan'] : [];
         foreach (array_keys(Diet::FLAGS) as $flag) {
-            if (!empty($need[$flag])) {
+            if (!empty($need[$flag]) || in_array($flag, $need['tags'] ?? [], true)) {
                 $keys[] = $flag;
             }
         }

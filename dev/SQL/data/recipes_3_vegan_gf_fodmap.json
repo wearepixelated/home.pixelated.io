@@ -214,7 +214,8 @@
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Baby spinach",
@@ -1706,7 +1707,8 @@
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Cucumber",

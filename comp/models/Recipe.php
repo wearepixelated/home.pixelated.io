@@ -225,10 +225,11 @@ class Recipe extends FamilyModel
         $column = fn(string $key): array => is_array($input[$key] ?? null) ? $input[$key] : [];
         $quantities = $column('ing_qty');
         $units = $column('ing_unit');
+        $essential = $column('ing_essential');
 
         $rows = [];
         foreach ($column('ing_name') as $i => $name) {
-            $rows[] = ['name' => is_string($name) ? $name : '', 'quantity' => $quantities[$i] ?? '', 'unit' => $units[$i] ?? ''];
+            $rows[] = ['name' => is_string($name) ? $name : '', 'quantity' => $quantities[$i] ?? '', 'unit' => $units[$i] ?? '', 'essential' => (int) (($essential[$i] ?? '') === '1')];
         }
         return $rows;
     }
@@ -266,33 +267,17 @@ class Recipe extends FamilyModel
     }
 
     /**
-     * The derived facts about a recipe: gluten_free and low_fodmap come from its diet label, garlic_free and allium_free from its ingredients.
-     * Also: dev/SQL/refresh_flags.sql, the same rule for every recipe at once. Keep the two in step.
-     *
-     * @return     array  [ gluten_free, garlic_free, allium_free, low_fodmap ] as 0 or 1
-     */
-    public static function flagsFor(string $diet, array $lines): array
-    {
-        return [
-            'gluten_free' => (int) in_array($diet, ['vegan_gf', 'vegan_gf_fodmap'], true),
-            'garlic_free' => (int) !self::hasGarlic($lines),
-            'allium_free' => (int) !self::hasAllium($lines),
-            'low_fodmap' => (int) ($diet === 'vegan_gf_fodmap'),
-        ];
-    }
-
-    /**
-     * Recompute and store the flags of one recipe. Call after its diet or its ingredients change.
+     * Recompute and store the flags of one recipe, from its ingredients. Call after its ingredients change. The rule is dev/SQL/refresh_flags.sql ( the same statements
+     * as for every recipe at once, limited to this one ): there is no second copy of it here.
      */
     public static function refreshFlags(int $family_id, int $id): void
     {
-        $recipe = self::query($family_id, "SELECT * FROM recipes WHERE id = :id AND {family}", ['id' => $id])->fetchObject(self::class);
-        if (!$recipe) {
-            return;
+        $file = file_get_contents(Application::$ROOT_DIR . '/dev/SQL/refresh_flags.sql');
+        foreach (array_filter(array_map('trim', explode(";\n", preg_replace('/^--.*$/m', '', $file)))) as $statement) {
+            if (str_contains($statement, '/*ONE*/')) {
+                self::query($family_id, str_replace('/*ONE*/', 'AND r.id = :id AND {family:r}', $statement), ['id' => $id]);
+            }
         }
-        $flags = self::flagsFor($recipe->diet, self::lines($id));
-        self::query($family_id, "UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, allium_free = :allium_free, low_fodmap = :low_fodmap
-                                    WHERE id = :id AND {family}", $flags + ['id' => $id]);
     }
 
     /**
@@ -303,19 +288,6 @@ class Recipe extends FamilyModel
         foreach ($lines as $line) {
             $name = mb_strtolower((string) $line['name']);
             if (str_contains($name, 'garlic') && !str_contains($name, 'infused')) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    /**
-     * Does a list of ingredient lines have any allium ( garlic, onion, shallot, leek, chive, scallion; spring onion and garlic oil count )
-     */
-    public static function hasAllium(array $lines): bool
-    {
-        foreach ($lines as $line) {
-            if (preg_match('/garlic|onion|shallot|leek|chive|scallion/i', (string) $line['name'])) {
                 return true;
             }
         }
@@ -337,7 +309,7 @@ class Recipe extends FamilyModel
      */
     public static function lines(int $recipe_id): array
     {
-        $statement = self::prepare("SELECT ingredients.name, ingredients.whole, recipe_ingredients.quantity, recipe_ingredients.unit
+        $statement = self::prepare("SELECT ingredients.id AS ingredient_id, ingredients.name, ingredients.whole, recipe_ingredients.quantity, recipe_ingredients.unit, recipe_ingredients.essential
                                     FROM recipe_ingredients
                                     JOIN ingredients ON ingredients.id = recipe_ingredients.ingredient_id
                                     WHERE recipe_ingredients.recipe_id = :recipe_id
@@ -362,7 +334,7 @@ class Recipe extends FamilyModel
         }
 
         $statement = self::prepare("SELECT recipe_ingredients.recipe_id, ingredients.id AS ingredient_id, ingredients.name, ingredients.aisle,
-                                           ingredients.staple, recipe_ingredients.quantity, recipe_ingredients.unit
+                                           ingredients.staple, recipe_ingredients.quantity, recipe_ingredients.unit, recipe_ingredients.essential
                                     FROM recipe_ingredients
                                     JOIN ingredients ON ingredients.id = recipe_ingredients.ingredient_id
                                     WHERE recipe_ingredients.recipe_id IN (" . implode(',', $recipe_ids) . ")");
@@ -376,59 +348,14 @@ class Recipe extends FamilyModel
     }
 
     /**
-     * Replace a recipe's ingredient lines with what the form sent. A blank name is skipped, an ingredient named twice
-     * with the same unit is added up, with different units it is refused.
+     * Replace a recipe's ingredient lines with what the form sent ( see IngredientLines::save )
      *
-     * @param      int    $recipe_id  recipe
-     * @param      int    $family_id  family
-     * @param      array  $rows       rows of [ name, quantity, unit ]
+     * @param      array  $rows  rows of [ name, quantity, unit, essential ]
      *
      * @return     array  error messages, empty when saved
      */
     public static function saveLines(int $recipe_id, int $family_id, array $rows): array
     {
-        $errors = [];
-        $lines = [];
-
-        foreach ($rows as $row) {
-            $name = trim((string) ($row['name'] ?? ''));
-            if ($name === '') {
-                continue;
-            }
-            $quantity = max(0.0, (float) ($row['quantity'] ?? 0));
-            $unit = substr(trim((string) ($row['unit'] ?? '')), 0, 12);
-            $key = mb_strtolower($name);
-
-            if (!isset($lines[$key])) {
-                $lines[$key] = ['name' => $name, 'quantity' => $quantity, 'unit' => $unit];
-            } elseif ($lines[$key]['unit'] === $unit) {
-                $lines[$key]['quantity'] += $quantity;
-            } else {
-                $errors[] = $name . ' is listed twice with different units';
-            }
-        }
-
-        if ($errors) {
-            return $errors;
-        }
-
-        Application::$app->db->transaction(function () use ($recipe_id, $family_id, $lines) {
-            $delete = self::prepare("DELETE FROM recipe_ingredients WHERE recipe_id = :recipe_id");
-            $delete->bindValue(':recipe_id', $recipe_id);
-            $delete->execute();
-
-            $insert = self::prepare("INSERT INTO recipe_ingredients (recipe_id, ingredient_id, quantity, unit)
-                                     VALUES (:recipe_id, :ingredient_id, :quantity, :unit)
-                                     ON DUPLICATE KEY UPDATE quantity = VALUES(quantity), unit = VALUES(unit)");
-            foreach ($lines as $line) {
-                $insert->bindValue(':recipe_id', $recipe_id);
-                $insert->bindValue(':ingredient_id', Ingredient::findOrCreate($family_id, $line['name']));
-                $insert->bindValue(':quantity', $line['quantity']);
-                $insert->bindValue(':unit', $line['unit']);
-                $insert->execute();
-            }
-        });
-
-        return [];
+        return IngredientLines::save('recipe_ingredients', 'recipe_id', $recipe_id, $family_id, 'essential', 0, $rows);
     }
 }

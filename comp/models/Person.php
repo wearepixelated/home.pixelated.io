@@ -12,6 +12,8 @@
 
 namespace homeadmin\models;
 
+use homeadmin\models\planning\Units;
+
 use homeadmin\core\db\FamilyModel;
 use homeadmin\core\Input;
 
@@ -37,6 +39,7 @@ class Person extends FamilyModel
     public int $need_allium_free = 0;
     public int $need_low_fodmap = 0;
     public int $active = 1;
+    public int $plates = 0;   // is given plates ( Plate ) instead of the family recipe by default
 
     public static function tableName(): string
     {
@@ -45,7 +48,7 @@ class Person extends FamilyModel
 
     public function attributes(): array
     {
-        return ['family_id', 'user_id', 'name', 'kind', 'serving', 'hue', 'photo', 'eats', 'need_gluten_free', 'need_garlic_free', 'need_allium_free', 'need_low_fodmap', 'active'];
+        return ['family_id', 'user_id', 'name', 'kind', 'serving', 'hue', 'photo', 'eats', 'need_gluten_free', 'need_garlic_free', 'need_allium_free', 'need_low_fodmap', 'active', 'plates'];
     }
 
     public function assigners(): array
@@ -80,14 +83,9 @@ class Person extends FamilyModel
         $this->serving = Input::text($input, 'serving', 5);
         $this->hue = Input::text($input, 'hue', 5);
         $this->eats = isset(Diet::LEVELS[Input::text($input, 'eats', 12)]) ? Input::text($input, 'eats', 12) : 'vegan';
-        foreach (array_keys(Diet::FLAGS) as $flag) {
-            $this->{'need_' . $flag} = (int) isset($input['flags'][$flag]);
-        }
-        // no alliums means no garlic, so a person who needs the first needs the second
-        if ($this->need_allium_free) {
-            $this->need_garlic_free = 1;
-        }
+        // the diet switches that used to be here are the diet buttons now ( DietPresets ): they put ingredients in the avoid list, and people.need_* is no longer read from the form
         $this->active = (int) isset($input['active']);
+        $this->plates = (int) isset($input['plates']);
         $this->normalise();
     }
 
@@ -116,7 +114,7 @@ class Person extends FamilyModel
      */
     public static function forFamily(int $family_id, bool $all = false): array
     {
-        $statement = self::query($family_id, "SELECT id, user_id, name, kind, serving, hue, photo, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap, active FROM people
+        $statement = self::query($family_id, "SELECT id, user_id, name, kind, serving, hue, photo, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap, active, plates FROM people
                                     WHERE {family}" . ($all ? '' : ' AND active = 1') . "
                                     ORDER BY kind ASC, id ASC LIMIT 50");
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
@@ -131,44 +129,27 @@ class Person extends FamilyModel
     }
 
     /**
-     * Each person's avoided ingredients, for the people given
+     * Each person's avoided ingredients with why, any allowance, and which diets have a fix for them ( what Diet needs to tell a block from a swap )
      *
-     * @param      int[]  $person_ids  people
-     *
-     * @return     array  person id => [ ingredient id => ingredient name ]
+     * @return     array  person id => [ ingredient id => row ( name, reasons, max_quantity, max_unit, fodmap_limit, fodmap_unit, fixes, weights ) ]
      */
-    public static function avoidsFor(array $person_ids): array
+    public static function avoidRowsFor(array $person_ids): array
     {
         $person_ids = array_values(array_map('intval', $person_ids));
         if (!$person_ids) {
             return [];
         }
-        $statement = self::prepare("SELECT pa.person_id, i.id, i.name FROM person_avoids pa JOIN ingredients i ON i.id = pa.ingredient_id
-                                    WHERE pa.person_id IN (" . implode(',', $person_ids) . ") ORDER BY i.name");
+        $statement = self::prepare("SELECT pa.person_id, pa.ingredient_id, i.name, pa.reasons, pa.max_quantity, pa.max_unit, i.fodmap_limit, i.fodmap_unit,
+                                           (SELECT GROUP_CONCAT(f.flag) FROM ingredient_fixes f WHERE f.ingredient_id = i.id) AS fixes,
+                                           (SELECT GROUP_CONCAT(CONCAT(w.unit, '=', w.grams) SEPARATOR ';') FROM ingredient_weights w WHERE w.ingredient_id = i.id) AS weights
+                                    FROM person_avoids pa JOIN ingredients i ON i.id = pa.ingredient_id
+                                    WHERE pa.person_id IN (" . implode(',', $person_ids) . ") ORDER BY i.name LIMIT 5000");
         $statement->execute();
         $out = [];
         foreach ($statement->fetchAll(\PDO::FETCH_ASSOC) as $row) {
-            $out[(int) $row['person_id']][(int) $row['id']] = $row['name'];
+            $out[(int) $row['person_id']][(int) $row['ingredient_id']] = $row;
         }
         return $out;
-    }
-
-    /**
-     * Add an ingredient to what a person avoids. Both must be this family's ( checked here, not trusted from the form ).
-     */
-    public static function addAvoid(int $family_id, int $person_id, int $ingredient_id): bool
-    {
-        return (bool) self::query($family_id, "INSERT IGNORE INTO person_avoids (person_id, ingredient_id)
-                                    SELECT p.id, i.id FROM people p JOIN ingredients i ON i.family_id = p.family_id
-                                    WHERE p.id = :person_id AND i.id = :ingredient_id AND {family:p}",
-                                  ['person_id' => $person_id, 'ingredient_id' => $ingredient_id]);
-    }
-
-    public static function removeAvoid(int $family_id, int $person_id, int $ingredient_id): bool
-    {
-        return (bool) self::query($family_id, "DELETE pa FROM person_avoids pa JOIN people p ON p.id = pa.person_id
-                                    WHERE pa.person_id = :person_id AND pa.ingredient_id = :ingredient_id AND {family:p}",
-                                  ['person_id' => $person_id, 'ingredient_id' => $ingredient_id]);
     }
 
     /**
@@ -180,10 +161,10 @@ class Person extends FamilyModel
      */
     public static function needsOf(array $people): array
     {
-        $avoids = self::avoidsFor(array_column($people, 'id'));
+        $avoids = self::avoidRowsFor(array_column($people, 'id'));
         $out = [];
         foreach ($people as $person) {
-            $out[(int) $person['id']] = self::need($person, array_keys($avoids[(int) $person['id']] ?? []));
+            $out[(int) $person['id']] = self::need($person, $avoids[(int) $person['id']] ?? []);
         }
         return $out;
     }
@@ -191,18 +172,49 @@ class Person extends FamilyModel
     /**
      * What this person needs from a meal, as a Diet need ( with the ingredients they avoid )
      *
+     * Each avoided ingredient becomes an entry ( Diet::avoidEntry ): at any amount when a non-FODMAP button or the person picked it, otherwise by amount. The allowance is what
+     * the person eats in one serving, the recipe's amounts are for an adult, so the limit is divided by the person's serving ( a child at half a serving may have twice as much on the line ).
+     *
      * @param      array  $row    a row from forFamily()
-     * @param      int[]  $avoid  ingredient ids from avoidsFor()
+     * @param      array  $avoid  rows from avoidRowsFor() ( ingredient id => row )
      */
     public static function need(array $row, array $avoid = []): array
     {
+        $serving = max(0.05, (float) ($row['serving'] ?? 1));
+        $entries = [];
+        $tags = [];
+        foreach ($avoid as $id => $r) {
+            $parts = [];
+            [$quantity, $unit] = $r['max_quantity'] !== null ? [$r['max_quantity'], $r['max_unit']] : [$r['fodmap_limit'], $r['fodmap_unit']];
+            foreach (array_filter(explode(',', (string) $r['reasons'])) as $reason) {
+                if ($reason === 'manual') {
+                    $parts['manual'] = ['dose' => false, 'limit' => null, 'unit' => ''];
+                    continue;
+                }
+                $flag = DietPresets::FIX_FLAG[$reason];
+                $dose = in_array($reason, ['fodmap', 'fodmap_mod'], true);
+                $parts[$flag] = ['dose' => $dose, 'limit' => $dose && $quantity !== null ? (float) $quantity / $serving : null, 'unit' => $dose && $quantity !== null ? (string) $unit : ''];
+                foreach (DietPresets::PRESETS as $p) {
+                    if ($p['reason'] === $reason) {
+                        $tags[] = $p['flag'];
+                    }
+                }
+            }
+            $weights = [];
+            foreach (array_filter(explode(';', (string) ($r['weights'] ?? ''))) as $pair) {
+                [$weight_unit, $grams] = array_pad(explode('=', $pair, 2), 2, '0');
+                $weights[$weight_unit] = (float) $grams;
+            }
+            $entries[(int) $id] = Diet::avoidEntry($parts, array_filter(explode(',', (string) ($r['fixes'] ?? ''))), $weights);
+        }
         return Diet::make([
             'eats' => $row['eats'] ?? 'vegan',
             'gluten_free' => $row['need_gluten_free'] ?? 0,
             'garlic_free' => $row['need_garlic_free'] ?? 0,
             'allium_free' => $row['need_allium_free'] ?? 0,
             'low_fodmap' => $row['need_low_fodmap'] ?? 0,
-            'avoid' => $avoid,
+            'avoid' => $entries,
+            'tags' => $tags,
         ]);
     }
 }

@@ -23,6 +23,7 @@ class Family extends DbModel
     public int $id = 0;
     public string $name = '';
     public int $repeat_gap = 7;
+    public int $plate_max_per_week = 2;
     public int $week_start_day = 1;
     public string $lunch_time = '12:00:00';
     public string $dinner_time = '17:00:00';
@@ -34,7 +35,7 @@ class Family extends DbModel
 
     public function attributes(): array
     {
-        return ['name', 'repeat_gap', 'week_start_day', 'lunch_time', 'dinner_time'];
+        return ['name', 'repeat_gap', 'plate_max_per_week', 'week_start_day', 'lunch_time', 'dinner_time'];
     }
 
     public function assigners(): array
@@ -44,7 +45,7 @@ class Family extends DbModel
 
     public function labels(): array
     {
-        return ['name' => 'Family name', 'repeat_gap' => 'Days before a recipe repeats'];
+        return ['name' => 'Family name', 'repeat_gap' => 'Days before a recipe repeats', 'plate_max_per_week' => 'Most times a plate is served in a week'];
     }
 
     public function rules()

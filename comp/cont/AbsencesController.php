@@ -50,6 +50,15 @@ class AbsencesController extends HomeController
         ]);
     }
 
+    /**
+     * Where to go after saving or removing: back to a person's Away tab when it came from there, else the Away page. Only that one shape of address is accepted.
+     */
+    private function back(): string
+    {
+        $back = $this->text('back', 40);
+        return preg_match('/^\/person\?id=\d+&tab=away$/', $back) ? $back : '/absences';
+    }
+
     public function create(): string
     {
         $this->guard();
@@ -57,7 +66,7 @@ class AbsencesController extends HomeController
         $person_id = $this->int('person_id');
         $people = array_column(Person::forFamily($this->family()), 'id');
         if (!in_array($person_id, array_map('intval', $people), true)) {
-            return $this->go('/absences', null, 'Pick who is away');
+            return $this->go($this->back(), null, 'Pick who is away');
         }
 
         $absence = new Absence();
@@ -69,11 +78,11 @@ class AbsencesController extends HomeController
 
         if (!$absence->validate() || !$absence->check()) {
             $field = array_key_first($absence->errors);
-            return $this->go('/absences', null, 'Not saved: ' . $absence->getFirstError($field));
+            return $this->go($this->back(), null, 'Not saved: ' . $absence->getFirstError($field));
         }
 
         $absence->create();
-        return $this->go('/absences', 'Saved');
+        return $this->go($this->back(), 'Saved');
     }
 
     /**
@@ -102,6 +111,6 @@ class AbsencesController extends HomeController
     {
         $this->guard();
         Absence::remove($this->family(), $this->int('id'));
-        return $this->go('/absences', 'Removed');
+        return $this->go($this->back(), 'Removed');
     }
 }

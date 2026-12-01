@@ -14,6 +14,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 ADMIN="${1:-root}"
+# Run it as an account that can GRANT ( root ). As anyone else the schema runs, then CREATE/ALTER USER rotates the app password and GRANT fails before .env is rewritten: the app is locked out until the DB password is set back to the one in .env.
 ENV_FILE="${ENV_FILE:-$ROOT/.env}"
 APP_DB="home_pixelated_io"
 APP_USER="home_pixelated_io"

@@ -1,0 +1,87 @@
+// A person's own page: the large header, the tabs, and the ingredient selector. People list cards too. Colours come from the tokens, never a hex.
+
+// ---- the people list
+.people-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: var(--s5); align-items: stretch; }
+.pcard { display: flex; flex-direction: column; gap: var(--s3); padding: var(--s5) var(--s6); background: var(--surface); border-radius: var(--r-lg); border-top: 8px solid var(--p); text-decoration: none; color: inherit; transition: transform .15s ease; }
+.pcard:hover { transform: translateY(-2px); }
+.pcard-top { display: flex; align-items: center; gap: var(--s4); }
+.pcard .badge { --badge: 72px; }
+.pcard h2 { font-size: var(--t-h3); }
+.pcard .sub { display: block; color: var(--muted); font-size: var(--t-small); }
+.pcard .chips { gap: var(--s2); }
+.pcard .stat { margin-top: auto; display: grid; gap: var(--s1); justify-items: start; color: var(--muted); font-size: var(--t-small); padding-top: var(--s3); border-top: 2px solid var(--line); }   // two rows: what they avoid, then whether they are here. margin-top:auto holds it at the bottom of the card, so the pills above can wrap and grow
+.pcard.add { margin-bottom: 0; max-width: none; border: 3px dashed var(--line); background: transparent; justify-content: center; color: var(--muted); }   // a plain box, so it stretches to the height of the person cards beside it
+.pcard.add > details > summary { list-style: none; cursor: pointer; display: grid; justify-items: center; gap: var(--s2); text-align: center; }
+.pcard.add > details > summary::-webkit-details-marker { display: none; }
+.pcard.add:has(details[open]) { grid-column: 1 / -1; background: var(--surface); border-style: solid; }
+.headsup { display: inline-flex; align-items: center; gap: var(--s1); color: var(--orange); font-weight: 600; }
+.headsup .icon { width: 16px; height: 16px; }
+
+// ---- the header and the tabs
+.phead { display: grid; grid-template-columns: auto 1fr auto; gap: var(--s5); align-items: center; padding: var(--s5) var(--s6); background: var(--surface); border-radius: var(--r-lg); border-top: 8px solid var(--p); }
+.phead .badge { --badge: 112px; }
+.phead h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.phead .meta { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+.phead .line { color: var(--muted); margin-top: var(--s2); }
+@media (max-width: 720px) { .phead { grid-template-columns: auto 1fr; } .phead .actions { grid-column: 1 / -1; } .phead .badge { --badge: 80px; } }
+.tabs { display: flex; gap: var(--s2); overflow-x: auto; padding: var(--s3) 0; }
+.tabs a, .tabs .soon { display: inline-flex; align-items: center; gap: var(--s2); min-height: 52px; padding: 0 var(--s5); border-radius: 999px; border: 2px solid var(--line); text-decoration: none; color: var(--text); font: 600 var(--t-body)/1 var(--display); white-space: nowrap; }
+.tabs a:hover { background: var(--surface); }
+.tabs a[aria-selected="true"] { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+.tabs .count { font: 600 var(--t-small)/1 var(--body); opacity: .8; }
+.tabs .soon { opacity: .5; border-style: dashed; cursor: default; }
+.away-add { padding-top: var(--s4); border-top: 2px solid var(--line); }
+.away-add h3 { font: 600 var(--t-lead)/1.2 var(--display); }
+.absence { display: flex; justify-content: space-between; align-items: center; gap: var(--s4); padding: var(--s4); background: var(--raised); border-radius: var(--r); flex-wrap: wrap; }
+.absence b { display: block; font: 700 var(--t-lead)/1.2 var(--display); }
+
+// ---- the diet buttons
+.presets .chips { gap: var(--s2); }
+.presets form.inline { display: contents; }
+.presets .chip .cnt { margin-left: var(--s1); font: 400 var(--t-small)/1 var(--body); opacity: .8; }
+.presets .chip[data-part="some"] { border-style: dashed; }
+
+// ---- the ingredient selector
+.picker { display: grid; gap: var(--s4); }
+.picker-tools { display: grid; gap: var(--s3); position: sticky; top: 0; z-index: 5; background: var(--bg); padding: var(--s3) 0; }
+.legend { display: flex; flex-wrap: wrap; gap: var(--s4); color: var(--muted); font-size: var(--t-small); align-items: center; margin: 0; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: var(--s1); vertical-align: -1px; background: var(--muted); }
+.dot.high { background: var(--rose); } .dot.moderate { background: var(--orange); } .dot.low { background: var(--green); }
+.group { background: var(--surface); border-radius: var(--r-lg); overflow: clip; }
+.group[hidden] { display: none; }
+.group > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: var(--s2) var(--s4); align-items: center; padding: var(--s4) var(--s5); }
+.group > summary::-webkit-details-marker { display: none; }
+.group h3 { font: 700 var(--t-h3)/1.2 var(--display); }
+.group .gsub { display: block; color: var(--muted); font-size: var(--t-small); }
+.bar { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: var(--raised); overflow: hidden; display: flex; }
+.bar i { display: block; height: 100%; opacity: .85; } .bar .a { background: var(--rose); } .bar .s { background: var(--orange); }
+.gtools { display: flex; gap: var(--s2); padding: 0 var(--s5) var(--s3); flex-wrap: wrap; }
+.gtools form { display: contents; }
+.gtools .btn { min-height: 44px; padding: 0 var(--s4); font-size: var(--t-body); }
+.irows { list-style: none; margin: 0; padding: 0 var(--s3) var(--s3); display: grid; gap: var(--s1); }
+.irow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s2) var(--s4); align-items: start; padding: var(--s3); border-radius: var(--r); }
+.irow:hover { background: var(--raised); }
+.irow[hidden] { display: none; }
+.iname { font: 600 var(--t-lead)/1.2 var(--display); }
+.imeta { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; color: var(--muted); font-size: var(--t-small); margin-top: var(--s1); }
+.badge-r { padding: 1px var(--s2); border-radius: 999px; background: var(--raised); border: 1px solid var(--line); }
+.ipick { display: grid; gap: var(--s2); justify-items: end; }
+.seg { display: inline-flex; border: 2px solid var(--line); border-radius: 999px; overflow: hidden; }
+.seg button { min-height: 44px; padding: 0 var(--s4); border: 0; background: transparent; color: var(--muted); font: 600 var(--t-body)/1 var(--display); cursor: pointer; }
+.seg button + button { border-left: 2px solid var(--line); }
+.seg button:first-child { border-radius: 999px 0 0 999px; }   // the selected ring ( an inset shadow ) must curve with the track at both ends
+.seg button:last-child { border-radius: 0 999px 999px 0; }
+.seg button:hover { color: var(--text); }
+.seg button[aria-pressed="true"] { font-weight: 800; }
+.seg button[aria-pressed="true"][value="avoid"] { background: color-mix(in srgb, var(--rose) 22%, transparent); color: var(--rose); box-shadow: inset 0 0 0 2px var(--rose); }
+.seg button[aria-pressed="true"][value="some"] { background: color-mix(in srgb, var(--orange) 22%, transparent); color: var(--orange); box-shadow: inset 0 0 0 2px var(--orange); }
+.seg button[aria-pressed="true"][value="ok"] { background: color-mix(in srgb, var(--green) 22%, transparent); color: var(--green); box-shadow: inset 0 0 0 2px var(--green); }
+.some-amount { display: none; gap: var(--s2); align-items: center; padding: var(--s2) var(--s3); background: var(--bg); border-radius: var(--r); flex-wrap: wrap; }
+.irow[data-state="some"] .some-amount { display: flex; }
+.some-amount .field { min-height: 44px; width: 6.5rem; }
+.some-amount select.field { width: 7rem; }
+.some-amount .btn { min-height: 44px; padding: 0 var(--s4); font-size: var(--t-body); }
+.some-amount .hint { margin: 0; }
+.more-link { text-align: center; color: var(--muted); }
+@media (max-width: 720px) { .irow { grid-template-columns: 1fr; } .ipick { justify-items: stretch; } .seg { width: 100%; } .seg button { flex: 1; } }
+.irow.is-saving { opacity: .6; }

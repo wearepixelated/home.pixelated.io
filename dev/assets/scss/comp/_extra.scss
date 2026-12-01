@@ -202,6 +202,18 @@ fieldset.needs legend { padding: 0; }
 .avoid-set .chip .icon { width: 18px; height: 18px; }
 .avoid-add { display: flex; gap: var(--s2); }
 .avoid-add .field { flex: 1; }
+// diet buttons: a chip that shows how many of its ingredients are selected. Partly selected has a dashed edge, all selected is the filled chip.
+.diet-buttons form.inline { display: contents; }
+.diet-buttons .chip .count { margin-left: var(--s1); font-weight: 400; opacity: .8; }
+.diet-buttons .chip[data-part="some"] { border-style: dashed; }
+.fold-inner { margin-top: var(--s3); }
+.fold-inner .fold-head { padding: var(--s3) var(--s4); font-size: var(--t-lead); }
+.fold-inner .chips { margin-top: var(--s3); }
+.allowances { display: grid; gap: var(--s3); margin-top: var(--s3); }
+.allow-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); max-height: 26rem; overflow: auto; }
+.allow-list li { display: grid; grid-template-columns: minmax(0, 1fr) 7rem 6rem; gap: var(--s2); align-items: center; }
+.allow-list .name { font-weight: 600; }
+.allow-list .name small { display: block; font-weight: 400; }
 @media (max-width: 560px) { .people-grid { grid-template-columns: 1fr; } .flags { grid-template-columns: 1fr; } }
 
 // ---- Ingredients
@@ -211,6 +223,15 @@ fieldset.needs legend { padding: 0; }
 .ing-edit { min-height: 72px; }
 .ing-edit .field { min-height: 52px; font-size: var(--t-body); }
 .ing-edit .name { font: 600 var(--t-lead)/1.2 var(--display); }
+// the diet facts page: the same rows as the aisle page. The name has a line to itself, the controls sit under it, each with its label
+.ing-edit.diet-edit, .rows .ing-edit.diet-edit { grid-template-columns: 1fr; gap: var(--s3); padding-block: var(--s3); }
+.diet-edit .name small { display: block; font-weight: 400; font-size: var(--t-small); margin-top: var(--s1); }
+.diet-controls { display: grid; grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--s3); align-items: end; }
+.diet-edit .mini { display: grid; gap: var(--s1); }
+.diet-edit .mini > span:first-child { font: 600 var(--t-small)/1.2 var(--display); color: var(--muted); }
+.diet-edit .mini-switch { justify-items: start; }
+.diet-edit .limit-pair { display: grid; grid-template-columns: minmax(0, 1fr) 118px; gap: var(--s2); }
+@media (max-width: 900px) { .diet-controls { grid-template-columns: 1fr 1fr; } .diet-edit .mini-switch, .diet-edit .limit { grid-column: 1 / -1; } }
 @media (max-width: 800px) { .rows-head { display: none; } .ing-edit { grid-template-columns: 1fr 1fr; } .ing-edit .name { grid-column: 1 / -1; } }
 
 // ---- Away grid: a dot is a button ( a 44px target around the 22px dot )
@@ -360,6 +381,7 @@ fieldset.needs legend { padding: 0; }
 // the issues line: the triangle and a few words ( "Holly can't: gluten, alliums" ), one line, ellipsis if it is too long; the hover has all of it
 .meal .m-flag { display: flex; align-items: center; gap: var(--s1); max-width: 100%; min-width: 0; height: 20px; color: var(--green); cursor: help; font: 600 var(--t-small)/1 var(--body); }
 .meal .m-flag.is-red { color: var(--rose); }
+.meal .m-flag.is-swap { color: var(--orange); }   // fine once something is swapped or left out: the same heads-up colour as the shopping list note
 .meal .m-flag .icon { flex: none; width: 16px; height: 16px; }
 .meal .m-flag-text { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .meal .m-flag-pop { top: calc(100% + var(--s1)); left: 0; right: auto; }
@@ -371,11 +393,11 @@ fieldset.needs legend { padding: 0; }
 .meal .m-flag:hover, .meal .m-flag:focus { z-index: 6; }
 
 // ---- Recipe form
-.recipe-form { display: flex; flex-direction: column; gap: var(--s5); max-width: 960px; margin-top: var(--s5); }
+.recipe-form { display: flex; flex-direction: column; gap: var(--s5); width: 100%; margin-top: var(--s5); }   // the same width as the Photos section above it: the page column sets the limit
 .recipe-form .person-card { border-top-color: var(--line); }
 .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
 .switches { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s6); }
-.ing-head, .ing-line { display: grid; grid-template-columns: minmax(0, 1fr) 120px 150px 52px; gap: var(--s3); align-items: center; }
+.ing-head, .ing-line { display: grid; grid-template-columns: minmax(0, 1fr) 120px 150px 170px 52px; gap: var(--s3); align-items: center; }
 .ing-head { padding: 0 var(--s1); color: var(--muted); font: 600 var(--t-small)/1 var(--display); }
 .ing-lines { display: flex; flex-direction: column; gap: var(--s2); }
 .ing-line .field { min-height: 52px; font-size: var(--t-body); }
@@ -384,7 +406,7 @@ fieldset.needs legend { padding: 0; }
 .ing-clear .icon { width: 20px; height: 20px; }
 .recipe-form textarea.field { min-height: 280px; line-height: 1.5; }
 .recipe-actions { display: flex; gap: var(--s3); padding-bottom: var(--s6); }
-.danger-zone { max-width: 960px; margin-bottom: var(--s7); }
+.danger-zone { margin-bottom: var(--s7); }   // the page column sets the width, like every other section
 .btn-danger { border-color: var(--rose); color: var(--rose); }
 .btn-danger:hover, .btn-danger:focus-visible { background: var(--rose); color: var(--rose-ink); }
 @media (max-width: 800px) { .grid-3 { grid-template-columns: 1fr; } .ing-head { display: none; } .ing-line { grid-template-columns: 1fr 1fr; } .ing-line input:first-of-type { grid-column: 1 / -1; } }

@@ -1,0 +1,4495 @@
+{
+ "Allspice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Almond milk": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; check the label on a made product."
+ },
+ "Almonds": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 12.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 12 g. About 10 almonds is low.",
+  "status": "sourced"
+ },
+ "Asafetida": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": 0.25,
+  "fodmap_unit": "tsp",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP up to about 1/4 tsp ( 2 g ) per serving, high above that. Counted as gluten free: buy gluten-free asafetida, as much hing is cut with wheat flour. Used in place of onion and garlic.",
+  "status": "unsure"
+ },
+ "Asparagus": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "High FODMAP ( cauliflower: mannitol; asparagus: fructans; mushrooms: mannitol )."
+ },
+ "Asparagus spears": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "High FODMAP ( cauliflower: mannitol; asparagus: fructans; mushrooms: mannitol )."
+ },
+ "Aubergine": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: foodisgood.com, fodmapeveryday.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Avocado": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 30,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 30 g per serving; moderate above that. Secondary sources: monashfodmap.com blog ( 1/8 avocado ), fodmapeveryday.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Baby aubergine": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: foodisgood.com, fodmapeveryday.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Baby new potatoes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Baby spinach": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 38.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 38 g. ",
+  "status": "sourced"
+ },
+ "Baby sweetcorn": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Baguette": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Baked beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Baking potato": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Balsamic vinegar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a tablespoon, moderate in more."
+ },
+ "Banana": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; larger amounts can be moderate."
+ },
+ "Basil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Basmati rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Bean sprouts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Beetroot": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 20.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 20 g. Low in a small serving, high in a large one.",
+  "status": "sourced"
+ },
+ "Berbere": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Blends often contain garlic and onion powder."
+ },
+ "Bitter melons": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Not well tested: check."
+ },
+ "Black beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Sources conflict: about 40 to 54 g drained is low, moderate above. Rinse. Check the can for onion or garlic.",
+  "status": "unsure"
+ },
+ "Black olives": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Black pepper": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Black peppercorns": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Black-eyed beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Bottle gourd": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Not well tested: check."
+ },
+ "Bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Bread roll": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Broccoli": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: monashfodmap.com blog, fodmapeveryday.com (heads; stalks are higher). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Brown rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Burger bun": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Butter": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Butter beans": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 35.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 35 g. Legumes: check serving size.",
+  "status": "sourced"
+ },
+ "Butternut squash": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 63,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 63 g per serving; moderate above that. Secondary sources: healthylife.com.au, fodmapeveryday.com ( sources differ: 63 to 75 g ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Cabbage": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 94.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 94 g. Low FODMAP in a normal serving; larger amounts can be moderate.",
+  "status": "sourced"
+ },
+ "Cannellini beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Cardamom pod": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Carom seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Carrot": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Cashew nuts": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "GOS and fructans."
+ },
+ "Cauliflower": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "High FODMAP ( cauliflower: mannitol; asparagus: fructans; mushrooms: mannitol )."
+ },
+ "Celery": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Sources conflict widely ( 4 to 74 g ). About 10 g ( under a third of a stalk ) is the most quoted. Mannitol. Leaves are lower.",
+  "status": "unsure"
+ },
+ "Chana dhal": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Chapatti flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Cheddar cheese": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Low at the tested serve of 40 g; secondary sources say it stays low in larger amounts. Flavoured ones may have onion or garlic.",
+  "status": "unsure"
+ },
+ "Cherry tomatoes": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 45,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 45 g per serving; moderate above that. Secondary sources: karlijnskitchen.com, fodmapeveryday.com (Monash retest cut it from 75 g). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Chestnut mushrooms": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: No cremini serving found. Button mushrooms are low only at about 7 g. Oyster mushrooms are low at 75 g.",
+  "status": "unsure"
+ },
+ "Chickpeas": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 42,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 42 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, georgeats.com ( canned, drained: 1/4 cup ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Chilli bean paste": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Fermented broad beans, often with wheat flour and garlic. Check the label."
+ },
+ "Chilli flakes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Chives": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "other",
+  "check": false,
+  "note": "Low FODMAP in normal amounts. Still an allium."
+ },
+ "Chopped tomatoes": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 100,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 100 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, katescarlata.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Cider vinegar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Cinnamon stick": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Coarse gram flour": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Chickpea or lentil flour ( GOS ). Small amounts are fine."
+ },
+ "Coarse semolina": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Coconut milk": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: 1/4 cup ( 60 ml ) low, 1/2 cup moderate per most sources; one says 1/2 cup low. Some brands add inulin.",
+  "status": "unsure"
+ },
+ "Cooked beetroot": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, high in a large one."
+ },
+ "Coriander": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Corn tortillas": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Cornflour": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Cornmeal flour": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Courgette": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 65,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 65 g per serving; moderate above that. Secondary sources: alittlebityummy.com, dietvsdisease.org. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Couscous": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Cucumber": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Cumin seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Curry leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Curry paste": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Pastes usually contain garlic and shallot or onion."
+ },
+ "Curry powder": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: No Monash serving found; blends vary. Many contain garlic or onion powder and some wheat filler: check the label.",
+  "status": "unsure"
+ },
+ "Dark soy sauce": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Not tested. Regular soy sauce is low at about 42 g. Most contain wheat; may add sugar or caramel.",
+  "status": "unsure"
+ },
+ "Desiccated coconut": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; check the label on a made product."
+ },
+ "Dijon mustard": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Double cream": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little lactose, but check the serving size."
+ },
+ "Dried apricots": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Mango and dried apricots are high FODMAP ( excess fructose, sorbitol )."
+ },
+ "Dried cannelloni pasta tubes": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Dried fenugreek leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Small amounts are low."
+ },
+ "Dried green peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Dried Italian mixed herbs": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Dried oregano": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Dried red chillies": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Dried soya mince": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Dried thyme": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Dried wholewheat egg-free noodles": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Edamame beans": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Egg-free noodles": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Fast-acting yeast": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Fenugreek seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Small amounts are low."
+ },
+ "Filo pastry": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Fine semolina": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Finger buns": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Firm tofu": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Flatbread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Flour tortillas": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "French beans": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Fresh coconut": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 48.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 48 g. Low FODMAP in a normal serving; check the label on a made product.",
+  "status": "sourced"
+ },
+ "Fresh cream": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little lactose, but check the serving size."
+ },
+ "Fresh fenugreek leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Small amounts are low."
+ },
+ "Fresh noodles": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Frozen papdi lilva": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes: check serving size."
+ },
+ "Frozen peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Sources conflict: 15 g to 33 g is low, more is moderate to high. No Monash page read. Be cautious.",
+  "status": "unsure"
+ },
+ "Frozen pigeon peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes: check serving size."
+ },
+ "Fruit salts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Garam masala": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Garlic": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": false,
+  "note": "Fructans. The usual thing to swap for garlic-infused oil."
+ },
+ "Garlic-infused olive oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "other",
+  "check": false,
+  "note": "Low FODMAP: fructans do not dissolve in oil. Fine for no garlic, not for no alliums."
+ },
+ "Ghee": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ginger": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Gluten-free baked beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Beans: high FODMAP even though gluten free."
+ },
+ "Gluten-free bread": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: About 2 slices ( 62 g ) of plain white GF bread is low, multigrain is less. Check for inulin, honey, apple, seeds.",
+  "status": "unsure"
+ },
+ "Gluten-free burger buns": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: most are low FODMAP, some contain inulin, honey or chickpea flour."
+ },
+ "Gluten-free pasta": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: About 145 g cooked of plain rice, corn or quinoa pasta is low ( second-hand ). Watch for chickpea, lentil or inulin additions.",
+  "status": "unsure"
+ },
+ "Gluten-free spaghetti": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: most are low FODMAP, some contain inulin, honey or chickpea flour."
+ },
+ "Gluten-free stock cube": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Researched: Gluten free does not mean FODMAP free: most cubes contain onion or garlic. Monash-certified or onion-free cubes only ( Monash stock concentrate blog ).",
+  "status": "unsure"
+ },
+ "Gluten-free wraps": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: most are low FODMAP, some contain inulin, honey or chickpea flour."
+ },
+ "Gnocchi": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Potato, usually with wheat flour."
+ },
+ "Gram flour": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Monash has not tested the flour. Canned chickpeas are about 1/4 cup. Naturally gluten free, but cross-contamination is possible.",
+  "status": "unsure"
+ },
+ "Green beans": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 86.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 86 g. ",
+  "status": "sourced"
+ },
+ "Green chilli sauce": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label for garlic."
+ },
+ "Green chillies": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Green lentils": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 46,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 46 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, alittlebityummy.com ( canned, drained ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Green mango": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Mango and dried apricots are high FODMAP ( excess fructose, sorbitol )."
+ },
+ "Green pepper": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 52.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 52 g. ",
+  "status": "sourced"
+ },
+ "Ground cardamom": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ground cinnamon": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ground coriander": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ground cumin": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ground ginger": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Harissa paste": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Pastes usually contain garlic and shallot or onion."
+ },
+ "Hot red chilli sauce": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Often contains garlic."
+ },
+ "Hummus": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Researched: No serving found for shop hummus ( chickpeas, garlic, tahini ). Home made with garlic oil and 1/4 cup chickpeas per serve is low.",
+  "status": "unsure"
+ },
+ "Iceberg lettuce": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Idli flour": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Chickpea or lentil flour ( GOS ). Small amounts are fine."
+ },
+ "Imli chutney": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Tamarind and dates or jaggery: check."
+ },
+ "Indian bay leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Jaggery": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Secondary sources say about 1/2 tbsp ( 12 g ) is low; no Monash page found.",
+  "status": "unsure"
+ },
+ "Jalapeño peppers": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Jerk seasoning": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Blends usually contain onion and garlic powder."
+ },
+ "Kale": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Kidney beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Sources conflict: about 45 to 100 g drained is low, moderate above. Rinse. Check the can.",
+  "status": "unsure"
+ },
+ "Lasagne sheets": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Lasan chutney": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": false,
+  "note": "A garlic chutney."
+ },
+ "Leek": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "other",
+  "check": true,
+  "note": "Researched: The white bulb is high ( about 10 to 50 g at most ); the green leaves are low up to about 75 g per Monash-based sources.",
+  "status": "unsure"
+ },
+ "Lemon": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Lemon juice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Lettuce": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Lime": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Macaroni": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Malt vinegar": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Secondary sources: fodmapeveryday.com ( no FODMAPs; barley malt, so gluten ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Mango chutney": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Mango, and often onion."
+ },
+ "Maple syrup": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Marrow": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; larger amounts can be moderate."
+ },
+ "Mexican seasoning": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Blends usually contain onion and garlic powder."
+ },
+ "Mint": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Mixed beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Mixed herbs": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Mixed salad leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Mung dhal": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes: low in a small serving ( about 1/4 cup canned, rinsed ), high in a large one."
+ },
+ "Mushrooms": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "High FODMAP ( cauliflower: mannitol; asparagus: fructans; mushrooms: mannitol )."
+ },
+ "Mustard": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Mustard seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Nutritional yeast": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Monash lists it low; the 2 tbsp ( 15 g ) figure is from a commercial blog. Gluten free, check fortified or flavoured ones.",
+  "status": "unsure"
+ },
+ "Oat cream": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Oats are gluten free but are often cross-contaminated. Oat milk is moderate FODMAP."
+ },
+ "Oat milk": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Monash: a 250 ml serve is high. About 100 to 140 ml may be low ( sources conflict ). Oats are often not certified gluten free.",
+  "status": "unsure"
+ },
+ "Olive oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Olives": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Onion": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Fructans, in every kind of onion. Some people can eat some red onion: deselect it per person."
+ },
+ "Pak choi": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, foodisgood.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Paneer cheese": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: About 40 g is low per second-hand sources; one says paneer is untested. Little lactose.",
+  "status": "unsure"
+ },
+ "Panko breadcrumbs": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Parsley": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Parsnip": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Passata": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 72,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 72 g per serving; moderate above that. Secondary sources: karlijnskitchen.com, katescarlata.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Pav bhaji masala powder": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Blends: check the label for onion or garlic powder."
+ },
+ "Peanut butter": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Peanuts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Green peas: low only in a very small serving."
+ },
+ "Peeled plum tomatoes": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 100,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 100 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, katescarlata.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Penne": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Pepper": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Ambiguous name: black pepper or a bell pepper? Pick the right ingredient on the recipe."
+ },
+ "Peppers in jar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; larger amounts can be moderate."
+ },
+ "Pine nuts": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 14.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 14 g. ",
+  "status": "sourced"
+ },
+ "Pineapple": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 140.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 140 g. ",
+  "status": "sourced"
+ },
+ "Pistachios": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "GOS and fructans."
+ },
+ "Pitta bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Pizza base": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Plain flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Plain live set yoghurt": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Lactose."
+ },
+ "Plantain": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; larger amounts can be moderate."
+ },
+ "Pointed gourd": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Not well tested: check."
+ },
+ "Polenta": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Potato": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Pumpkin seeds": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 23.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 23 g. ",
+  "status": "sourced"
+ },
+ "Purple yam": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Not well tested: check."
+ },
+ "Quinoa": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Raisins": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 13.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 13 g. Low in a tablespoon, high in a handful.",
+  "status": "sourced"
+ },
+ "Ras el hanout": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ready-made all-butter puff pastry": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Ready-made béchamel sauce": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Milk and wheat flour, often onion."
+ },
+ "Ready-made tomato sauce": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Usually has onion and garlic."
+ },
+ "Red chilli": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Red chilli powder": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Red lentils": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: About 23 g boiled ( 1/4 cup ) is low; tinned red lentils allow 46 g. Sources conflict ( one says 11 g ).",
+  "status": "unsure"
+ },
+ "Red onion": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Fructans, in every kind of onion. Some people can eat some red onion: deselect it per person."
+ },
+ "Red pepper": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 43,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to about 43 g ( 1/3 cup ) per serving, moderate above ( fructose ). Two recent secondary sources agree; the older Monash-derived sheet says free use. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Red wine vinegar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Red-skinned peanuts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Red-skinned potatoes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice flour": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice noodles": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice paper wrappers": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice vermicelli": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rice vinegar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Ricotta cheese": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 40.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 40 g. Lactose.",
+  "status": "sourced"
+ },
+ "Risotto rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rocket": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Rolled oats": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 52.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 52 g. Oats are gluten free but are often cross-contaminated. Oat milk is moderate FODMAP.",
+  "status": "sourced"
+ },
+ "Rosemary": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sage": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Salt": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Salted butter": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Salted peanuts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sesame oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sesame seeds": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 11.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 11 g. ",
+  "status": "sourced"
+ },
+ "Sev": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Chickpea or lentil flour ( GOS ). Small amounts are fine."
+ },
+ "Sev momra": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Chickpea or lentil flour ( GOS ). Small amounts are fine."
+ },
+ "Silken tofu": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Soft tofu holds more of the soy sugars. Firm tofu is low."
+ },
+ "Smoked paprika": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Soba noodles": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Buckwheat; many soba noodles also contain wheat."
+ },
+ "Soft cornflour tortillas": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: some are part wheat."
+ },
+ "Sorghum flour": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sour cream": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): avoid. Little lactose, but check the serving size.",
+  "status": "sourced"
+ },
+ "Sourdough bread": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: About 2 slices ( about 100 g ) of long-fermented wheat sourdough is low, per secondary sources; sources conflict. Gluten.",
+  "status": "unsure"
+ },
+ "Soy milk": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low if made from soy protein, high if from whole soybeans: check the label."
+ },
+ "Soy sauce": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": 42,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 42 g per serving; low above that. Secondary sources: gourmendfoods.com, fodmapeveryday.com ( about 2 tbsp; brewed with wheat ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Soya yoghurt": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 38,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 38 g per serving; moderate above that. Secondary sources: monashfodmap.com blog, fodmapeveryday.com ( a standard serve is high ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Spaghetti": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Spicy roasted chana dhal snack": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Spinach": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Spring onion (green tops)": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "other",
+  "check": false,
+  "note": "Green tops only: low FODMAP. Still an allium."
+ },
+ "Spring onions": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "The white bulb is high FODMAP. The green tops are separate ( low )."
+ },
+ "Strong white fine flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Sugar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sultanas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): avoid. Low in a tablespoon, high in a handful.",
+  "status": "sourced"
+ },
+ "Sunflower oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sunflower seeds": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 6.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 6 g. ",
+  "status": "sourced"
+ },
+ "Sushi rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Sweet potato": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: healthylife.com.au, fodmapeveryday.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Sweetcorn": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 38,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 38 g per serving; moderate above that. Secondary sources: alittlebityummy.com, healthylife.com.au. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Tahini": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 2,
+  "fodmap_unit": "tbsp",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 2 tbsp per serving; moderate above that. Secondary sources: fodmapeveryday.com, georgeats.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Tamari": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Monash tested soy sauce ( about 42 g low ), not tamari itself. Usually wheat free but some brands contain wheat.",
+  "status": "unsure"
+ },
+ "Tapioca": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Tempeh": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 100.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 100 g. ",
+  "status": "sourced"
+ },
+ "Teriyaki sauce": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Soy sauce ( wheat ) with garlic and sugar."
+ },
+ "Thai green curry paste": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Pastes usually contain garlic and shallot or onion."
+ },
+ "Tinned green lentils": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 46,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 46 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, alittlebityummy.com ( canned, drained ). Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Tomato": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Tomato ketchup": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Often has onion and garlic powder."
+ },
+ "Tomato puree": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 28,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 28 g per serving; moderate above that. Secondary sources: fodmapeveryday.com, katescarlata.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "Tortilla wrap": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Turmeric": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Tuvar dhal": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low."
+ },
+ "Vegan butter": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Vegan cheese": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: No serving found. Cashew bases are likely higher; many add garlic or onion powder and inulin. Check the label.",
+  "status": "unsure"
+ },
+ "Vegan coconut yoghurt": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: A standard serve is low per Monash ( about 125 g ); about 200 g is moderate. Avoid inulin, fruit or sweetener added.",
+  "status": "unsure"
+ },
+ "Vegan mayonnaise": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low FODMAP in a normal serving; check the label on a made product."
+ },
+ "Vegan sausages": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Usually wheat, onion and garlic. Check the label."
+ },
+ "Vegetable oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Vegetable stock": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Researched: Shop stock usually has onion and garlic. Home made without alliums is fine; certified brands exist ( Monash stock blog ).",
+  "status": "unsure"
+ },
+ "Walnuts": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 30.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 30 g. ",
+  "status": "sourced"
+ },
+ "Water": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "White baps": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "White bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "White cabbage": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 75,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP up to 75 g per serving; moderate above that. Secondary sources: fodmapeveryday.com. Not read from the Monash app.",
+  "status": "sourced"
+ },
+ "White poppy seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "White rice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": ""
+ },
+ "Whole dried green mung beans": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes: low in a small serving ( about 1/4 cup canned, rinsed ), high in a large one."
+ },
+ "Whole milk": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Lactose."
+ },
+ "Wholemeal wrap": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. One slice of wheat bread can be low FODMAP; more is not."
+ },
+ "Yellow pepper": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Researched: Low only at about 35 g ( fructose ); stricter than green pepper. Level above that unconfirmed.",
+  "status": "unsure"
+ },
+ "‘00' flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Wheat."
+ },
+ "Apple": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Pear": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Peach": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Nectarine": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Plum": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Cherries": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Watermelon": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Blackberries": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Mango": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Figs": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Dates": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Prunes": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose or sorbitol. A small serving can be low.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Pomegranate": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 38.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 38 g. Low in a small serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Blueberries": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Strawberries": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Raspberries": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Oranges": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Satsumas": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Clementines": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Kiwi": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 150.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 150 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Grapes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Cantaloupe melon": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Papaya": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Rhubarb": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Cranberries": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 13.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 13 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Shallots": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Fructans, like onion.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Pickled onions": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Onion.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Globe artichoke": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "High FODMAP ( fructans or GOS ).",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Jerusalem artichoke": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "High FODMAP ( fructans or GOS ).",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Snow peas": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 17.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 17 g. High FODMAP ( fructans or GOS ).",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Mangetout": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "High FODMAP ( fructans or GOS ).",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Broad beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "High FODMAP ( fructans or GOS ).",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Fennel bulb": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Celeriac": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Pumpkin": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Brussels sprouts": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 38.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 38 g. Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Sugar snap peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): avoid. Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Corn on the cob": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Frozen sweetcorn": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving, higher in a large one.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Savoy cabbage": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 35.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 35 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Red cabbage": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 89.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 89 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Spring greens": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Swede": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Turnip": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 65.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 65 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Radish": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Okra": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 60.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 60 g. Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Chard": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Watercress": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Cavolo nero": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Runner beans": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "New potatoes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Frozen spinach": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Low FODMAP in a normal serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Button mushrooms": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Mannitol.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Shiitake mushrooms": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): avoid. Low in a small serving.",
+  "aisle": "Fruit & veg",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Oyster mushrooms": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "The mushroom that is low FODMAP.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Sundried tomatoes": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving.",
+  "aisle": "Fruit & veg",
+  "extra": true
+ },
+ "Gherkins": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Capers": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Granary bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Wholemeal bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Crumpets": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "English muffins": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Bagels": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Digestive biscuits": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. A slice of wheat bread can be low FODMAP; more is not.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Rye bread": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Rye and wheat. Sourdough rye is lower.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Naan bread": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, often with yoghurt.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Self-raising flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Wholemeal flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Rye flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Spelt flour": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Fusilli": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Tagliatelle": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Orzo": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Vermicelli": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Bulgur wheat": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Barley": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Freekeh": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Weetabix": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Muesli": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat, rye or barley.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Cornflakes": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Corn, but usually made with barley malt.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Oatcakes": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Oats: gluten free in themselves, but not often labelled so.",
+  "aisle": "Bakery",
+  "extra": true
+ },
+ "Rice cakes": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Millet": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Buckwheat": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Gluten-free flour": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: some blends contain inulin or soy flour.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Gluten-free oats": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Check the label: some blends contain inulin or soy flour.",
+  "aisle": "Grains & pasta",
+  "extra": true
+ },
+ "Semi-skimmed milk": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Skimmed milk": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Greek yoghurt": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Custard": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Ice cream": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Milk chocolate": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Cottage cheese": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Some lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Mascarpone": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Some lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Lactose-free milk": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Rice milk": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 200.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 200 g. Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Mozzarella": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Feta": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Parmesan": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Halloumi": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Cream cheese": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): avoid. Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Creme fraiche": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Little or no lactose.",
+  "aisle": "Chilled",
+  "extra": true
+ },
+ "Borlotti beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Haricot beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Split peas": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Soya beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Refried beans": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Legumes ( GOS ). A small serving of canned, rinsed beans can be low.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Puy lentils": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a small serving.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Falafel": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Chickpeas, usually with onion and garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Hazelnuts": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 15.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 15 g. About 10 nuts is low.",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Pecans": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 20.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 20 g. ",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Macadamia nuts": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Brazil nuts": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 40.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 40 g. ",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Chia seeds": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 24.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 24 g. ",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Flaxseeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Poppy seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Worcestershire sauce": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Malt vinegar ( barley ), onion and garlic. Worcestershire sauce also has anchovies: not vegan, check.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "HP sauce": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Malt vinegar ( barley ), onion and garlic. Worcestershire sauce also has anchovies: not vegan, check.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Marmite": {
+  "gluten": 1,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Yeast extract; the UK jar contains wheat.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Gravy granules": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Wheat flour and onion.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Stock cube": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Most contain onion and garlic, some wheat. Check the label.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Pesto": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Garlic, and often cashew or pine nuts.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Sweet chilli sauce": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Contains garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Sriracha": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Contains garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Barbecue sauce": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Usually onion and garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Curry sauce": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Usually onion and garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Hoisin sauce": {
+  "gluten": 1,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": true,
+  "note": "Soy ( wheat ) and garlic.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Piccalilli": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Pickled onion and wheat flour.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Honey": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Agave syrup": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Excess fructose.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Jam": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Depends on the fruit and the sugar.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Marmalade": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Golden syrup": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 7.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 7 g. ",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Treacle": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Horseradish sauce": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Caster sugar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Brown sugar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Icing sugar": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Dark chocolate": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a normal serving; check the label on a made product.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Cocoa powder": {
+  "gluten": 0,
+  "fodmap": "moderate",
+  "fodmap_limit": 8.0,
+  "fodmap_unit": "g",
+  "allium": "none",
+  "check": false,
+  "note": "Monash app via a third-party sheet ( v2.4, may be out of date ): up to 8 g. Low in a normal serving; check the label on a made product.",
+  "aisle": "Tins & dry",
+  "extra": true,
+  "status": "sourced"
+ },
+ "Custard powder": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a normal serving; check the label on a made product.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Baking powder": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a normal serving; check the label on a made product.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Bicarbonate of soda": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in a normal serving; check the label on a made product.",
+  "aisle": "Tins & dry",
+  "extra": true
+ },
+ "Garlic powder": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": false,
+  "note": "Concentrated garlic: the fructans do not cook out.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Garlic granules": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": false,
+  "note": "Concentrated garlic: the fructans do not cook out.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Garlic salt": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "garlic",
+  "check": false,
+  "note": "Concentrated garlic: the fructans do not cook out.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Onion powder": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Concentrated onion.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Onion granules": {
+  "gluten": 0,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": false,
+  "note": "Concentrated onion.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Celery salt": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Low in the pinch used.",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Paprika": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Cayenne pepper": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Mixed spice": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Nutmeg": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Cloves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Bay leaves": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Fresh thyme": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Dill": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Tarragon": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Fennel seeds": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Star anise": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Saffron": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Vanilla extract": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Coconut oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Rapeseed oil": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": false,
+  "note": "",
+  "aisle": "Spices & oils",
+  "extra": true
+ },
+ "Fish fingers": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Breadcrumb coating is wheat. Check the pack: some brands are gluten free.",
+  "aisle": "Frozen",
+  "extra": true
+ },
+ "Oven chips": {
+  "gluten": 0,
+  "fodmap": "low",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Plain potato is low FODMAP in a normal serving. Check the pack: some have a wheat coating or onion or garlic powder.",
+  "aisle": "Frozen",
+  "extra": true
+ },
+ "Pizza": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "onion",
+  "check": true,
+  "note": "Wheat base, and the tomato sauce usually has onion or garlic. Check the pack.",
+  "aisle": "Frozen",
+  "extra": true
+ },
+ "Crackers": {
+  "gluten": 1,
+  "fodmap": "high",
+  "fodmap_limit": null,
+  "fodmap_unit": "",
+  "allium": "none",
+  "check": true,
+  "note": "Wheat. Rice crackers or oatcakes are the low FODMAP alternatives.",
+  "aisle": "Tins & dry",
+  "extra": true
+ }
+}

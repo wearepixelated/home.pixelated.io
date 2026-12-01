@@ -109,6 +109,28 @@ abstract class HomeController extends Controller
     }
 
     /**
+     * Did the page's own script send this ( fetch, with the X-Enhance header ) rather than a form post: it wants to know it worked, not to be sent a page
+     */
+    protected function enhanced(): bool
+    {
+        return ($_SERVER['HTTP_X_ENHANCE'] ?? '') === '1';
+    }
+
+    /**
+     * Like go(), but for a request from the page's own script ( named answer: ShoppingController has its own finish ): an empty 204 when it worked, 422 when it did not. A plain form post still gets the redirect.
+     *
+     * @return     string  nothing to render
+     */
+    protected function answer(string $url, bool $worked = true, ?string $success = null, ?string $fail = null): string
+    {
+        if ($this->enhanced()) {
+            Application::$app->response->statusCode($worked ? 204 : 422);
+            return '';
+        }
+        return $this->go($url, $worked ? $success : null, $worked ? null : ($fail ?? 'That did not work'));
+    }
+
+    /**
      * Flash a message and send the browser on
      *
      * @return     string  nothing to render

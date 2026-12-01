@@ -26,23 +26,12 @@ $controller = Application::$app->controller;
 $back = $is_new ? '/recipes' : '/recipe?id=' . (int) $recipe->id;
 $number = fn($value) => $value === '' || $value === null ? '' : rtrim(rtrim(number_format((float) $value, 3, '.', ''), '0'), '.');
 
-/** One ingredient row: the same markup for every row and for the blank one the "Add" button copies */
-$row = function (array $line, int $i) use ($number) { ?>
-    <div class="ing-line" data-ing-row>
-        <label class="visually-hidden" for="ing-name-<?= $i; ?>">Ingredient <?= $i + 1; ?></label>
-        <input class="field" id="ing-name-<?= $i; ?>" name="ing_name[]" list="ingredient-names" maxlength="100" placeholder="Ingredient" autocomplete="off" value="<?= Ui::e($line['name']); ?>">
-        <label class="visually-hidden" for="ing-qty-<?= $i; ?>">Quantity for ingredient <?= $i + 1; ?></label>
-        <input class="field" id="ing-qty-<?= $i; ?>" name="ing_qty[]" inputmode="decimal" placeholder="Qty" value="<?= Ui::e($number($line['quantity'])); ?>">
-        <label class="visually-hidden" for="ing-unit-<?= $i; ?>">Unit for ingredient <?= $i + 1; ?></label>
-        <select class="field" id="ing-unit-<?= $i; ?>" name="ing_unit[]" data-search="off">
-            <?php $units = Units::CHOICES; if ($line['unit'] !== '' && !in_array($line['unit'], $units, true)) { $units[] = $line['unit']; }
-            foreach ($units as $unit) { ?>
-                <option value="<?= Ui::e($unit); ?>"<?= $line['unit'] === $unit ? ' selected' : ''; ?>><?= $unit === '' ? 'each' : Ui::e($unit); ?></option>
-            <?php } ?>
-        </select>
-        <button class="ing-clear" type="button" data-ing-clear aria-label="Clear this ingredient"><?= Ui::icon('close'); ?></button>
-    </div>
-<?php };
+/** One ingredient row ( shared/ingredient.line.view.php ): the same markup for every row and for the blank one the "Add" button copies */
+$row = function (array $line, int $i) {
+    $prefix = 'ing';
+    $last = 'essential';
+    include Application::$ROOT_DIR . '/comp/views/shared/ingredient.line.view.php';
+};
 
 ?>
 <p class="crumb"><a class="link-grow" href="/recipes">Recipes</a> / <?= $is_new ? 'New' : '<a class="link-grow" href="' . $back . '">' . Ui::e(Recipe::title($recipe->name)) . '</a>'; ?></p>
@@ -187,11 +176,11 @@ $row = function (array $line, int $i) use ($number) { ?>
     <section class="person-card">
         <h2>Ingredients <small class="muted">for one adult</small></h2>
         <?php if ($has_garlic) { ?><p class="note"><b>Has garlic.</b> <?= Ui::e(Recipe::GARLIC_SWAP); ?></p><?php } ?>
-        <div class="ing-head" aria-hidden="true"><span>Ingredient</span><span>Quantity</span><span>Unit</span><span></span></div>
+        <div class="ing-head" aria-hidden="true"><span>Ingredient</span><span>Quantity</span><span>Unit</span><span>If someone avoids it</span><span></span></div>
         <div class="ing-lines" data-ing-lines>
             <?php foreach ($lines as $i => $line) { $row($line, $i); } ?>
         </div>
-        <template data-ing-template><?php $row(['name' => '', 'quantity' => '', 'unit' => ''], 9999); ?></template>
+        <template data-ing-template><?php $row(['name' => '', 'quantity' => '', 'unit' => '', 'essential' => 0], 9999); ?></template>
         <div class="row-actions"><button class="btn" type="button" data-ing-add><?= Ui::icon('plus'); ?>Add an ingredient</button></div>
         <p class="hint">Start typing to pick one you have used before, or type a new one. Empty rows are ignored.</p>
     </section>

@@ -135,4 +135,18 @@ class Absence extends FamilyModel
                                     ORDER BY absences.start_date ASC LIMIT 100");
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
+
+    /**
+     * Each person's absence that includes today or comes next, for a summary line
+     *
+     * @return     array  person id => [ start_date, end_date ]
+     */
+    public static function awayNow(int $family_id): array
+    {
+        $out = [];
+        foreach (self::upcoming($family_id) as $row) {
+            $out[(int) $row['person_id']] ??= ['start_date' => $row['start_date'], 'end_date' => $row['end_date']];
+        }
+        return $out;
+    }
 }

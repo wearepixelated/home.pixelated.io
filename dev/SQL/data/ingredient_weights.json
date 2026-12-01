@@ -1,0 +1,85 @@
+{
+ "Red pepper": {
+  "": 160
+ },
+ "Green pepper": {
+  "": 150
+ },
+ "Chopped tomatoes": {
+  "tin": 400
+ },
+ "Peeled plum tomatoes": {
+  "tin": 400
+ },
+ "Chickpeas": {
+  "tin": 240
+ },
+ "Green lentils": {
+  "tin": 240
+ },
+ "Butter beans": {
+  "tin": 240
+ },
+ "Sesame seeds": {
+  "tsp": 3
+ },
+ "Passata": {
+  "ml": 1.03
+ },
+ "Courgette": {
+  "": 200
+ },
+ "Avocado": {
+  "": 140
+ },
+ "Aubergine": {
+  "": 300
+ },
+ "Baby aubergine": {
+  "": 80
+ },
+ "Soy sauce": {
+  "tbsp": 18,
+  "tsp": 6
+ },
+ "Sweet potato": {
+  "": 200
+ },
+ "Sweetcorn": {
+  "tin": 285,
+  "tbsp": 12
+ },
+ "Tomato puree": {
+  "tbsp": 16
+ },
+ "Soya yoghurt": {
+  "tbsp": 15
+ },
+ "Pumpkin seeds": {
+  "tbsp": 9
+ },
+ "Cherry tomatoes": {
+  "": 15
+ },
+ "Pak choi": {
+  "": 150
+ },
+ "Raisins": {
+  "tbsp": 10
+ },
+ "Pine nuts": {
+  "tbsp": 9
+ },
+ "Beetroot": {
+  "": 80
+ },
+ "Butternut squash": {
+  "": 900
+ },
+ "Sunflower seeds": {
+  "tbsp": 9
+ },
+ "Cabbage": {
+  "": 900
+ }
+}

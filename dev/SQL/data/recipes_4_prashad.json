@@ -983,7 +983,8 @@
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Red-skinned potatoes",
@@ -1281,7 +1282,8 @@
     "qty": 1.5,
     "unit": "clove",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Spinach",
@@ -4974,7 +4976,8 @@
     "qty": 0.25,
     "unit": "",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Coriander",
@@ -5355,7 +5358,8 @@
     "qty": 50.0,
     "unit": "g",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Asparagus spears",
@@ -8174,7 +8178,8 @@
     "qty": 1.25,
     "unit": "clove",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Ginger",

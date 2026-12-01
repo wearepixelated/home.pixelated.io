@@ -18,6 +18,7 @@ use homeadmin\models\Family;
 use homeadmin\models\Person;
 use homeadmin\models\MealPlan;
 use homeadmin\models\planning\Plan;
+use homeadmin\models\planning\RecipeAdapter;
 use homeadmin\models\Ingredient;
 use homeadmin\models\Recipe;
 use homeadmin\models\RecipeImage;
@@ -91,6 +92,20 @@ class RecipesController extends HomeController
             $factor = min(40.0, round($override * 4) / 4);
         }
 
+        // the lines as they are cooked for the people eating: what one of them avoids is swapped, left out, or marked as a problem
+        $eating = array_values(array_filter($view['people'], fn($p) => in_array((int) $p['id'], $eating_ids, true)));
+        $need = Diet::combine(...array_map(fn($p) => $view['person_needs'][(int) $p['id']], $eating));
+        $adapted = RecipeAdapter::adapt($lines, $need, Ingredient::fixesFor($this->family(), array_column($lines, 'ingredient_id')));
+        // the people for whom something had to change: those whose own need a line breaks ( the others eat it as it is )
+        $affected = array_values(array_map(fn($p) => $p['name'], array_filter($eating, function ($p) use ($lines, $view) {
+            foreach ($lines as $line) {
+                if (Diet::judge($view['person_needs'][(int) $p['id']], (int) $line['ingredient_id'], $line)) {
+                    return true;
+                }
+            }
+            return false;
+        })));
+
         $photos = RecipeImage::forRecipe($this->family(), (int) $recipe->id);
         $asked = $this->int('photo');
         $shown = array_values(array_filter($photos, fn($p) => (int) $p['id'] === $asked))[0] ?? $photos[0] ?? null;
@@ -101,6 +116,9 @@ class RecipesController extends HomeController
             'shown' => $shown,
             'versions' => Recipe::versions($this->family(), (int) $recipe->id, $recipe->variant_of),
             'lines' => $lines,
+            'adapted' => $adapted,
+            'eating_names' => array_column($eating, 'name'),
+            'affected_names' => $affected,
             'steps' => Recipe::steps($recipe->method),
             'has_garlic' => Recipe::hasGarlic($lines),
             'people' => $view['people'],
@@ -206,7 +224,7 @@ class RecipesController extends HomeController
             'recipe' => $recipe,
             'bases' => Recipe::basesFor($this->family(), (int) $recipe->id),
             'photos' => $recipe->id ? RecipeImage::forRecipe($this->family(), (int) $recipe->id) : [],
-            'lines' => array_merge($lines, array_fill(0, self::SPARE_ROWS, ['name' => '', 'quantity' => '', 'unit' => ''])),
+            'lines' => array_merge($lines, array_fill(0, self::SPARE_ROWS, ['name' => '', 'quantity' => '', 'unit' => '', 'essential' => 0])),
             'ingredient_names' => array_column(Ingredient::forFamily($this->family()), 'name'),
             'has_garlic' => Recipe::hasGarlic($lines),
         ]);

@@ -1262,7 +1262,8 @@
     "qty": 1,
     "unit": "",
     "aisle": "Fruit & veg",
-    "staple": false
+    "staple": false,
+    "essential": true
    },
    {
     "name": "Potato",

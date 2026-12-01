@@ -22,6 +22,10 @@ Every fact lives in one place. Where a copy is genuinely unavoidable ( a SQL enu
 | Colours, spacing, radii, type sizes | the tokens at the top of `dev/assets/scss/comp/_base.scss` | nowhere: no hex, no loose px in a partial or a view |
 | Icons, badges, dish pictures | `core/Ui.php` | nowhere: a view calls `Ui::icon()`, `Ui::badge()`, `Ui::dish()` |
 | Which recipes are one dish made several ways | `recipes.variant_of` ( one level ), read by `Recipe::dishes()` and `Recipe::versions()` | `"version_of"` in `dev/SQL/data/recipes_*.json`, `build_recipe_seed.py` |
+| Which ingredients have gluten, FODMAP ( and up to what amount ) or alliums, and how each can be swapped or skipped | `ingredients` diet columns and `ingredient_fixes` ( setup_db.sql ), edited on `/ingredients/diet` | `dev/SQL/data/ingredient_flags.json`, `ingredient_fixes.json`, `Ingredient::FODMAP/ALLIUM/STATUS` |
+| What each diet button selects, and why an ingredient is on a person's avoid list | `DietPresets::PRESETS` and `::REASONS` | `person_avoids.reasons` SET in `setup_db.sql`, `Person::need()` |
+| Plate audiences and part roles | `Plate::AUDIENCES`, `Plate::ROLES` | `plates.audience` and `plate_parts.role` ENUMs in `setup_db.sql` |
+| Saving ingredient lines ( a recipe's, a plate's ) | `IngredientLines::save()` | the form row markup is `views/shared/ingredient.line.view.php`, used by both forms |
 | Who is in the family / which rows a user may touch | `Family::id()` and the scoping helper ( below ) | nowhere |
 
 Repeated **markup** becomes a partial in `views/shared/` or a `Ui` method. Repeated **controller steps** become a `HomeController` helper ( `owned()`, `ownedOrNew()`, `missing()`, `go()`, `guard()` ). Every POST form gets its token from `Ui::csrf()`. Repeated **SQL scoping** becomes the shared scoped query ( see "Known debt" ).

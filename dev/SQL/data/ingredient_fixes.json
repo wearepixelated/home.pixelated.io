@@ -1,0 +1,1762 @@
+[
+ {
+  "ingredient": "Garlic",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "1 teaspoon of garlic-infused olive oil for each clove, added with the other oil."
+ },
+ {
+  "ingredient": "Garlic",
+  "flag": "garlic",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "1 teaspoon of garlic-infused olive oil for each clove, added with the other oil."
+ },
+ {
+  "ingredient": "Garlic",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave the garlic out. A pinch of asafetida in the hot oil adds the savoury depth."
+ },
+ {
+  "ingredient": "Onion",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out and add a pinch of asafetida to the hot oil. Extra spring onion green tops add freshness."
+ },
+ {
+  "ingredient": "Onion",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out and add a pinch of asafetida to the hot oil. Extra spring onion green tops add freshness."
+ },
+ {
+  "ingredient": "Red onion",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops for the freshness."
+ },
+ {
+  "ingredient": "Red onion",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops for the freshness."
+ },
+ {
+  "ingredient": "Spring onions",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Spring onion (green tops)",
+  "ratio": 1,
+  "unit": null,
+  "note": "Use only the green tops."
+ },
+ {
+  "ingredient": "Spring onions",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out."
+ },
+ {
+  "ingredient": "Spring onion (green tops)",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out."
+ },
+ {
+  "ingredient": "Chives",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out."
+ },
+ {
+  "ingredient": "Leek",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Use only the green leaves."
+ },
+ {
+  "ingredient": "Leek",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out."
+ },
+ {
+  "ingredient": "Garlic-infused olive oil",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": "Olive oil",
+  "ratio": 1,
+  "unit": null,
+  "note": "Plain olive oil."
+ },
+ {
+  "ingredient": "Vegetable stock",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Use a low FODMAP stock with no onion or garlic, or water with salt and a pinch of asafetida."
+ },
+ {
+  "ingredient": "Vegetable stock",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Use a low FODMAP stock with no onion or garlic, or water with salt and a pinch of asafetida."
+ },
+ {
+  "ingredient": "Gluten-free stock cube",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Use a low FODMAP stock with no onion or garlic, or water with salt and a pinch of asafetida."
+ },
+ {
+  "ingredient": "Gluten-free stock cube",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Use a low FODMAP stock with no onion or garlic, or water with salt and a pinch of asafetida."
+ },
+ {
+  "ingredient": "Ready-made tomato sauce",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Passata",
+  "ratio": 1,
+  "unit": null,
+  "note": "Simmer passata with garlic-infused olive oil instead."
+ },
+ {
+  "ingredient": "Ready-made tomato sauce",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": "Passata",
+  "ratio": 1,
+  "unit": null,
+  "note": "Simmer passata with garlic-infused olive oil instead."
+ },
+ {
+  "ingredient": "Soy sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Tamari",
+  "ratio": 1,
+  "unit": null,
+  "note": "Tamari is soy sauce made without wheat."
+ },
+ {
+  "ingredient": "Dark soy sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Tamari",
+  "ratio": 1,
+  "unit": null,
+  "note": "Tamari is soy sauce made without wheat."
+ },
+ {
+  "ingredient": "Teriyaki sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Tamari",
+  "ratio": 1,
+  "unit": null,
+  "note": "Tamari is soy sauce made without wheat."
+ },
+ {
+  "ingredient": "Malt vinegar",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Rice vinegar",
+  "ratio": 1,
+  "unit": null,
+  "note": "Barley malt is the gluten."
+ },
+ {
+  "ingredient": "Bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "White bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "White bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Sourdough bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Sourdough bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Bread roll",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Bread roll",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Burger bun",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Burger bun",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Finger buns",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Finger buns",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "White baps",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "White baps",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free burger buns",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Pitta bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Pitta bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Flatbread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Flatbread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Flour tortillas",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Flour tortillas",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Tortilla wrap",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Tortilla wrap",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Wholemeal wrap",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Wholemeal wrap",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Penne",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Penne",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Macaroni",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Macaroni",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Lasagne sheets",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Lasagne sheets",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Dried cannelloni pasta tubes",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Dried cannelloni pasta tubes",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Spaghetti",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free spaghetti",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Spaghetti",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free spaghetti",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Egg-free noodles",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Egg-free noodles",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Dried wholewheat egg-free noodles",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Dried wholewheat egg-free noodles",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Fresh noodles",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Fresh noodles",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Rice noodles",
+  "ratio": 1,
+  "unit": null,
+  "note": "Cook to the packet."
+ },
+ {
+  "ingredient": "Couscous",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Couscous",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Baguette",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free baguette, or gluten-free bread."
+ },
+ {
+  "ingredient": "Baguette",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free baguette, or gluten-free bread."
+ },
+ {
+  "ingredient": "Pizza base",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free pizza base."
+ },
+ {
+  "ingredient": "Pizza base",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free pizza base."
+ },
+ {
+  "ingredient": "Plain flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Plain flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Strong white fine flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Strong white fine flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "‘00' flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "‘00' flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Chapatti flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Chapatti flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend."
+ },
+ {
+  "ingredient": "Coarse semolina",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Coarse semolina",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Fine semolina",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Fine semolina",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Filo pastry",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Filo pastry",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Ready-made all-butter puff pastry",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Ready-made all-butter puff pastry",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Panko breadcrumbs",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Panko breadcrumbs",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Gnocchi",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Gnocchi",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version of the same thing."
+ },
+ {
+  "ingredient": "Asafetida",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Gluten-free asafetida: check the label."
+ },
+ {
+  "ingredient": "Baked beans",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free baked beans",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Whole milk",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Almond milk",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Soy milk",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Almond milk",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Plain live set yoghurt",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Vegan coconut yoghurt",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Soya yoghurt",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Vegan coconut yoghurt",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Cashew nuts",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Peanuts",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Pistachios",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Walnuts",
+  "ratio": 1,
+  "unit": null,
+  "note": ""
+ },
+ {
+  "ingredient": "Ricotta cheese",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A lactose-free soft cheese."
+ },
+ {
+  "ingredient": "Celery",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out: it flavours the base but the dish does not rely on it."
+ },
+ {
+  "ingredient": "Shallots",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops.",
+  "extra": true
+ },
+ {
+  "ingredient": "Shallots",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops.",
+  "extra": true
+ },
+ {
+  "ingredient": "Pickled onions",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops.",
+  "extra": true
+ },
+ {
+  "ingredient": "Pickled onions",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out, or use spring onion green tops.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic powder",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic powder",
+  "flag": "garlic",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic granules",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic granules",
+  "flag": "garlic",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic salt",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic salt",
+  "flag": "garlic",
+  "kind": "swap",
+  "swap": "Garlic-infused olive oil",
+  "ratio": 1,
+  "unit": "tsp",
+  "note": "A little garlic-infused olive oil in place of the garlic powder.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic powder",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out. A pinch of asafetida adds the savoury depth.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic granules",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out. A pinch of asafetida adds the savoury depth.",
+  "extra": true
+ },
+ {
+  "ingredient": "Garlic salt",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out. A pinch of asafetida adds the savoury depth.",
+  "extra": true
+ },
+ {
+  "ingredient": "Onion powder",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out. A pinch of asafetida adds the savoury depth.",
+  "extra": true
+ },
+ {
+  "ingredient": "Onion granules",
+  "flag": "allium",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out. A pinch of asafetida adds the savoury depth.",
+  "extra": true
+ },
+ {
+  "ingredient": "Onion powder",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out and add a pinch of asafetida.",
+  "extra": true
+ },
+ {
+  "ingredient": "Onion granules",
+  "flag": "fodmap",
+  "kind": "skip",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Leave it out and add a pinch of asafetida.",
+  "extra": true
+ },
+ {
+  "ingredient": "Granary bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Granary bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Wholemeal bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Wholemeal bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Rye bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Rye bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free bread",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Naan bread",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Naan bread",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free wraps",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Crumpets",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Crumpets",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "English muffins",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "English muffins",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Bagels",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Bagels",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Digestive biscuits",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Digestive biscuits",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Weetabix",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Weetabix",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Muesli",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Muesli",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version.",
+  "extra": true
+ },
+ {
+  "ingredient": "Fusilli",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Fusilli",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Tagliatelle",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Tagliatelle",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Orzo",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Orzo",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Vermicelli",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Vermicelli",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Gluten-free pasta",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Bulgur wheat",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Bulgur wheat",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Barley",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Barley",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Freekeh",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Freekeh",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Quinoa",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Self-raising flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Self-raising flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Wholemeal flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Wholemeal flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Rye flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Rye flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Spelt flour",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Spelt flour",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free flour blend.",
+  "extra": true
+ },
+ {
+  "ingredient": "Semi-skimmed milk",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Lactose-free milk",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Skimmed milk",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Lactose-free milk",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Greek yoghurt",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Vegan coconut yoghurt",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Honey",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Maple syrup",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Agave syrup",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": "Maple syrup",
+  "ratio": 1,
+  "unit": null,
+  "note": "",
+  "extra": true
+ },
+ {
+  "ingredient": "Marmite",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Worcestershire sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "HP sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Hoisin sauce",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Piccalilli",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Gravy granules",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Cornflakes",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Oatcakes",
+  "flag": "gluten",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "A gluten-free version: check the label.",
+  "extra": true
+ },
+ {
+  "ingredient": "Stock cube",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Stock cube",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Gravy granules",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Gravy granules",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Barbecue sauce",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Barbecue sauce",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Curry sauce",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Curry sauce",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Worcestershire sauce",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Worcestershire sauce",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "HP sauce",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "HP sauce",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Piccalilli",
+  "flag": "fodmap",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ },
+ {
+  "ingredient": "Piccalilli",
+  "flag": "allium",
+  "kind": "swap",
+  "swap": null,
+  "ratio": 1,
+  "unit": null,
+  "note": "Look for one with no onion or garlic, or leave it out.",
+  "extra": true
+ }
+]

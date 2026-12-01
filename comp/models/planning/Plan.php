@@ -71,7 +71,7 @@ final class Plan
     /**
      * Everything the planner page draws for a date range
      *
-     * @return     array  people, dates, plan ( "date|slot" => row ), ingredients ( recipe id => [ ingredient id => name ] ), eating ( "date|slot" => [ person id => serving ] ), absences,
+     * @return     array  people, dates, plan ( "date|slot" => row ), ingredients ( recipe id => [ ingredient id => line ] ), eating ( "date|slot" => [ person id => serving ] ), absences,
      *                    person_needs ( person id => Diet need ), needs ( "date|slot" => the Diet need that meal must suit: everyone eating it, plus the week's extras )
      */
     public static function view(int $family_id, string $from, string $to): array
@@ -95,10 +95,10 @@ final class Plan
         }
 
         $plan = MealPlan::between($family_id, $from, $to);
-        // what is in each planned recipe ( id => name ), so a meal can be checked against the ingredients people avoid
+        // what is in each planned recipe ( ingredient id => its line: name, quantity, unit, essential ), so a meal can be checked against the ingredients people avoid, by amount
         $ingredients = [];
         foreach (Recipe::linesFor(array_filter(array_column($plan, 'recipe_id'))) as $recipe_id => $lines) {
-            $ingredients[$recipe_id] = array_column($lines, 'name', 'ingredient_id');
+            $ingredients[$recipe_id] = array_column($lines, null, 'ingredient_id');
         }
 
         return [
