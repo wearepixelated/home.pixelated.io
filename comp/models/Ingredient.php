@@ -43,7 +43,7 @@ class Ingredient extends FamilyModel
     }
 
     /**
-     * Find an ingredient by name ( the unique key is case insensitive ) or make it
+     * Find an ingredient by name ( the unique key is case insensitive ), or by one of its other names ( ingredient_aliases ), or make it
      *
      * @return     int  its id
      */
@@ -52,6 +52,11 @@ class Ingredient extends FamilyModel
         $name = mb_substr(trim(preg_replace('/\s+/', ' ', $name)), 0, 100);
 
         $statement = self::query($family_id, "SELECT id FROM ingredients WHERE {family} AND name = :name", ['name' => $name]);
+        if ($id = $statement->fetch(\PDO::FETCH_COLUMN)) {
+            return (int) $id;
+        }
+
+        $statement = self::query($family_id, "SELECT ingredient_id FROM ingredient_aliases WHERE {family:ingredient_aliases} AND alias = :alias", ['alias' => mb_strtolower($name)]);
         if ($id = $statement->fetch(\PDO::FETCH_COLUMN)) {
             return (int) $id;
         }

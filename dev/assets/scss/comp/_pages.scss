@@ -85,11 +85,11 @@ a.tile:hover { background: var(--raised); }
 .recipe .gallery .thumb { aspect-ratio: 1; border-radius: var(--r-sm); }
 // the edit page: the main photo as a header, then every photo as a tile with its own buttons, then the add form
 .edit-hero { margin: 0 0 var(--s5); }
-// a round pencil on the corner of a recipe's main photo: it opens the photo options ( the edit page's #photos )
+// a round pencil on the bottom right of a recipe's main photo: it opens the photo options ( the edit page's #photos ). Not .photo-edit: that is the people page's.
 .photo-frame { position: relative; }
-.photo-edit { position: absolute; top: var(--s3); right: var(--s3); z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface); border: 2px solid var(--line); color: var(--text); }
-.photo-edit:hover, .photo-edit:focus-visible { background: var(--raised); }
-.photo-edit .icon { width: 22px; height: 22px; }
+.photo-pencil { position: absolute; bottom: var(--s3); right: var(--s3); z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface); border: 2px solid var(--line); color: var(--text); }
+.photo-pencil:hover, .photo-pencil:focus-visible { background: var(--raised); }
+.photo-pencil .icon { width: 22px; height: 22px; }
 .edit-hero .thumb { aspect-ratio: 21 / 8; border-radius: var(--r-lg); }
 .edit-hero .credit { margin-top: var(--s3); }   // the same gap as under the photo on the recipe page
 .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: var(--s5) var(--s4); list-style: none; margin: 0; padding: 0; }

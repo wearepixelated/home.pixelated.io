@@ -721,7 +721,7 @@
     "staple": false
    },
    {
-    "name": "Frozen edamame",
+    "name": "Edamame beans",
     "qty": 50,
     "unit": "g",
     "aisle": "Frozen",
@@ -788,7 +788,7 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 2,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -820,7 +820,7 @@
     "staple": false
    },
    {
-    "name": "Soy yoghurt",
+    "name": "Soya yoghurt",
     "qty": 2,
     "unit": "tbsp",
     "aisle": "Chilled",
@@ -901,7 +901,7 @@
     "staple": false
    },
    {
-    "name": "Beansprouts",
+    "name": "Bean sprouts",
     "qty": 50,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1028,7 +1028,7 @@
     "staple": false
    },
    {
-    "name": "Chickpea flour",
+    "name": "Gram flour",
     "qty": 2,
     "unit": "tbsp",
     "aisle": "Grains & pasta",
@@ -1077,7 +1077,7 @@
     "staple": false
    },
    {
-    "name": "Soy yoghurt",
+    "name": "Soya yoghurt",
     "qty": 2,
     "unit": "tbsp",
     "aisle": "Chilled",
@@ -1291,7 +1291,7 @@
   "method": "Sift the chickpea flour into a bowl, then whisk in the turmeric, a good pinch of salt and enough water to make a smooth batter a smooth, pourable consistency. Leave it to rest for 10 minutes.\nMeanwhile, wash the baby spinach and dice the tomato into small pieces.\nHeat a non-stick frying pan over a medium heat until hot and brush it lightly with vegetable oil.\nPour in a ladleful of batter and tilt the pan to spread it thinly. Cook for 2 to 3 minutes until the surface looks set and the edges lift, then flip and cook the other side for 1 to 2 minutes.\nScatter a handful of spinach and some tomato over one half while the pancake is still in the pan, so the spinach wilts in the heat.\nFold the pancake over, slide it onto a plate and keep warm while you repeat with the remaining batter, oiling the pan each time. Serve hot.",
   "ingredients": [
    {
-    "name": "Chickpea flour",
+    "name": "Gram flour",
     "qty": 70,
     "unit": "g",
     "aisle": "Grains & pasta",
@@ -1358,7 +1358,7 @@
     "staple": false
    },
    {
-    "name": "Frozen edamame",
+    "name": "Edamame beans",
     "qty": 80,
     "unit": "g",
     "aisle": "Frozen",
@@ -1372,7 +1372,7 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 3,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -2642,7 +2642,7 @@
     "staple": false
    },
    {
-    "name": "Ground allspice",
+    "name": "Allspice",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2857,7 +2857,7 @@
     "staple": false
    },
    {
-    "name": "Chickpea flour",
+    "name": "Gram flour",
     "qty": 2,
     "unit": "tbsp",
     "aisle": "Grains & pasta",
@@ -3049,7 +3049,7 @@
     "staple": false
    },
    {
-    "name": "Chilli powder",
+    "name": "Red chilli powder",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -3338,7 +3338,7 @@
     "staple": false
    },
    {
-    "name": "Beansprouts",
+    "name": "Bean sprouts",
     "qty": 60,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3373,7 +3373,7 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 2,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4691,7 +4691,7 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 2,
     "unit": "",
     "aisle": "Fruit & veg",

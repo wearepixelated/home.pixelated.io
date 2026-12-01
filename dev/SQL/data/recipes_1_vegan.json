@@ -168,7 +168,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -235,7 +235,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -475,7 +475,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -859,7 +859,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1106,7 +1106,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1131,7 +1131,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1427,7 +1427,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1473,7 +1473,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1727,7 +1727,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -1815,7 +1815,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -2185,7 +2185,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -2224,7 +2224,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -2929,7 +2929,7 @@
     "staple": false
    },
    {
-    "name": "Berbere spice",
+    "name": "Berbere",
     "qty": 2,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -3440,7 +3440,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 0.25,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -3514,7 +3514,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -4057,7 +4057,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -4198,7 +4198,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",
@@ -4399,7 +4399,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 0.1,
     "unit": "bunch",
     "aisle": "Spices & oils",

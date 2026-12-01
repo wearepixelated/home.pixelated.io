@@ -78,7 +78,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -98,7 +98,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nPut the cabbage, sorghum flour, chapatti flour, yoghurt, salt, sugar, ground coriander, ground cumin, turmeric, cumin seeds and fresh coriander in a large, deep mixing bowl. Mix everything together, working the spices and flour into the cabbage with your fingers and thumbs. Initially add 200ml water and gently mix everything together. Add the rest of the water and combine with your hands using a more whisk-like motion, agitating the batter to make sure all the flour has been incorporated and the spices have fully infused the runny batter. Taste and season to your liking.\nHeat a frying pan on a medium heat for 1½ minutes, then add 1 teaspoon of sunflower oil and a full ladle of batter. Using the back of a spoon, spread the batter into a circular shape, approximately 16cm in diameter. Cook for 1½ minutes or until the pura is flippable. Flip over and fry for 3 minutes. Flip again and fry for a further 2 minutes on each side.\nThe traditional Indian way is to eat this on its own with some jaggery shavings on the side, however I like to serve it piping hot with vagarela beans ( here ) to the person who is most likely to do the washing up first. Repeat until everyone is full.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -112,7 +112,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -189,7 +189,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -279,14 +279,14 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -307,7 +307,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -362,7 +362,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -376,7 +376,7 @@
     "staple": false
    },
    {
-    "name": "Ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -424,14 +424,14 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -466,7 +466,7 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 50.0,
     "unit": "g",
     "aisle": "Frozen",
@@ -487,7 +487,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -542,14 +542,14 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 2.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -570,14 +570,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh lemon",
+    "name": "Lemon",
     "qty": 0.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -618,7 +618,7 @@
     "staple": false
    },
    {
-    "name": "Fresh curry leaves",
+    "name": "Curry leaves",
     "qty": 2.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -646,21 +646,21 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 25.0,
     "unit": "g",
     "aisle": "Frozen",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -681,7 +681,7 @@
     "staple": true
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -715,7 +715,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nPut the peanuts, jaggery, ground coriander, ground cumin, turmeric, salt, cumin seeds, asafetida, chilli powder, masala paste and 1 handful of fresh coriander into a large mixing bowl. Pour the sunflower oil over the top. Using your hands, mix everything through, working the spices in. Whilst you are rubbing the marinade between your fingers and thumbs, the jaggery will start to melt and create small spice-infused pockets. Leave to rest for 5 minutes.\nWhilst the marinade is resting, partially cut the tomatoes into quarters from the base, leaving the last couple of centimetres at the stem-end intact so that the tomatoes hold together. Gently prise them open and spread a generous quantity of marinade onto the cut surfaces. Be sure to spread it right to the end of the incisions but take care not to overfill them, as the tomatoes may split apart completely. This process ensures that the marinade fully infuses the tomatoes during cooking. If some of your tomatoes split, spread the marinade on the cut side before adding to the pan.\nArrange the filled tomatoes in a large pan facing up and drop any remaining marinade evenly between them. Place on a medium heat. Wash the marinade off your hands and into the marinade bowl using the hot water. Scrape all the marinade from the sides of the bowl, then stir into the warm water, making sure you don’t waste any of the flavour. Once the tomatoes start to sizzle, gently pour this diluted marinade goodness into the gaps between them. Cover and cook for 6 minutes.\nVery gently turn the tomatoes, then cover again and cook for a further 10 minutes. Take off the heat and leave to rest for 10 minutes to allow the flavours to develop. You may wonder why we have been so careful with the tomatoes throughout the process, since they will now have fallen apart, but I find that this slow breakdown allows the marinade to work its magic, adding a wonderful, rich taste.\nReheat over a medium heat, garnish with the remaining coriander and serve with jeera baath ( here ) or tuvar pilau ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -729,7 +729,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -799,7 +799,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -910,7 +910,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -937,14 +937,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a large thick-based frying pan over a medium heat for 2 minutes. Add the mustard seeds and swirl through the oil. Listen out for the seeds starting to pop, then reduce the heat to low and stir in the asafetida.\nUse a wooden or heatproof plastic spoon to stir in the onions and potatoes, giving them a good mix through. Cover and cook for 1 minute. Now stir in the masala paste, turmeric, ground coriander, ground cumin, salt, sugar, and 1 handful of fresh coriander. Turn up to medium heat, stir through and cook covered for 15 minutes or so, stirring halfway through. Once the potatoes are soft, remove from the heat and leave to rest covered for at least 10 minutes to allow the flavours to infuse.\nReheat over a medium heat until piping hot, then sprinkle with the remaining fresh coriander and serve with makai rotla ( here ) and/or tuvar dhal kichdi ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1021,7 +1021,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1041,14 +1041,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste. Rinse the beans, remove the strings from along their seams and cut in half across the middle.\nHeat the oil in a large thick-based pan for 2 minutes over a medium heat, then add the carom seeds and fry for no more than 30 seconds before adding the asafetida and French beans. The pan is likely to be very full, so turn the beans carefully, ensuring they are all lightly coated with oil, then let them sizzle gently while you add the masala paste, turmeric, salt, ground coriander and ground cumin. Stir through, cover and cook on a medium heat for 7 minutes, stirring every few minutes. Stir in the tomatoes and half the fresh coriander, re-cover, reduce the heat to low and cook for a further 7 minutes.\nRemove from the heat, sprinkle with the remaining fresh coriander and leave to rest covered for at least 10 minutes to allow the flavours to infuse.\nReheat over a low heat until piping hot and serve with makai rotla ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1118,7 +1118,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1138,7 +1138,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nMix both the sieved flours together well in a large, deep bowl. Tip in the coarsely-blended gourd along with any juice it has released. Now add the masala paste and all the remaining dough ingredients apart from the water. Mix all the ingredients together. Take your time and make sure all the spices are mixed through. Gradually add water little by little until you have a sticky dough – you need to be able to shape the mixture, so don’t add too much water or the dough won’t hold its form. 75ml should be perfect, but this may vary slightly, as different batches of flour vary in absorption rates.\nCreate a makeshift steamer in which to cook the muthiya by putting a flat-based steel or china bowl upside-down in a large, deep pan. Pour water into the pan until most of the bowl is covered, leaving about 1cm sticking above the water, and place the pan over a high heat.\nLightly oil a plate that will fit in the pan – use a plate with a 2cm rim or lip, so that you have something to grip when removing it from the steamer, and so that the muthiya don’t fall into the water while you’re doing so. Take a small handful of the dough, gently form into a sausage or kebab shape and place on the oiled plate. As your hands get sticky, dip them in water. Repeat until all the dough is used up. Gently place the filled plate on top of the inverted bowl in the pan. Put the lid on the pan, wrap the rim of the lid with a cloth or tea towel and (if it is a flat lid) put a weight on the lid to secure it. Reduce the heat to medium, and then leave the muthiya to cook for 20 minutes.\nCarefully remove the plate from the makeshift steamer and leave to cool for 5 minutes. Gently spoon the muthiya onto a serving plate and drizzle with a little olive oil before serving.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -1152,7 +1152,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1229,7 +1229,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1284,7 +1284,7 @@
     "staple": false
    },
    {
-    "name": "Fresh leaf spinach",
+    "name": "Spinach",
     "qty": 0.25,
     "unit": "kg",
     "aisle": "Fruit & veg",
@@ -1353,7 +1353,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1374,7 +1374,7 @@
     "staple": true
    },
    {
-    "name": "Indian bay leaf",
+    "name": "Indian bay leaves",
     "qty": 0.25,
     "unit": "",
     "aisle": "Spices & oils",
@@ -1444,7 +1444,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1478,14 +1478,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based pan for 2 minutes. Add the cumin seeds and swirl through the oil. As soon as they start to froth, add the mustard seeds, swirl through the oil and when they start to pop stir in the asafetida.\nUse a wooden or heatproof plastic spoon to stir in the cabbage whilst on a medium heat and cook for 1 minute uncovered, softening the cabbage and infusing it with spices. Now stir in the peas, followed by the masala paste, turmeric, ground coriander, ground cumin, salt and 1 handful of fresh coriander, plus the boiling water (if using fresh peas – I find that frozen peas don’t need it). Cover the pan and leave to cook for 7 minutes, gently stirring every so often.\nRemove from the heat, sprinkle with the remaining fresh coriander, re-cover and leave to rest for 5 minutes to let the flavours develop. Serve with makai rotla ( here ) or, for a more substantial meal, with baath ( here ), shimla mirch ( here ) and dhal ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.125,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1534,7 +1534,7 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 62.5,
     "unit": "g",
     "aisle": "Frozen",
@@ -1562,7 +1562,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1582,7 +1582,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based pan for 2 minutes. Add the cumin seeds and swirl through the oil. As soon as they start to froth, add the mustard seeds, swirl through the oil and when they start to pop, stir in the asafetida. Now add the diced peppers and stir them through the oil, letting them cook uncovered for 1 minute so that the spices infuse them whilst they soften slightly.\nMix in the masala paste, salt, turmeric, ground coriander, ground cumin and quarter of the fresh coriander. Stir and cook covered for 1 minute. Pour in the sweetcorn straight from the tins, juice and all, and cook covered on a medium heat for 8–9 minutes, stirring halfway through. Take off the heat and leave to rest covered for 10 minutes.\nReheat over a medium heat until piping hot, then sprinkle with the remaining fresh coriander and the sesame seeds. Serve with masala chips ( here ) and salad.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -1596,7 +1596,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1680,7 +1680,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1714,7 +1714,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste\nHeat the oil in a large thick-based pan for 2 minutes over a medium heat, then add the cumin seeds and swirl through the warm oil. Once they start to froth, stir in the asafetida and add the blended onion – be careful, as the moisture content in the onion is high and it may spit in the oil. Cover and cook until dark brown. This usually takes about 6 minutes but may vary – I check it every couple of minutes, stirring and scraping the onion off the bottom of the pan.\nStir in the blended tomatoes and cook uncovered for 1 minute – just enough time for them to warm up and take a little cumin flavour. Now add the masala paste, turmeric, ground coriander, ground cumin, salt, sugar and half the fresh coriander. Give everything a good stir and leave for 1 minute uncovered to cook together and infuse.\nPour the hot water into the blender and swirl to catch any remaining tomato purée, making sure that nothing is wasted, then pour into the pan. Mix through and bring to a simmer, then cook covered for 2 minutes. Once all the flavours have come together, mix in the kidney beans, cover and cook for 3 minutes. Take off the heat and sprinkle with the remaining chopped coriander. Cover and leave to rest for around 10 minutes to allow the flavours to develop.\nReheat over a medium heat until piping hot and serve with bathura ( here ), or – if you’re looking for a quicker meal – with baath ( here ) or a salad.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -1728,7 +1728,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1805,14 +1805,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Kidney beans in brine",
+    "name": "Kidney beans",
     "qty": 0.75,
     "unit": "tin",
     "aisle": "Tins & dry",
@@ -1832,7 +1832,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a large thick-based pan for 2 minutes over a medium heat, then add the cumin seeds and swirl through the warm oil. As soon as they start to froth, add the mustard seeds and swirl through the oil once more. When the mustard seeds start to pop, stir in the asafetida and quickly add the onion – listen out for the sizzle and enjoy the lovely smell, but be careful, as the moisture in the onion may cause the oil to spit.\nCook covered on a medium heat until the onion is dark brown. This will take approximately 6 minutes; check every 2 minutes and give it a stir to ensure it doesn’t stick to the bottom and burn.\nAdd the blended tomatoes, masala paste, ground coriander, ground cumin, turmeric, salt, sugar and 1 handful of fresh coriander. Stir everything through and cook uncovered for 1 minute. Now add the boiling water, turn the heat up and bring to a simmer. Reduce the heat to medium, add the black-eyed beans and give everything a good stir through. Cook half-covered for 8 minutes.\nTake off the heat, garnish with the remaining fresh coriander and leave to rest covered for 10 minutes.\nReheat over a medium heat until piping hot and serve with baath ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -1846,7 +1846,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -1930,7 +1930,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -1964,7 +1964,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2062,7 +2062,7 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 30.0,
     "unit": "g",
     "aisle": "Frozen",
@@ -2076,7 +2076,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2103,7 +2103,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -2117,7 +2117,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2159,7 +2159,7 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 25.0,
     "unit": "g",
     "aisle": "Frozen",
@@ -2180,7 +2180,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2215,7 +2215,7 @@
     "staple": false
    },
    {
-    "name": "Fresh lemon",
+    "name": "Lemon",
     "qty": 0.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -2235,7 +2235,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nMix the masala paste, salt, pepper, lime juice, turmeric, ground coriander, ground cumin, garam masala and gram flour in a large bowl. Rub the marinade you have created between your fingers and thumbs, working the flavours together. Let it rest for a few minutes.\nPlace the paneer pieces in the marinade and gently mix through. Repeat with the mushrooms and then the peppers, making sure everything gets a good coating of the marinade. Leave to infuse for 1 hour.\nHeat a griddle pan (or a large frying pan) on medium heat for 3 minutes. Pour in the oil and gently lay the vegetables and paneer in the pan. Fry for 2 minutes on each side or until cooked through.\nWhen everything is golden brown and soft, serve piping hot, garnished with the fresh coriander, on a bed of tameta pilau ( here ) with chana chaat patti ( here ) and/or kakra bhajia ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -2249,7 +2249,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2263,7 +2263,7 @@
     "staple": true
    },
    {
-    "name": "Ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2340,7 +2340,7 @@
     "staple": true
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2360,14 +2360,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nWash the tuvar dhal in hot water in a large pan and drain in a sieve. Repeat until the drained water is no longer cloudy. Add the other two dhals to the pan and wash again, this time with cold water, squeezing the pulses through your fingers. Drain and repeat until the drained water is almost clear.\nPlace the drained pulses back in the empty pan along with 900ml of the boiling water and 3 teaspoons of sunflower oil (this helps prevent the water from boiling over). Place on full heat and bring to a simmer, then three-quarters cover the pan and cook for 15 minutes on a medium heat. Add the remaining 200ml of boiling water, three-quarters cover the pan again and simmer for a further 5 minutes. Check the dhals are cooked (they should be easy to squash between your finger and thumb with no hard centres) then remove from the heat.\nHeat the 100ml of sunflower oil in a pan on a medium heat for 1½ minutes. Add the cumin seeds and swirl through the oil. Break the dried chillies in half and swirl them through the oil, then add the cinnamon stick and asafetida. Let the oil infuse for 30 seconds, then stir in the onion. Cook for 6 minutes, stirring regularly, then add the garlic and cook for a further 1½ minutes. Add the masala paste, salt, turmeric, ground coriander, ground cumin and a handful of fresh coriander, mix through and cook for 2 minutes.\nTransfer the spiced onion mixture to the dhal pan and cook uncovered on a medium heat for 2 minutes. Stir in the butter until it melts, then remove the pan from the heat and leave to rest covered for 10 minutes.\nReheat over a medium heat until piping hot, garnish with the remaining fresh coriander and serve with makai rotla ( here ) and/or barela marcha ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.0,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.625,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2388,7 +2388,7 @@
     "staple": false
    },
    {
-    "name": "Masoor dhal",
+    "name": "Red lentils",
     "qty": 25.0,
     "unit": "g",
     "aisle": "Tins & dry",
@@ -2465,7 +2465,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2506,14 +2506,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2617,8 +2617,8 @@
   "method": "Put the peas and the boiling water in a pressure cooker with an 80g lid. Cook on a medium heat until it has whistled twice (this should take roughly 10 minutes). Place the pressure cooker under cold running water to help release the steam and enable you to open it easily.\nIf you don’t have a pressure cooker, you can put the peas and 1 litre of boiling water in a large pan and three-quarters cover with the lid, being careful not to let the lid slip fully onto the pan as the water will boil over onto the hob. Simmer over a full heat for about 20 minutes, then add another litre of boiling water, three-quarters cover again and simmer on full heat for 25 minutes. Add the remaining 900ml of boiling water and simmer three-quarters covered for 30–35 minutes, until the mixture has thickened and about half the peas have split. Take off the heat.\nHeat the oil and cumin seeds in a small pan over a medium heat. When the seeds start to darken, stir in the asafetida and ground coriander and cook for 1 minute. Pour the spiced oil into the pressure cooker or soup pan with the peas, add the salt and ragdha masala paste and mix well. Simmer over a medium heat for 3 minutes, then set aside until needed.\nBoil the potatoes in their skins for 40 minutes or so until a knife tip will slide in easily. (It is important that you boil the potatoes in their skins and then peel them after cooking, as this ensures that they do not absorb too much water and keeps all their flavour.) Soak them in cold water for a minute, then peel and mash. Mix the mashed potato, cornflour, salt, coriander, patties masala paste, sugar and lemon juice in a large bowl. Dip the bread into cold water to soak, then squeeze out all the water and crumble into the mashed potato mix. Mix well to combine.\nDivide the mixture into 12 and use the palm of your hand to make each one into a flat disc approximately 6cm in diameter and 1½cm thick. Place these patties on a tray or large plate.\nHeat the oil in a large non-stick frying pan on a low heat. Put five or six patties in the pan, turn up the heat slightly and cook for 5 minutes on each side until golden brown and crispy. Repeat with the remaining patties until they have all been fried. While the patties are frying, reheat the ragdha on a medium heat until gently bubbling.\nPlace 3 patties in each bowl, pour a couple of ladles of ragdha around them, drizzle with a couple of tablespoons of imli chutney, then sprinkle with chopped onion and a handful of sev . Add chilli rings to taste and garnish with fresh coriander.\nTuck in while it’s steaming hot, then sit back and enjoy the warm, sleepy feeling that follows a really filling meal. In fact, eating ragdha pethis makes us so sleepy that it’s a great way to ensure that we all get an early night.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
-    "qty": 1.125,
+    "name": "Green chillies",
+    "qty": 1.875,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
@@ -2631,7 +2631,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2694,7 +2694,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2708,7 +2708,7 @@
     "staple": false
    },
    {
-    "name": "Bottled lemon juice",
+    "name": "Lemon juice",
     "qty": 1.0,
     "unit": "tbsp",
     "aisle": "Fruit & veg",
@@ -2740,13 +2740,6 @@
     "qty": 37.5,
     "unit": "g",
     "aisle": "Grains & pasta",
-    "staple": false
-   },
-   {
-    "name": "Green chillies",
-    "qty": 0.75,
-    "unit": "",
-    "aisle": "Fruit & veg",
     "staple": false
    }
   ],
@@ -2867,14 +2860,14 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.875,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -2937,7 +2930,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -2957,14 +2950,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nMix together the peanuts, jaggery , masala paste, ground coriander, ground cumin, turmeric, salt, cumin seeds, asafetida and tomato in a large bowl using your hands, working the spices through with your fingertips. Leave to rest for a few minutes to allow the spices to infuse.\nCut each bitter melon into 3 equal chunks (so you have two ends and a middle section). Slice lengthways down one side of each chunk, cutting about halfway into it. Gently prise open so that you can remove all the pulp from the middle, but try to avoid splitting the chunk in half, as you want to be able to fill it with the nutty marinade.\nHeat the oil in a large lidded frying pan on a medium heat. Add the bitter melon and potatoes and cook covered for 10 minutes. Turn the pieces and cook for a further 5 minutes. Take the bitter melon and potatoes out of the pan one by one, draining the infused oil back into the pan as you go, and place on a plate.\nPour the oil into the spice and tomato marinade you made earlier and add 2 handfuls of fresh coriander. Leave to stand for a few minutes to let the oil cool, then mix through.\nGently fill the bitter melons with the marinade. Lay each piece on its side in the frying pan. Mix the potatoes with the remaining marinade, then place with the melons in the frying pan. Put the pan on a low heat. Pour the lukewarm water into the marinade bowl and use to wash all the remaining marinade into the frying pan, making sure that nothing is wasted. Cook covered for 20 minutes, gently turning the melons and potatoes halfway through.\nTaste a piece of the cooked bitter melon to check whether the dish needs more sweetness to balance the flavours. If it does, sprinkle with some additional jaggery flakes – they will melt into the sauce while it rests. Take off the heat and leave to rest uncovered for 10 minutes, then garnish with the remaining fresh coriander.\nServe hot with fresh rotli ( here ), tameta pilau ( here ) and khudi ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.0,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3055,7 +3048,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.625,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3075,14 +3068,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nWash the gourds, cut off the top and tail, slice in half, scoop out any black seeds, and cut in thin (3–5mm) slices lengthways. Peel the potatoes and cut into similar-sized strips.\nHeat the oil in a large thick-based frying pan on a medium heat for about 2 minutes. Add the mustard seeds, and when they start to pop, use a wooden or heatproof plastic spoon to stir in the asafetida and potato strips, ensuring that the potatoes are well-coated in oil. Increase the heat to high and fry for 2 minutes, then stir in the gourd slices and return the heat to medium.\nGently stir in the salt and turmeric, cover and leave to cook for 3 minutes. Add the masala paste, ground coriander, ground cumin, sugar and half the fresh coriander and stir gently, being careful not to break the delicate gourds. Cover and leave to cook for 8 minutes, stirring every 2 minutes and scraping up any goodness sticking to the bottom of the pan. Add the remaining fresh coriander, stir through, then remove the pan from the heat and leave to rest, covered, for about 5 minutes to allow the flavours to infuse.\nReheat over a low heat until piping hot, and serve with rotli ( here ), dhal ( here ) and baath ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3159,7 +3152,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3179,7 +3172,7 @@
   "method": "Crush the chillies and garlic together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nPut a quarter of the vegetables and a quarter of the fresh coriander in a large bowl with a quarter of the flour and a quarter of the masala paste. Mix together using your hands, making sure you persevere to work all the flour through. Add 50ml of water and mix again, incorporating as much air as you can and gently folding the vegetables through the batter.\nHeat 10ml of sunflower oil in a small, deep frying pan on a medium heat for 1 minute. Put the uttapam batter in the pan and gently spread it to the edges. Cover and cook for 6 minutes, then gently ease it off the sides and shake the pan to loosen the bottom. Flip, toss or use a spatula to turn it over, as you would a traditional pancake or omelette, then drizzle 30ml of oil around the edge. Cover and cook for 5 minutes.\nRemove from the pan, cut into quarters (so that everyone can have some) and serve with sambar ( here ) and kopru chutney ( here ). Repeat the process with the remaining ingredients to make another three delicious uttapam pancakes.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 2.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -3235,7 +3228,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3276,7 +3269,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3381,7 +3374,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3415,7 +3408,7 @@
     "staple": true
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3540,14 +3533,14 @@
     "staple": true
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.333,
     "unit": "cm",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh green chillies with seeds",
+    "name": "Green chillies",
     "qty": 0.333,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -3568,14 +3561,14 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 30.0,
     "unit": "g",
     "aisle": "Frozen",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.167,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3609,7 +3602,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3714,7 +3707,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -3734,7 +3727,7 @@
   "method": "Place the washed spinach leaves vein-side up on a chopping board and using a small knife chop off the root as close to the leaf as possible. Roll over the main vein with a rolling pin, squashing it into the leaf.\nSieve the flours into a medium bowl. Add the masala paste, salt, jaggery , lemon juice, carom seeds, spices and oil and mix well. Add the warm water and mix again to form a sticky but workable paste, then leave to rest uncovered for 10 minutes.\nPlace one spinach leaf vein-side up on a chopping board or work surface with the leaf tip furthest from you. Gently but thoroughly spread about 1½ teaspoons of the paste in a 5mm layer all over one side of the leaf, taking care not to tear it. Place a second leaf on top and repeat with the paste. Carefully lift the sides of the leaves and fold in to meet in the centre, then spread a layer of paste over the folded sections (the new top surface). Lift the closest end of the leaf and fold about 2cm onto itself, then repeat and continue to fold away from you until you reach the tip.\nPlace the rolled leaf seamside-down in an oiled pan or dish. Repeat this process until all 32 are pasted and folded.\nHeat the 100ml of oil for the curry in a large thick-based pan on a medium heat for 1 minute, then add the mustard seeds. When they pop, add the carom seeds and fry for 30 seconds. Stir in the asafetida, then stir through the courgettes. Add the masala paste, ground coriander, ground cumin, salt, sugar, turmeric and 1 handful of fresh coriander. Stir through, add 400ml of boiling water and cook covered on a medium heat for 12 minutes, stirring every few minutes. Then use the back of a ladle gently to squash about a third of the courgettes – this helps them to cook and gives you a nice mixture of textures. Cover and cook for another 7 minutes.\nStir in another 200ml of boiling water, then gently place all the spinach parcels in the curry. Cover and cook for 5 minutes. Very gently stir, reduce the heat to low, add the final 100ml of boiling water and cook for 14 minutes. Stir in the garam masala , remove the pan from the heat and leave to rest uncovered for 5 minutes before garnishing with the remaining fresh coriander.\nThis is great to eat on its own, just as it is, but can also be enjoyed with baath ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -3748,7 +3741,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3783,7 +3776,7 @@
     "staple": false
    },
    {
-    "name": "Bottled lemon juice",
+    "name": "Lemon juice",
     "qty": 1.0,
     "unit": "tsp",
     "aisle": "Fruit & veg",
@@ -3880,14 +3873,14 @@
   "method": "Drain away the excess water from the soaked chana dhal and then blend to a fine texture. Tip into a large mixing bowl and spread out. Add the masala paste, turmeric, asafetida, fresh coriander, blended onion, cardamom seeds, gram flour, salt, ground coriander, ground cumin and 2 teaspoons of sunflower oil. Using your hands, gently mix everything together. Take your time and mix lightly so that the spices fully infuse the dhal to give your dough a good, even flavour.\nOnce you have mixed everything together, make the dough into small (2 ½cm ) balls of approximately 20g each and lay them in a tray. There should be approximately 36 dough balls.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the dough into the oil. When it is up to temperature, the piece will quickly spring back up to float on the surface. Reduce the heat to medium.\nCarefully place the dough balls in the hot oil and fry for 5 minutes until the outside is crispy and the middle is cooked. You will be breaking up a number of these dough balls later so it is OK to break one or two now to check they are cooked. Using a slotted spoon, remove the balls from the oil and place on absorbent kitchen towel. Repeat with the remaining balls, making sure you let the oil come back up to full heat in between batches, ensuring that there are no excess bits of dough left floating in the oil.\nPut the potato and the boiling water in a large deep pan over a high heat. Cook for 4 minutes, then add the cardamom seeds and simmer for 6 minutes or until the potatoes are half-cooked. Take off the heat and set to one side (do not drain).\nHeat 150ml of sunflower oil in a thick-based frying pan for 2 minutes on a medium heat, then add the mustard seeds. Swirl the seeds through the oil and when they start to pop, add the asafetida and swirl again. Now add the onions and give everything a good stir. Cook on full heat for 4 minutes, then mix in the tomatoes and cook covered for 6 minutes, stirring once.\nTake the frying pan off the heat and mix through the salt, chilli powder, garam masala , turmeric, ground coriander, ground cumin, blended ginger and fresh coriander.\nPut the potato pan on a high heat and gently empty the frying pan contents into it. Take a ladle of cooking water and use it to rinse the frying pan into the potatoes, so you don’t lose any flavour. Now put 12 broken-up dough balls into the pan and add the remaining 24 whole ones. Stir and cook uncovered for 8 minutes. Remove from the heat and leave to rest covered for 20 minutes.\nReheat on a medium heat until piping hot, and serve in large bowls with bathura ( here ) and barela marcha ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.333,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.167,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -3922,7 +3915,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.333,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4089,7 +4082,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -4117,7 +4110,7 @@
     "staple": false
    },
    {
-    "name": "Cinnamon",
+    "name": "Cinnamon stick",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Spices & oils",
@@ -4173,7 +4166,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4200,7 +4193,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -4242,14 +4235,14 @@
     "staple": false
    },
    {
-    "name": "Whole black peppercorns",
+    "name": "Black peppercorns",
     "qty": 1.5,
     "unit": "",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh cardamom pod",
+    "name": "Cardamom pod",
     "qty": 0.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4312,7 +4305,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4423,7 +4416,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4478,14 +4471,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4526,7 +4519,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.556,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4540,7 +4533,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.556,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -4561,7 +4554,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.222,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4700,7 +4693,7 @@
     "staple": false
    },
    {
-    "name": "Finger bread buns",
+    "name": "Finger buns",
     "qty": 3.0,
     "unit": "",
     "aisle": "Bakery",
@@ -4735,14 +4728,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Melted butter",
+    "name": "Butter",
     "qty": 0.25,
     "unit": "pinch",
     "aisle": "Chilled",
@@ -4769,7 +4762,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nSlice the bread (if not already sliced) and dip in cold water for a couple of seconds. Squeeze tightly to remove all the excess water, then place in a mixing bowl with the mashed potato. Add the masala paste, fresh coriander, salt, sugar, sesame seeds and lemon juice and mix everything together to create a pâté-style mixture. You’ll find that the bread breaks up easily.\nRub a little oil onto the palms of your hands and make the mixture into 6cm diameter balls. Gently flatten them into discs around 1cm thick. This should make around 18–20 patties.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer) and when you think it is hot enough, test the temperature by dropping a little of the mixture into the oil. When it is up to temperature, the mixture will quickly spring back up to float on the surface. Reduce the heat to medium.\nCarefully place 4 patties at a time in the hot oil and fry for 2½ minutes, stirring with a wooden or heatproof plastic spoon until golden brown. Remove them from the oil with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining patties, making sure you let the oil come back up to full heat in between batches.\nServe immediately with a bit of ketchup to dip them in, a leafy salad and some barela marcha ( here ) for a little extra sweet chilli heat.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.167,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4783,7 +4776,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -4811,7 +4804,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.333,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4832,7 +4825,7 @@
     "staple": false
    },
    {
-    "name": "Bottled lemon juice",
+    "name": "Lemon juice",
     "qty": 0.667,
     "unit": "tsp",
     "aisle": "Fruit & veg",
@@ -4859,7 +4852,7 @@
   "method": "Soak the tapioca in the warm water for 10–12 minutes. Crush the chillies and garlic together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nToast the chopped peanuts in a frying pan on a medium heat for 4 minutes, swirling and tossing them in the pan every 30 seconds or so. Take off the heat and leave in the pan for 10 minutes to cool.\nUse your hands to mix the cooled peanuts, masala paste, mashed potato, fresh coriander, salt, sugar and lemon juice together in a large bowl, working the flavours through the potato. Drain the tapioca and lightly mix it in, again using your hands, being careful not to squash it. Form into discs approximately 6cm in diameter and 1½ cm thick.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer) and when you think it is hot enough, test the temperature by dropping a small piece of the mixture into the oil. When it is up to temperature, the mixture will quickly spring up to the surface. Reduce the heat to medium.\nUsing a slotted spoon, carefully place as many discs as will comfortably fit into your pan in the hot oil and fry for 45 seconds before flipping over and cooking for a further 1½ minutes until golden brown. Remove them from the oil with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining discs, making sure you let the oil come back up to full heat in between batches and that there are no excess bits of dough left floating in the oil.\nServe immediately (before they go soft) with shimla mirch ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4901,7 +4894,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -4942,7 +4935,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nUse your hands to mix the blended sweetcorn, onion, masala paste, salt, coriander, turmeric and half the gram flour in a large bowl until well combined – I work in half the flour at a time to avoid ending up with lumpy dough. Add the rest of the gram flour and continue to mix with your hands until it is fully incorporated. The dough should be reasonably loose but able to hold together when squeezed. Use your hands to form it into 5cm diameter discs (it should make 16–18) and set aside.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the dough into the oil. When it is up to temperature, the dough will quickly spring back up to float on the surface. Reduce the heat to medium.\nUsing a slotted spoon, carefully place as many discs as will comfortably fit into your pan in the hot oil and fry for 30 seconds before flipping over and cooking for a further 5 minutes until golden brown. Remove them from the oil with a slotted spoon and place on absorbent kitchen towel to rest for at least 2 minutes. Repeat with the remaining discs, making sure you let the oil come back up to full heat in between batches and that there are no excess bits of dough left floating in the oil.\nServe immediately piping hot with imli chutney ( here ) and masala chips ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -4956,7 +4949,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -4984,7 +4977,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5025,7 +5018,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a large thick-based frying pan on a high heat for 30 seconds. Add the pepper, reduce the heat to low and cook for 40 seconds. Add the onion, increase the heat to medium and fry for 2½ minutes. Set aside.\nGrate the potatoes into a large mixing bowl, then add the masala paste. Pick up handfuls of the blended sweetcorn and squeeze out as much water as possible before adding to the potatoes. Then add the cooked peppers and onions along with the fresh coriander, salt, cumin seeds, lime juice and cornflour and lightly mix everything together. Leave the mixture to cool for half an hour, then lightly oil your hands and make the mixture into balls of approximately 45g each (about 27 balls in total). Toss each ball in the semolina and gently press to make a slightly oval shape. Lay the balls in a semolina-lined tray.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer) and when you think it is hot enough, test the temperature by dropping a little mixture into the oil. When it is up to temperature, the mixture will quickly spring up to the surface. Reduce the heat to medium. Using a slotted spoon, carefully place 4 balls at a time in the hot oil and fry for 1½ minutes. Remove them with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining balls, making sure you let the oil come back up to full heat in between batches.\nGarnish with the fresh coriander and serve immediately on a bed of mixed leaf salad drizzled with olive oil.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.111,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5039,7 +5032,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.889,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -5088,7 +5081,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.111,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5143,7 +5136,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nWash the thawed pigeon peas and pick out any slightly yellow, overripe ones as they won’t cook properly. Put the peas into 900ml of the boiling water in a large pan and simmer for 30 minutes. Take off the heat and gently mash the peas in the water remaining in the pan – don’t completely blend them; keep some texture.\nPlace the peas back on the heat and add the remaining 200ml of boiling water along with the salt, sugar, ground coriander, ground cumin, turmeric and masala paste. Stir through and cook for 2 minutes.\nMix in the gram flour and cornmeal flour and keep stirring on a medium heat, working the dough round the pan for 2–3 minutes. You might need to scrape it off the back of the spoon to help work it around the pan. Reduce the heat to low and continue mixing for a minute, then cover and cook for 2 minutes. Give it another quick stir, then re-cover and cook for a further 4 minutes.\nSpread the dough on a large baking tray to allow it to cool. While it cools, check your pan – it may be looking a little bit tired by now; you’ll find it easier to clean if you fill it with boiling water and a teaspoon of salt and leave to soak for a while before washing up. As soon as the dough is cool enough to handle, use your hands to make it into 1cm patties.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a small piece of the dough into the oil. When it is up to temperature, the dough will quickly spring back up to float on the surface. Reduce the heat to medium.\nUsing a slotted spoon, carefully place as many patties as will comfortably fit into your pan in the hot oil and fry for 1½ minutes before flipping over and cooking for a further 4 minutes. Remove them from the oil with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining patties, making sure you let the oil come back up to full heat in between batches and also remove excess bits of dough which are floating in the oil.\nServe piping hot with chana chaat patti ( here ) and safarjan wattana ( here ) for a great combination of hot and cold delights.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.917,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5157,7 +5150,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -5171,7 +5164,7 @@
     "staple": true
    },
    {
-    "name": "Frozen green pigeon peas",
+    "name": "Frozen pigeon peas",
     "qty": 75.0,
     "unit": "g",
     "aisle": "Frozen",
@@ -5254,7 +5247,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.111,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5275,7 +5268,7 @@
     "staple": true
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.444,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -5310,7 +5303,7 @@
     "staple": true
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.111,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5365,14 +5358,14 @@
     "staple": false
    },
    {
-    "name": "Green asparagus spears",
+    "name": "Asparagus spears",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Spinach leaves without stems",
+    "name": "Spinach",
     "qty": 2.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5386,21 +5379,21 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Red chilli flakes",
+    "name": "Chilli flakes",
     "qty": 0.25,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.125,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5414,7 +5407,7 @@
     "staple": true
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -5455,7 +5448,7 @@
   "method": "Crush the chillies and garlic with the salt using a pestle and mortar (or a blender), to make a fine masala paste.\nTo make the filling, heat the oil in a large thick-based frying pan on a high heat for 1½ minutes. Swirl the cumin seeds in the oil for 15 seconds. Reduce the heat to low, then stir in the spinach, masala paste, salt, fresh coriander, garam masala and turmeric. Add the ground coriander and ground cumin and stir for 40 seconds. Take off the heat and gently mix through the grated paneer. Add the lime juice and stir together lightly. Set aside.\nMix together the salt, carom seeds and flour in a large bowl. Mix through the oil, then add the warm water and knead to a firm dough. Break into 16 balls (about 30g each) and use a rolling pin to flatten each one into a 12cm-diameter disc. Place 20g of the filling in the middle of a disc, then fold into a half-moon and pinch the edges together. Ensure it is properly sealed by laying it on the table and pressing the edges with a fork – be careful not to pierce the dough. Repeat until all the parcels are stuffed and sealed. Lay them in a tray and cover with a tea towel so that they don’t dry out.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer) and when you think it is hot enough, test the temperature by dropping a little of the dough into the oil; it should quickly spring back up to float on the surface. Reduce the heat to medium. Fry a few parcels at a time in the hot oil for 2 minutes until light and crispy. Remove with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining parcels, making sure you let the oil come back up to heat between batches. Serve immediately with shimla mirch ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5497,7 +5490,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.125,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5573,7 +5566,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nTear the tortillas into roughly 4cm square pieces. Heat the oil in a large, deep frying pan on a medium heat for 2 minutes. Add the fenugreek seeds and mustard seeds, and when the mustard seeds start to pop, add the tortillas, frying for 2 minutes on each side in the spice-infused oil. Then add the masala paste, turmeric, salt and sugar and stir, gently frying the tortillas for 3 minutes each side. Add one handful of the fresh coriander and stir through for 3 minutes. Watch out for the mustard seeds, which may smoke and pop when dry-fried like this.\nNow add the yoghurt and water to the pan and stir through gently, mixing the thick yoghurt into the spicy oil and covering the tortillas. Take off the heat and leave to stand for 2 minutes.\nServe immediately, garnished with the remaining fresh coriander.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5587,7 +5580,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -5643,7 +5636,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5670,7 +5663,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nRinse the sugarsnaps and remove the strings from along their seams so that they can open up during cooking and absorb more of the wonderful flavours.\nHeat the oil in a thick-based frying pan on a medium heat for 2 minutes. Add the mustard seeds and when they start to pop, add the carom seeds and asafetida and swirl them into the oil. Add the sugarsnap peas and petits pois and stir through the infused oil. Add the salt, turmeric, masala paste, sesame seeds, coconut and 1 handful of the fresh coriander. Stir through, cover and cook for 10 minutes, stirring halfway. Give the mixture another a good stir, then take off the heat and leave to rest for about 5 minutes uncovered.\nGarnish with the remaining fresh coriander and serve with lemon wedges to squeeze over.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5684,7 +5677,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -5726,7 +5719,7 @@
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 62.5,
     "unit": "g",
     "aisle": "Frozen",
@@ -5754,7 +5747,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5774,7 +5767,7 @@
   "method": "Crush the chillies and garlic together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based pan on a medium heat for 2 minutes. Swirl the carom seeds through the oil for 20 seconds until they start gently bubbling. Add the masala paste and keep stirring for 1 minute.\nPour the baked beans into the pan and swirl through the spice-infused oil. Use the 100ml water to rinse both tins into the pan, to minimise waste and maximise flavour. Cook uncovered for 4–5 minutes or until the sauce thickens slightly.\nServe piping hot with a few slices of unbuttered toast. Grate over some cheese and some ground pepper to finish it off.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -5864,7 +5857,7 @@
     "staple": false
    },
    {
-    "name": "Mature Cheddar cheese",
+    "name": "Cheddar cheese",
     "qty": 87.5,
     "unit": "g",
     "aisle": "Chilled",
@@ -5891,14 +5884,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nGrate the potatoes into a large mixing bowl. Mix in the masala paste and all the remaining ingredients apart from the breadcrumbs and frying oil. Shape into 8 burger patties of approximately 9cm in diameter and 1cm thick. Gently dip each burger in the breadcrumbs.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the burger mixture into the oil. When it is hot enough, the mixture will quickly spring up to float on the surface. Reduce the heat to medium.\nCarefully put a burger in the hot oil and fry for 3 minutes until it turns golden brown and crispy. Remove from the pan using a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining burgers.\nBuild the burgers to your taste – a seeded bun, lettuce, grated cheese, tomato slices, chilli sauce, ketchup or whatever you like. Serve on their own or with sticky chilli chips ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -5940,7 +5933,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -5954,7 +5947,7 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.25,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -5975,7 +5968,7 @@
     "staple": false
    },
    {
-    "name": "Slices of white bread",
+    "name": "White bread",
     "qty": 0.5,
     "unit": "",
     "aisle": "Bakery",
@@ -6023,21 +6016,21 @@
     "staple": false
    },
    {
-    "name": "Fresh curry leaves",
+    "name": "Curry leaves",
     "qty": 1.375,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 25.0,
     "unit": "g",
     "aisle": "Frozen",
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.375,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -6072,7 +6065,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.125,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -6106,14 +6099,14 @@
   "method": "Crush the chillies and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nStir a teaspoon of the salt and the black pepper into the mashed potato in a large bowl. Mix through the yoghurt and grated cheese, then set aside.\nPut the carrots in a large pan of boiling water on a medium heat and simmer for 2 minutes. Add the French beans, then after 2 minutes the asparagus, then after another 2 minutes the broccoli. Leave everything to boil for 3 minutes, then drain the cooked vegetables and set aside.\nHeat the oil in a thick-based frying pan on a high heat for 1½ minutes. Add the cumin seeds and swirl through the oil. Add the onion, stir and cook for 1½ minutes, then add the mushrooms and cook for 1 minute. Take off the heat and stir in the masala paste, thyme, remaining teaspoon of salt and the fresh coriander. Add the vegetables and béchamel sauce and mix everything together before pouring into a baking tray or oven dish (approximately 25cm x 18cm).\nSpoon the cheesy mashed potato over the top of the creamy vegetables and bake in a preheated oven at 240°C/220°C fan/gas mark 9 for 30 minutes. Serve with salad and vagarela beans ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.5,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -6127,7 +6120,7 @@
     "staple": true
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.083,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -6218,7 +6211,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.167,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -6245,7 +6238,7 @@
   "method": "Boil the peas, carrot and potato for 12 minutes, then drain and set aside. Cook the macaroni in boiling water with 1 teaspoon of oil and 1 teaspoon of salt for 10 minutes. Drain and set aside in cold water to prevent further cooking.\nHeat 25ml of sunflower oil in a thick-based pan on a medium heat for 30 seconds. Add the onion and cook for 1 minute. Add 8g of the butter and cook the onion uncovered on a low heat for 4 minutes. Tip into a bowl and set aside.\nPut another 35ml of sunflower oil and 8g of butter in the pan for 30 seconds. Add the diced pepper and cook on a low heat for 3 minutes, stirring regularly. Tip the pepper into the bowl with the fried onion.\nHeat the remaining 25ml of sunflower oil in the same pan for 20 seconds on medium. Mix the flour into the hot oil and gently stir for 1 minute before adding the final 8g of butter. Continue stirring and breaking up the doughy mixture for a further 3 minutes. Take off the heat and gently pour one third of the milk into the pan. Place back on the heat and stir for 3 minutes, or until you have a smooth, creamy texture. Add the remaining milk and keep cooking and stirring for 3 minutes.\nNow tip the peas, carrot, potato, macaroni, onion, pepper and fresh green chillies into the white sauce, season with the salt and pepper and cook for a final 2 minutes, still stirring.\nServe in wide bowls, topped with grated cheese and a generous seasoning of salt and ground black pepper with sticky chilli chips ( here ).",
   "ingredients": [
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 14.167,
     "unit": "g",
     "aisle": "Frozen",
@@ -6266,7 +6259,7 @@
     "staple": false
    },
    {
-    "name": "Macaroni pasta",
+    "name": "Macaroni",
     "qty": 50.0,
     "unit": "g",
     "aisle": "Grains & pasta",
@@ -6329,7 +6322,7 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.292,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -6356,7 +6349,7 @@
   "method": "Crush the chillies and garlic with a pinch of salt using a pestle and mortar (or blender), to make a fine masala paste.\nHeat the oil in a large thick-based pan on a high heat for 2 minutes, then add the onion and fry for 2 minutes. Stirring regularly, add the pepper and fry for 2 minutes, then the aubergine (fry for 1½ minutes), then the courgette (1½ minutes), then the mushrooms (1½ minutes). Reduce the heat to low and stir in the masala paste, salt, fresh coriander, black pepper, turmeric and 1 teaspoon of the dried Italian herbs. After 1½ minutes, turn the heat back up to high, stir well and add the tinned tomatoes. Leave the sauce to cook for 1 minute before reducing the heat to medium. Cover and cook for 5 minutes before removing from the heat.\nSoak the lasagne sheets in boiling water in a large, deep pan for 3 minutes, being careful that they don’t overlap and stick together.\nSpread a layer of the vegetable sauce about ½cm thick in the base of a deep baking dish (about 24cm x 16cm). Cover with a layer of lasagne sheets, breaking them in pieces to fill all the gaps. Pour one third of the béchamel sauce on top and spread evenly. Now sprinkle 70g of the cheese over the béchamel. Repeat this process to create another level of sauce-pasta-béchamel-cheese layers.\nRepeat for a third time, but finish with the last of the béchamel sauce (don’t put the last of the cheese on yet). Lay the sliced aubergine and cherry tomatoes over the béchamel, then sprinkle with the remaining cheese and Italian herbs.\nBake in a preheated oven at 240°C/220°C fan/gas mark 9 for 30 minutes. Serve generous portions, piping hot, with a fresh salad alongside.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -6419,14 +6412,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -6551,14 +6544,14 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -6593,14 +6586,14 @@
     "staple": false
    },
    {
-    "name": "Jar ready-made Italian tomato sauce",
+    "name": "Ready-made tomato sauce",
     "qty": 125.0,
     "unit": "g",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Jar ready-made béchamel sauce",
+    "name": "Ready-made béchamel sauce",
     "qty": 125.0,
     "unit": "g",
     "aisle": "Spices & oils",
@@ -6697,7 +6690,7 @@
     "staple": false
    },
    {
-    "name": "Whole peppercorns",
+    "name": "Black peppercorns",
     "qty": 1.5,
     "unit": "",
     "aisle": "Spices & oils",
@@ -6718,7 +6711,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -6760,7 +6753,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -6808,7 +6801,7 @@
     "staple": false
    },
    {
-    "name": "Coarse ground black pepper",
+    "name": "Black pepper",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -6864,14 +6857,14 @@
     "staple": false
    },
    {
-    "name": "Mature Cheddar cheese",
+    "name": "Cheddar cheese",
     "qty": 77.5,
     "unit": "g",
     "aisle": "Chilled",
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 2.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -6926,7 +6919,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -6940,7 +6933,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -6989,7 +6982,7 @@
     "staple": true
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -7003,14 +6996,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7051,7 +7044,7 @@
     "staple": true
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 2.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7065,7 +7058,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7121,14 +7114,14 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.25,
     "unit": "pinch",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.312,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -7163,7 +7156,7 @@
     "staple": true
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 10.0,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -7197,7 +7190,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7288,7 +7281,7 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -7309,14 +7302,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7357,7 +7350,7 @@
     "staple": true
    },
    {
-    "name": "Frozen petits pois peas",
+    "name": "Frozen peas",
     "qty": 15.0,
     "unit": "g",
     "aisle": "Frozen",
@@ -7406,7 +7399,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7427,7 +7420,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -7441,7 +7434,7 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -7469,7 +7462,7 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7489,7 +7482,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nMix the flours in a large bowl and add the blended vegetables, masala paste, salt, soy sauce, vinegar, black pepper, fresh coriander and oil. Mix everything through using your fingers and thumbs, and allow all the flavours to infuse into the dough. Add the water and keep mixing until you have a sticky, gooey dough.\nLightly oil your hands and make the dough into 3cm-diameter balls (it should yield at least 30). Don’t compress them too much – keep some air to ensure they are light. Scrape any excess dough from your hands in between rolling and re-oil them as necessary.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the dough into the oil. When it is up to temperature, the mixture will quickly spring back up to float on the surface. Reduce the heat to medium.\nPlace a few balls at a time in the hot oil and fry for 6 minutes. Remove them from the oil with a slotted spoon and place on absorbent kitchen towel. Repeat with the remaining balls, making sure you let the oil come back up to full heat in between batches.\nHeat the oil in a large wok on a high heat for 45 seconds, then turn down to medium. Add the garlic and ginger and fry for 1 minute. Turn the heat back up to high, add the chillies and fry for 30 seconds, then add the carrot (stir-fry for 2 minutes) and the pepper (30 seconds). Finally add the cabbage, toss all the vegetables through the oil and fry for a further 4 minutes.\nTurn the heat back down to low and add the dough balls, soy sauce, salt, pepper, vinegar and half the fresh coriander. Stir through and cook for 1½ minutes. Add the diluted cornflour (making sure you don’t leave any behind), stir in and cook on full heat for 2 minutes.\nServe immediately on a bed of fluffy baath rice ( here ), garnished with the remaining fresh coriander and the spring onions.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 2.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7503,7 +7496,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 2.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7566,32 +7559,25 @@
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.1,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.3,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Sunflower",
-    "qty": 6.0,
+    "name": "Sunflower oil",
+    "qty": 16.0,
     "unit": "ml",
     "aisle": "Other",
     "staple": false
-   },
-   {
-    "name": "Sunflower oil",
-    "qty": 10.0,
-    "unit": "ml",
-    "aisle": "Spices & oils",
-    "staple": true
    },
    {
     "name": "Red pepper",
@@ -7608,7 +7594,7 @@
     "staple": true
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 8.0,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -7635,7 +7621,7 @@
     "staple": true
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.5,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7649,7 +7635,7 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7719,7 +7705,7 @@
     "staple": true
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.062,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -7733,14 +7719,14 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 0.5,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7760,7 +7746,7 @@
   "method": "Crush the chillies and garlic together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based frying pan on a medium heat for 1½ minutes. Add the carom seeds and swirl into the oil for 10 seconds. Add the courgettes and stir through for 45 seconds, then add the mushrooms and stir-fry for 1 minute, then tip in the spring onions and stir-fry for 45 seconds. Reduce the heat to low and stir in the masala paste, salt, pepper, 1 teaspoon of the Mexican seasoning and 1 handful of the fresh coriander. Stir in the beans and cook for 1½ minutes before removing from the heat.\nHeat each tortilla in a dry frying pan for 6 seconds, then spoon on one-eighth of the spice-infused vegetable and bean mix. Roll the tortilla up and lay it, seam-side down, in a large baking tray or oven dish. Repeat with the other tortillas. Pour the tomato sauce over the top of the filled tortillas, then sprinkle on the other teaspoon of the Mexican seasoning and the grated cheese. Bake in a preheated oven at 220°C/200°C fan/gas mark 7 for 20 minutes.\nServe piping hot, with a leafy salad and coleslaw.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7774,7 +7760,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7816,14 +7802,14 @@
     "staple": false
    },
    {
-    "name": "Spring onion",
+    "name": "Spring onions",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Coarsely ground black pepper",
+    "name": "Black pepper",
     "qty": 0.125,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -7837,7 +7823,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -7892,7 +7878,7 @@
   "method": "Put the chana dhal in 500ml of warm water, and the gram flour in 50ml of warm water, cover and leave to soak at room temperature overnight.\nCrush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nDrain the chana dhal and blend to a fine texture in a blender. Tip into a bowl and combine with the masala paste, gram flour (which will have soaked up its water), salt, sugar and turmeric to make a paste.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the paste into the oil. When it is up to temperature, the mixture will quickly spring back up to float on the surface. Reduce the heat to medium.\nTaking 1 tablespoonful of the paste at a time, carefully drop into the hot oil using your hand or with a spoon. The mixture should yield around 18 vada . Fry as many pieces as will fit in the pan for 4–5 minutes, then carefully remove with a slotted spoon and place on absorbent kitchen towel to cool. Repeat with the remaining mixture, making sure you let the oil come back up to full heat in between batches.\nToast the cumin seeds in a dry frying pan for 30 seconds. Swirl around the pan, then toast for another 30 seconds before removing from the heat. Crush the toasted seeds with a rolling pin or pestle and mortar, then mix into the sour cream.\nLightly warm the pittas in a toaster, then cut them open to make a pocket. Line the thickest side with a good dollop of the sour cream and layer up the iceberg, mixed leaf salad, tomato and onion. Drizzle with some of the imli chutney, then stuff with 3–4 cooled vada . Add a final dollop of sour cream and garnish with some fresh coriander. Serve as a filling, satisfying snack or light meal.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 0.75,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -7906,7 +7892,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -7983,7 +7969,7 @@
     "staple": false
    },
    {
-    "name": "Mixed leaf salad",
+    "name": "Mixed salad leaves",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8011,7 +7997,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8031,7 +8017,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a deep (approx. 22cm) thick-based pan on a medium heat for 2 minutes. Add the mustard seeds and when they start to pop, swirl the carom seeds through for 30 seconds. Stir in the asafetida and allow the flavours to infuse for 30 seconds, then stir in the papdi lilva and cook for 1½ minutes. Add the salt and turmeric, stir, cover and allow to cook for 2½ minutes. Pour in 300ml of boiling water, re-cover and cook for 1 minute, then turn the heat down slightly and leave to simmer for 4 minutes.\nStir in the new potatoes and sweet potatoes, followed by the masala paste, sesame seeds and coconut. Add the sugar, stir, cover and cook for 5 minutes. Then stir in a handful of the fresh coriander, re-cover and cook for 3 minutes.\nNow chop the aubergines into 4cm cubes. Add to the pan along with the purple yam, stir, cover and leave to cook for 16 minutes, stirring through gently every 3–4 minutes. Reduce the heat to low, stir in the final 100ml of boiling water and the banana, re-cover and cook for 7 minutes. Take off the heat and garnish with the remaining coriander. Leave to rest covered for 15 minutes.\nRe-heat and serve piping hot with lemon wedges.\nnote: Don’t cut the aubergine until it is time to add it and leave the banana skin on while it cooks so that the banana doesn’t disintegrate (but do remember to remove the skin before eating).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -8045,7 +8031,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.25,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8136,7 +8122,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8177,7 +8163,7 @@
   "method": "Put all the filling ingredients, including the filling masala paste, in a large bowl and gently but thoroughly mix everything together. The filling is all about texture, so don’t overwork it. Lightly oil your hands and make 16 balls of about 2cm in diameter. Compress these quite tightly without crushing the vegetables and set aside in a tray.\nMix the mashed potato, flours, cornflour and salt together in a bowl with your hands (I wear catering gloves coated with oil, but you can just oil your hands if you prefer). Make sure the flours are well mixed into the potato. Keeping your hands/gloves well oiled, divide the potato mixture into 16 chunks of approximately 30g each. Roll each chunk gently in your hands and then flatten and pat down so each one fills the palm of your hand and is approximately ½cm thick.\nTake a kofta filling ball and place in the middle of a potato patty. Gently fold over the edges of the potato mix to cover the kofta ball. Nip all the cracks together so that there are no gaps in the potato casing, and work the ball into shape using the palms of your hands. Repeat until all the kofta balls are finished.\nHeat the frying oil – about 10cm deep – in a large pan over a high heat (or in a deep fat fryer, if you have one) and when you think it is hot enough, test the temperature by dropping a little of the kofta mixture into the oil. When it is up to temperature, the pieces will quickly spring back up to float on the surface. Reduce the heat to medium.\nGently place about 5 koftas at a time in the oil and stir using a wooden or heatproof plastic spoon until they are golden brown (roughly 3–5 minutes). Remove from the oil with a slotted spoon or strainer and leave to rest on absorbent kitchen towel while you fry the next batch. Repeat until all the koftas have been fried, then leave to cool.\nHeat the oil in a thick-based pan on a medium heat, then swirl in the cumin seeds and let them gently froth. Just as they start to go brown, carefully add the onion paste, stir and cook for 10 minutes until it goes dark brown. Turn the heat to low and carefully add the blended tomatoes. Gently stir and simmer for 1 minute. Add the salt, turmeric, chilli powder, ground coriander, ground cumin, fresh coriander, sugar and the sauce masala paste. Mix through and cook for 1 minute, bringing all the spices and flavours together.\nNow loosen the sauce with the boiling water. Three-quarters cover the pan and cook on a medium heat for 7 minutes. Stir in the garam masala and cook for 1 minute before gently adding the koftas . Make sure all the koftas are covered with sauce, then remove from the heat. Cover the pan and leave to rest for 15 minutes.\nReheat for 10 minutes on a very low heat before serving carefully, making sure the koftas don’t break. If you’re planning on cooking this dish in advance, don’t add the koftas to the sauce until 10–15 minutes before you are ready to serve so they don’t disintegrate.\nServe with palak puri ( here ), jeera baath ( here ) and finely chopped red salad onions.",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.125,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -8191,7 +8177,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.875,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8219,7 +8205,7 @@
     "staple": false
    },
    {
-    "name": "Cauliflower florets",
+    "name": "Cauliflower",
     "qty": 15.0,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -8254,7 +8240,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.5,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8414,14 +8400,14 @@
     "staple": false
    },
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8491,7 +8477,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8553,7 +8539,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint leaves",
+    "name": "Mint",
     "qty": 2.0,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -8665,7 +8651,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8685,7 +8671,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based pan for 1½ minutes. Add the cumin seeds and swirl through the oil for 30 seconds, then add the drained rice and enjoy the sizzle. Stir with a wooden or heatproof plastic spoon for 45 seconds, then add the masala paste and stir for 1 minute. Add the salt and stir for 1 minute before adding the tomatoes, butter and turmeric. Stir through gently and cook uncovered for 2 minutes.\nAdd 500ml of boiling water and stir for 45 seconds, until simmering. Cook with the lid half-covering the pan for 6–7 minutes, stirring every 2 minutes to ensure that the rice isn’t sticking to the bottom of the pan, then reduce the heat to low and add 30ml of water. Put a large square of aluminium foil on top of the rice and tuck it into the edges of the pan to seal the rice in and keep it moist and fluffy while it steams. Cover with the lid, reduce the heat to the lowest setting and cook for 13–14 minutes. Take off the heat and leave to rest covered for 15 minutes.\nServe piping hot with renghan lothiu ( here ) or karella na reveya ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -8699,7 +8685,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.75,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8768,7 +8754,7 @@
   "method": "Crush the chillies, garlic and ginger together with a pinch of salt using a pestle and mortar (or a blender), to make a fine masala paste.\nHeat the oil in a thick-based pan for 1½ minutes. Add the cumin seeds and swirl through the oil for 30 seconds, then add the pigeon peas, masala paste, salt and turmeric and stir for 1 minute. Add the drained rice and enjoy the sizzle. Stir for 45 seconds, then add the butter and water and stir again. Half-cover with the lid and cook for 16 minutes, stirring through after 10 minutes.\nPut a large square of aluminium foil on top of the rice and tuck it into the edges of the pan to seal the rice in and keep it moist and fluffy while it steams. Cover with the lid, reduce the heat to the lowest setting and cook for 9 minutes. Take off the heat and leave to rest covered for 5 minutes.\nServe hot with tameta reveya ( here ) or bataka tameta ( here ).",
   "ingredients": [
    {
-    "name": "Fresh green chillies",
+    "name": "Green chillies",
     "qty": 1.25,
     "unit": "",
     "aisle": "Fruit & veg",
@@ -8782,7 +8768,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8927,7 +8913,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 1.0,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -8962,7 +8948,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.25,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -8983,7 +8969,7 @@
     "staple": false
    },
    {
-    "name": "Brown mustard seeds",
+    "name": "Mustard seeds",
     "qty": 0.25,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -9045,7 +9031,7 @@
     "staple": false
    },
    {
-    "name": "Root ginger",
+    "name": "Ginger",
     "qty": 0.8,
     "unit": "cm",
     "aisle": "Fruit & veg",
@@ -9080,7 +9066,7 @@
     "staple": false
    },
    {
-    "name": "Granulated sugar",
+    "name": "Sugar",
     "qty": 0.2,
     "unit": "tbsp",
     "aisle": "Spices & oils",
@@ -9094,7 +9080,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 0.2,
     "unit": "handful",
     "aisle": "Fruit & veg",
@@ -9108,7 +9094,7 @@
     "staple": false
    },
    {
-    "name": "Brown mustard seeds",
+    "name": "Mustard seeds",
     "qty": 0.2,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -9122,7 +9108,7 @@
     "staple": false
    },
    {
-    "name": "Fresh curry leaves",
+    "name": "Curry leaves",
     "qty": 2.0,
     "unit": "",
     "aisle": "Fruit & veg",

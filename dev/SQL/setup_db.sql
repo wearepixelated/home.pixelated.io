@@ -147,6 +147,19 @@ CREATE TABLE IF NOT EXISTS ingredients (
     CONSTRAINT ingredients_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
 ) ENGINE=InnoDB;
 
+-- Other names for an ingredient ( "Fresh ginger", "Root ginger" for "Ginger" ): a name typed in a recipe, or imported, that is an alias becomes the
+-- real ingredient, so there is one of each and no fuzzy matching. alias is lower case. Ingredient::findOrCreate() reads it; the list is in
+-- dev/SQL/data/ingredient_aliases.json and build_recipe_seed.py writes it ( and merges any duplicate already stored ).
+CREATE TABLE IF NOT EXISTS ingredient_aliases (
+    family_id     INT UNSIGNED NOT NULL,
+    alias         VARCHAR(100) NOT NULL,
+    ingredient_id INT UNSIGNED NOT NULL,
+    PRIMARY KEY (family_id, alias),
+    KEY ingredient_aliases_ingredient (ingredient_id),
+    CONSTRAINT ia_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
+    CONSTRAINT ia_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+
 -- Specific ingredients a person avoids ( an allergy or a dislike ), chosen from the ingredients. A recipe containing one does not suit
 -- that person, so it does not suit any meal they are eating.
 CREATE TABLE IF NOT EXISTS person_avoids (

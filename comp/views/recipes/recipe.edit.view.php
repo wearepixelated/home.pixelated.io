@@ -48,9 +48,11 @@ $row = function (array $line, int $i) use ($number) { ?>
 <p class="crumb"><a class="link-grow" href="/recipes">Recipes</a> / <?= $is_new ? 'New' : '<a class="link-grow" href="' . $back . '">' . Ui::e(Recipe::title($recipe->name)) . '</a>'; ?></p>
 
 <?php if (!$is_new) { $main = $photos[0] ?? null; ?>
-    <figure class="edit-hero photo-frame">
-        <a class="photo-edit" href="#photos" aria-label="Edit the photos" title="Edit the photos"><?= Ui::icon('edit'); ?></a>
-        <?= Ui::dish(['id' => $recipe->id, 'name' => $recipe->name, 'image' => $main['file'] ?? null]); ?>
+    <figure class="edit-hero">
+        <div class="photo-frame">
+            <?= Ui::dish(['id' => $recipe->id, 'name' => $recipe->name, 'image' => $main['file'] ?? null]); ?>
+            <a class="photo-pencil" href="#photos" aria-label="Edit the photos" title="Edit the photos"><?= Ui::icon('edit'); ?></a>
+        </div>
         <figcaption><?= $main ? Ui::credit($main['credit'], $main['source']) : '<p class="credit">No photo yet. <a class="link-grow" href="#photos">Add one</a></p>'; ?></figcaption>
     </figure>
 <?php } ?>
@@ -66,20 +68,25 @@ $row = function (array $line, int $i) use ($number) { ?>
     </div>
 </div>
 
-<section class="person-card photos" id="photos">
-    <h2>Photos <?php if (!$is_new) { ?><small class="muted"><?= count($photos); ?> of <?= RecipeImage::MAX; ?></small><?php } ?></h2>
-    <?php if ($is_new) { ?>
+<?php if ($is_new) { ?>
+    <section class="person-card photos">
+        <h2>Photos</h2>
         <p class="hint">Save the recipe first, then you can add photos to it.</p>
-    <?php } else {
-        $last = count($photos) - 1;
-        /** One button that changes one photo: $action is "/remove" or "/move", $to is main, up or down. $label is markup the view built, so it is not escaped. */
-        $tool = function (string $action, array $photo, string $label, string $aria, string $to = '', string $class = '', bool $off = false) use ($csrf, $recipe) { ?>
-            <form method="post" action="/recipe/photo<?= $action; ?>">
-                <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $recipe->id; ?>"><input type="hidden" name="photo" value="<?= (int) $photo['id']; ?>">
-                <?php if ($to !== '') { ?><input type="hidden" name="to" value="<?= $to; ?>"><?php } ?>
-                <button class="btn<?= $class !== '' ? ' ' . $class : ''; ?>" type="submit" aria-label="<?= Ui::e($aria); ?>" title="<?= Ui::e($aria); ?>"<?= $off ? ' disabled' : ''; ?>><?= $label; ?></button>
-            </form>
-        <?php }; ?>
+    </section>
+<?php } else {
+    // closed on arrival: the pencil on the header photo, or a link ending #photos ( after adding or removing one ), opens it
+    $last = count($photos) - 1;
+    /** One button that changes one photo: $action is "/remove" or "/move", $to is main, up or down. $label is markup the view built, so it is not escaped. */
+    $tool = function (string $action, array $photo, string $label, string $aria, string $to = '', string $class = '', bool $off = false) use ($csrf, $recipe) { ?>
+        <form method="post" action="/recipe/photo<?= $action; ?>">
+            <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $recipe->id; ?>"><input type="hidden" name="photo" value="<?= (int) $photo['id']; ?>">
+            <?php if ($to !== '') { ?><input type="hidden" name="to" value="<?= $to; ?>"><?php } ?>
+            <button class="btn<?= $class !== '' ? ' ' . $class : ''; ?>" type="submit" aria-label="<?= Ui::e($aria); ?>" title="<?= Ui::e($aria); ?>"<?= $off ? ' disabled' : ''; ?>><?= $label; ?></button>
+        </form>
+    <?php }; ?>
+    <details class="fold photos">
+        <summary class="fold-head"><span>Photos <small class="muted"><?= count($photos); ?> of <?= RecipeImage::MAX; ?></small></span><span class="muted">Add, remove or reorder</span></summary>
+        <div class="person-card" id="photos">
         <p class="hint">The first photo is the main one: it is the header above, and what the recipe list and Today show.</p>
         <?php if ($photos) { ?>
             <ul class="photo-grid">
@@ -123,8 +130,9 @@ $row = function (array $line, int $i) use ($number) { ?>
         <?php } else { ?>
             <p class="hint">That is the most photos a recipe can have. Remove one to add another.</p>
         <?php } ?>
-    <?php } ?>
-</section>
+        </div>
+    </details>
+<?php } ?>
 
 <datalist id="ingredient-names">
     <?php foreach ($ingredient_names as $name) { ?><option value="<?= Ui::e($name); ?>"><?php } ?>

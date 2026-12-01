@@ -43,6 +43,7 @@ $current = fn(array $item) => in_array($segment, explode('|', $item[3]), true) ?
 
 $flash = Application::$app->session->getFlash('fail') ?: Application::$app->session->getFlash('success');
 $flash_failed = (bool) Application::$app->session->getFlash('fail');
+$flash_undo = Application::$app->session->getFlash('undo');   // where the Undo button in the toast posts to, when the action can be undone
 
 ?>
 <!doctype html>
@@ -82,7 +83,7 @@ $flash_failed = (bool) Application::$app->session->getFlash('fail');
         </p>
     </footer>
 
-    <div class="toast<?= $flash_failed ? ' fail' : ''; ?>" id="toast" role="status" aria-live="polite"<?= $flash ? ' data-flash' : ''; ?>><span class="toast-msg"><?= Ui::e($flash); ?></span></div>
+    <div class="toast<?= $flash_failed ? ' fail' : ''; ?>" id="toast" role="status" aria-live="polite"<?= $flash ? ' data-flash' : ''; ?>><span class="toast-msg"><?= Ui::e($flash); ?></span><?php if ($flash && $flash_undo) { ?><form method="post" action="<?= Ui::e($flash_undo); ?>"><?= Ui::csrf(); ?><button type="submit">Undo</button></form><?php } ?></div>
     <script defer src="<?= Tools::asset('/assets/scripts/site.min.js'); ?>"></script>
 </body>
 

@@ -65,7 +65,7 @@
     if ( toast && toast.hasAttribute( 'data-flash' ) && $( '.toast-msg', toast ).textContent.trim() !== '' ) {
         toast.removeAttribute( 'data-flash' );
         toast.classList.add( 'show' );
-        toastTimer = setTimeout( function () { toast.classList.remove( 'show' ); }, 6000 );
+        toastTimer = setTimeout( function () { toast.classList.remove( 'show' ); }, $( 'form', toast ) ? 8000 : 6000 );   // an Undo gets the longer wait
     }
 
     // ----- recipe filters: remembered. Every selection carries "needs" ( even empty ), so a bare /recipes means "restore what I had".
@@ -189,6 +189,33 @@
         // send the form once it has landed ( the page that loads next shows the new week )
         setTimeout( function () { form.dataset.rolled = '1'; form.requestSubmit ? form.requestSubmit() : form.submit(); }, 1100 );
     } );
+
+    // ----- the roll options: a click anywhere else ( or Escape ) closes the panel, and what was chosen is kept in this browser for the next roll
+    var rollOptions = $( '.roll-options' );
+    if ( rollOptions ) {
+        var rollFields = $$( 'select', rollOptions );
+        var rollKey = 'home-roll-options';
+        try {
+            var kept = JSON.parse( localStorage.getItem( rollKey ) || '{}' );
+            rollFields.forEach( function ( field ) {
+                var known = Array.prototype.some.call( field.options, function ( option ) { return option.value === kept[field.name]; } );
+                if ( known ) { field.value = kept[field.name]; }
+            } );
+        } catch ( e ) {}
+        rollOptions.addEventListener( 'change', function () {
+            try {
+                var now = {};
+                rollFields.forEach( function ( field ) { now[field.name] = field.value; } );
+                localStorage.setItem( rollKey, JSON.stringify( now ) );
+            } catch ( e ) {}
+        } );
+        document.addEventListener( 'click', function ( event ) {
+            if ( rollOptions.open && !rollOptions.contains( event.target ) ) { rollOptions.open = false; }
+        } );
+        document.addEventListener( 'keydown', function ( event ) {
+            if ( event.key === 'Escape' && rollOptions.open ) { rollOptions.open = false; $( 'summary', rollOptions ).focus(); }
+        } );
+    }
 
     // ----- fields that submit themselves
     document.addEventListener( 'change', function ( event ) {

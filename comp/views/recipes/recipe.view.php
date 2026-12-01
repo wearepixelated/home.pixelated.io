@@ -27,9 +27,11 @@ $at = fn(int $id, ?int $photo = null) => '/recipe?' . http_build_query(array_fil
 ?>
 <p class="crumb"><a class="link-grow" href="/recipes">Recipes</a></p>
 <div class="recipe">
-    <div class="photo-frame">
-        <a class="photo-edit" href="/recipe/edit?id=<?= (int) $recipe->id; ?>#photos" aria-label="Edit the photos" title="Edit the photos"><?= Ui::icon('edit'); ?></a>
-        <?= Ui::dish($dish($shown)); ?>
+    <div>
+        <div class="photo-frame">
+            <?= Ui::dish($dish($shown)); ?>
+            <a class="photo-pencil" href="/recipe/edit?id=<?= (int) $recipe->id; ?>#photos" aria-label="Edit the photos" title="Edit the photos"><?= Ui::icon('edit'); ?></a>
+        </div>
         <?php if (count($photos) > 1) { ?>
             <nav class="gallery" aria-label="Photos of <?= Ui::e($name); ?>">
                 <?php foreach ($photos as $n => $photo) { $now = $shown && (int) $photo['id'] === (int) $shown['id']; ?>

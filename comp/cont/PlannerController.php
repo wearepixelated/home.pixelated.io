@@ -12,6 +12,7 @@
 
 namespace homeadmin\cont;
 
+use homeadmin\core\Application;
 use homeadmin\core\Ui;
 use homeadmin\models\Diet;
 use homeadmin\models\DietNeeds;
@@ -182,12 +183,41 @@ class PlannerController extends HomeController
         return $this->render('planner/change', $params);
     }
 
+    /**
+     * Reset the week: take out every unlocked meal from tomorrow on. Nothing asks first ( a locked day stays, and it can be undone ): the toast has an Undo.
+     */
     public function clear(): string
     {
         $this->guard();
         $from = Plan::weekStart($this->text('week', 10));
         // clearing is a roll's cousin: it leaves today and earlier alone too
-        MealPlan::clearRange($this->family(), max($from, Plan::firstRollableDate()), date('Y-m-d', strtotime("$from +6 days")));
-        return $this->go('/planner?week=' . $from, 'Cleared the unlocked meals from tomorrow on.');
+        $start = max($from, Plan::firstRollableDate());
+        $end = date('Y-m-d', strtotime("$from +6 days"));
+        $gone = MealPlan::unlockedIn($this->family(), $start, $end);
+        if (!$gone) {
+            return $this->go('/planner?week=' . $from, 'Nothing to reset: no unlocked meals from tomorrow on.');
+        }
+
+        MealPlan::clearRange($this->family(), $start, $end);
+        $session = Application::$app->session;
+        $session->set('plan_undo', ['week' => $from, 'rows' => $gone]);
+        $session->setFlash('undo', '/planner/undo');   // the toast shows an Undo button for it ( layouts/main.layout.php )
+        return $this->go('/planner?week=' . $from, 'Reset the week: took out ' . count($gone) . ' meal' . (count($gone) === 1 ? '' : 's') . '. Locked days stay.');
+    }
+
+    /**
+     * Put back what the last reset took out ( only into slots that are still empty )
+     */
+    public function undo(): string
+    {
+        $this->guard();
+        $session = Application::$app->session;
+        $undo = $session->get('plan_undo');
+        $session->remove('plan_undo');
+        if (!is_array($undo) || empty($undo['rows'])) {
+            return $this->go('/planner', null, 'There is nothing to undo.');
+        }
+        $back = MealPlan::putBack($this->family(), $undo['rows']);
+        return $this->go('/planner?week=' . Plan::weekStart((string) ($undo['week'] ?? '')), 'Put back ' . $back . ' meal' . ($back === 1 ? '' : 's') . '.');
     }
 }

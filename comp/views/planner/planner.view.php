@@ -71,6 +71,10 @@ $planned = count(array_filter($plan, fn($row) => !empty($row['recipe_id'])));
                 </div>
             </details>
         </form>
+        <form method="post" action="/planner/clear">
+            <?= $csrf; ?><input type="hidden" name="week" value="<?= $from; ?>">
+            <button class="btn btn-quiet" type="submit" title="Takes out every meal that is not locked, from tomorrow on. The toast has an Undo."<?= $planned ? '' : ' disabled'; ?>>Reset the week</button>
+        </form>
         <?php // always in the row, so the week does not move when it is filled or emptied ?>
         <p class="week-hint muted"><?php if (!$recipes) { ?>No recipes yet. Add the first one and the roll has something to choose from.<?php } elseif (!$planned) { ?>Nothing planned yet. Roll the week, or tap a meal to choose one.<?php } elseif ($shop_stale) { ?><span class="stale"><?= Ui::icon('alert'); ?>The shopping list is out of date. <a class="link-grow" href="/shopping">Rebuild it</a></span><?php } ?></p>
         <form method="post" action="/shopping/build">

@@ -111,6 +111,39 @@ class MealPlan extends FamilyModel
     }
 
     /**
+     * The planned meals clearRange() would take out ( unlocked ones that hold a recipe ), kept so they can be put back
+     *
+     * @return     array  rows ( plan_date, slot, recipe_id )
+     */
+    public static function unlockedIn(int $family_id, string $from, string $to): array
+    {
+        return self::query($family_id, "SELECT plan_date, slot, recipe_id FROM meal_plan
+                                        WHERE {family} AND plan_date BETWEEN :from_date AND :to_date AND locked = 0 AND recipe_id IS NOT NULL LIMIT 200",
+                           ['from_date' => $from, 'to_date' => $to])->fetchAll(\PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * Put meals back ( the rows unlockedIn() gave ), but only into a slot that is still empty: what was chosen since stays
+     *
+     * @return     int  meals put back
+     */
+    public static function putBack(int $family_id, array $rows): int
+    {
+        if (!$rows) {
+            return 0;
+        }
+        $dates = array_column($rows, 'plan_date');
+        $now = self::between($family_id, min($dates), max($dates));
+        $back = 0;
+        foreach ($rows as $row) {
+            if (empty($now[$row['plan_date'] . '|' . $row['slot']]['recipe_id']) && self::place($family_id, $row['plan_date'], $row['slot'], (int) $row['recipe_id'], false)) {
+                $back++;
+            }
+        }
+        return $back;
+    }
+
+    /**
      * Lock every planned meal in a range ( what a finished shop has bought for ), so a roll leaves them alone
      *
      * @return     int  meals locked

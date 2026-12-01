@@ -41,7 +41,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -129,7 +129,7 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -305,7 +305,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -393,7 +393,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -446,7 +446,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -527,7 +527,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -587,14 +587,14 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 20,
     "unit": "g",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -696,14 +696,14 @@
     "staple": false
    },
    {
-    "name": "Toasted sesame oil",
+    "name": "Sesame oil",
     "qty": 1,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -865,7 +865,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -891,7 +891,7 @@
   "method": "Drain the tinned chickpeas in a sieve and rinse them well under cold water. Pat dry and keep only a small handful to use; they are a garnish here.\nHeat the olive oil in a small frying pan over a medium heat. Add the chickpeas with the smoked paprika and ground cumin and fry for 4 to 5 minutes, shaking the pan, until lightly crisp and fragrant.\nWhisk the tahini with the lemon juice and a splash of water until smooth and pourable, then season with salt.\nDice the cucumber and tomato small and chop the fresh parsley.\nSeparate the lettuce leaves, rinse them and set out the sturdiest ones like little boats.\nSpoon the cucumber and tomato into each lettuce leaf, top with the warm spiced chickpeas and drizzle with the tahini sauce. Finish with the parsley and eat straight away.",
   "ingredients": [
    {
-    "name": "Tinned chickpeas",
+    "name": "Chickpeas",
     "qty": 45,
     "unit": "g",
     "aisle": "Tins & dry",
@@ -919,7 +919,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1060,7 +1060,7 @@
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -1156,7 +1156,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1216,14 +1216,14 @@
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1258,7 +1258,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1311,7 +1311,7 @@
     "staple": false
    },
    {
-    "name": "Toasted sesame oil",
+    "name": "Sesame oil",
     "qty": 1,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -1459,7 +1459,7 @@
     "staple": true
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1519,14 +1519,14 @@
     "staple": false
    },
    {
-    "name": "Fresh mint",
+    "name": "Mint",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1540,7 +1540,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1628,7 +1628,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1748,7 +1748,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 20,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1829,7 +1829,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1878,7 +1878,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -1952,7 +1952,7 @@
     "staple": false
    },
    {
-    "name": "Toasted sesame oil",
+    "name": "Sesame oil",
     "qty": 1,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2019,7 +2019,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2086,7 +2086,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2128,7 +2128,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2181,14 +2181,14 @@
     "staple": false
    },
    {
-    "name": "Black mustard seeds",
+    "name": "Mustard seeds",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2241,7 +2241,7 @@
   "method": "Rinse the basmati rice until the water runs clear. Cook in a covered pan of water on a low heat for 10 to 12 minutes, then rest off the heat with the lid on for 5 minutes.\nDrain the tinned chickpeas, rinse them well and measure out only a small handful; they are used as a garnish-sized addition for low FODMAP. Peel and grate the ginger.\nWarm the garlic-infused olive oil in a deep frying pan over a medium heat. Add the cumin seeds and let them sizzle for 20 seconds, then stir in the ginger, ground turmeric and garam masala for 30 seconds.\nPour in the chopped tomatoes and simmer for 8 minutes until the sauce is thicker and the oil starts to separate.\nAdd the coconut milk and chickpeas and simmer gently for 8 minutes, stirring occasionally.\nStir in the baby spinach until it wilts, then taste and add salt. Chop the fresh coriander.\nServe over the rice, sprinkled with fresh coriander.",
   "ingredients": [
    {
-    "name": "Tinned chickpeas",
+    "name": "Chickpeas",
     "qty": 45,
     "unit": "g",
     "aisle": "Tins & dry",
@@ -2269,7 +2269,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2283,7 +2283,7 @@
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2311,7 +2311,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2453,7 +2453,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2513,7 +2513,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2594,7 +2594,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2640,7 +2640,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2661,7 +2661,7 @@
     "staple": false
    },
    {
-    "name": "Toasted sesame oil",
+    "name": "Sesame oil",
     "qty": 1,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -2728,7 +2728,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -2802,7 +2802,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3025,7 +3025,7 @@
     "staple": false
    },
    {
-    "name": "Fresh rosemary",
+    "name": "Rosemary",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3099,14 +3099,14 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -3180,7 +3180,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3282,7 +3282,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3349,7 +3349,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3416,7 +3416,7 @@
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -3444,7 +3444,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3476,7 +3476,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3557,7 +3557,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3645,7 +3645,7 @@
     "staple": false
    },
    {
-    "name": "Toasted sesame oil",
+    "name": "Sesame oil",
     "qty": 1,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -3719,7 +3719,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3860,7 +3860,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3934,7 +3934,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -3980,7 +3980,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 20,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4061,14 +4061,14 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -4121,7 +4121,7 @@
     "staple": false
    },
    {
-    "name": "Tinned chickpeas",
+    "name": "Chickpeas",
     "qty": 45,
     "unit": "g",
     "aisle": "Tins & dry",
@@ -4170,7 +4170,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4332,7 +4332,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4385,7 +4385,7 @@
     "staple": false
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4406,7 +4406,7 @@
     "staple": false
    },
    {
-    "name": "Fresh coriander",
+    "name": "Coriander",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4480,7 +4480,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 15,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4614,7 +4614,7 @@
     "staple": false
    },
    {
-    "name": "Fresh basil",
+    "name": "Basil",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4727,7 +4727,7 @@
     "staple": true
    },
    {
-    "name": "Fresh ginger",
+    "name": "Ginger",
     "qty": 10,
     "unit": "g",
     "aisle": "Fruit & veg",
@@ -4928,7 +4928,7 @@
     "staple": false
    },
    {
-    "name": "Ground turmeric",
+    "name": "Turmeric",
     "qty": 0.5,
     "unit": "tsp",
     "aisle": "Spices & oils",
@@ -4970,7 +4970,7 @@
     "staple": false
    },
    {
-    "name": "Fresh parsley",
+    "name": "Parsley",
     "qty": 5,
     "unit": "g",
     "aisle": "Fruit & veg",

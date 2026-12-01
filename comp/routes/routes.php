@@ -41,6 +41,7 @@ $app->router->post('/planner/reroll', [PlannerController::class, 'reroll']);
 $app->router->post('/planner/set', [PlannerController::class, 'set']);
 $app->router->post('/planner/lock', [PlannerController::class, 'lock']);
 $app->router->post('/planner/clear', [PlannerController::class, 'clear']);
+$app->router->post('/planner/undo', [PlannerController::class, 'undo']);
 
 // Recipes and ingredients
 $app->router->get('/recipes', [RecipesController::class, 'index']);
