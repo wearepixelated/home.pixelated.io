@@ -15,8 +15,6 @@
 
 namespace homeadmin\core;
 
-// use homeadmin\core\exception\NotFoundException;
-
 class Router
 {
     private Request $request;
@@ -78,11 +76,9 @@ class Router
         $callback = $this->routeMap[$method][$url] ?? false;
 
         if ( Application::isGuest() && $callback[1] != 'login' && Application::$app->request->url != '/holding' ){
-            /* throw new NotFoundException(); */
             http_response_code(404);
             return  $this->response->redirect('/login');
         }elseif (!$callback) {
-            /* throw new NotFoundException(); */
             http_response_code(404);
             return $this->renderView('fourofour/fourofour');
         }
@@ -117,18 +113,5 @@ class Router
     public function renderView(string $view, $params = []): string
     {
         return Application::$app->view->renderView($view, $params);
-    }
-
-    /**
-     * Return a renderViewOnly ( useful for ajax )
-     *
-     * @param      string  $view    The view
-     * @param      array   $params  The parameters
-     *
-     * @return     <type>  renderView HTMl only
-     */
-    public function renderViewOnly(string $view, $params = [])
-    {
-        return Application::$app->view->renderViewOnly($view, $params);
     }
 }

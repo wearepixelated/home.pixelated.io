@@ -59,7 +59,7 @@ $none = !$needs && !$favourites && $who === '';
                     <?= Ui::dish($recipe, '', true); ?>
                     <div class="c-body">
                         <span class="c-name"><?= Ui::e(Recipe::title($recipe['name'])); ?></span>
-                        <span class="chips"><?= Ui::needs($recipe); ?></span>
+                        <span class="chips"><?= Ui::needs($recipe); ?><?php foreach ($recipe['versions'] as $version) { ?><span class="pill">Also <?= Ui::e(lcfirst(Recipe::versionLabel($version))); ?></span><?php } ?></span>
                     </div>
                 </a>
                 <form method="post" action="/recipe/favourite">

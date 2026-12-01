@@ -5,6 +5,7 @@
   .today-grid { grid-template-columns: 1fr; }
   .glance { grid-template-columns: 1fr; }
   .recipe { grid-template-columns: 1fr; gap: var(--s5); }
+  .edit-hero .thumb { aspect-ratio: 16 / 9; }
   .people { grid-template-columns: 1fr; }
   .aisles, .trolley .items { columns: 1; }
   .nav { display: none; }

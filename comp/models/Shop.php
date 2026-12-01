@@ -13,13 +13,13 @@
 namespace homeadmin\models;
 
 use homeadmin\core\Application;
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
 
 /**
  * One shop: the list you are using and the days it covers. One is open at a time. Finishing it closes it, carries what
  * was not bought to a new open one, and keeps the finished one as history.
  */
-class Shop extends DbModel
+class Shop extends FamilyModel
 {
     public int $id = 0;
     public int $family_id = 0;
@@ -65,13 +65,8 @@ class Shop extends DbModel
      */
     public function setRange(string $from, string $to, ?string $plan_hash = null): void
     {
-        $statement = self::prepare("UPDATE shops SET date_from = :date_from, date_to = :date_to, plan_hash = :plan_hash WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':plan_hash', $plan_hash);
-        $statement->bindValue(':date_from', $from);
-        $statement->bindValue(':date_to', $to);
-        $statement->bindValue(':id', $this->id);
-        $statement->bindValue(':family_id', $this->family_id);
-        $statement->execute();
+        self::query((int) $this->family_id, "UPDATE shops SET date_from = :date_from, date_to = :date_to, plan_hash = :plan_hash WHERE id = :id AND {family}",
+                    ['plan_hash' => $plan_hash, 'date_from' => $from, 'date_to' => $to, 'id' => $this->id]);
         $this->date_from = $from;
         $this->date_to = $to;
         $this->plan_hash = $plan_hash;
@@ -95,20 +90,14 @@ class Shop extends DbModel
     public function finish(): int
     {
         return (int) Application::$app->db->transaction(function () {
-            $close = self::prepare("UPDATE shops SET status = 'done', completed = NOW() WHERE id = :id AND family_id = :family_id AND status = 'open'");
-            $close->bindValue(':id', $this->id);
-            $close->bindValue(':family_id', $this->family_id);
-            $close->execute();
+            self::query((int) $this->family_id, "UPDATE shops SET status = 'done', completed = NOW() WHERE id = :id AND {family} AND status = 'open'", ['id' => $this->id]);
 
             $next = new self();
             $next->family_id = $this->family_id;
             $next_id = $next->create();
 
-            $carry = self::prepare("UPDATE shopping_items SET shop_id = :next WHERE shop_id = :id AND family_id = :family_id AND ticked = 0 AND have = 0");
-            $carry->bindValue(':next', $next_id);
-            $carry->bindValue(':id', $this->id);
-            $carry->bindValue(':family_id', $this->family_id);
-            $carry->execute();
+            $carry = self::query((int) $this->family_id, "UPDATE shopping_items SET shop_id = :next WHERE shop_id = :id AND {family:shopping_items} AND ticked = 0 AND have = 0",
+                                 ['next' => $next_id, 'id' => $this->id]);
             return $carry->rowCount();
         });
     }
@@ -118,9 +107,7 @@ class Shop extends DbModel
      */
     public static function lastFinished(int $family_id): ?self
     {
-        $statement = self::prepare("SELECT * FROM shops WHERE family_id = :family_id AND status = 'done' ORDER BY completed DESC, id DESC LIMIT 1");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT * FROM shops WHERE {family} AND status = 'done' ORDER BY completed DESC, id DESC LIMIT 1");
         return $statement->fetchObject(self::class) ?: null;
     }
 

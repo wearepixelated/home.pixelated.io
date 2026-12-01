@@ -13,7 +13,6 @@
 namespace homeadmin\cont;
 
 use homeadmin\core\middlewares\AdminMiddleware;
-use homeadmin\models\Diet;
 use homeadmin\models\Family;
 use homeadmin\models\Ingredient;
 use homeadmin\models\Person;
@@ -74,20 +73,7 @@ class PeopleController extends HomeController
         }
 
         $person->family_id = $this->family();
-        $person->name = $this->text('name', 60);
-        $person->kind = $this->text('kind', 5);
-        $person->serving = $this->text('serving', 5);
-        $person->hue = $this->text('hue', 5);
-        $person->eats = isset(Diet::LEVELS[$this->text('eats', 12)]) ? $this->text('eats', 12) : 'vegan';
-        foreach (array_keys(Diet::FLAGS) as $flag) {
-            $person->{'need_' . $flag} = (int) isset($_POST['flags'][$flag]);
-        }
-        // no alliums means no garlic, so a person who needs the first needs the second
-        if ($person->need_allium_free) {
-            $person->need_garlic_free = 1;
-        }
-        $person->active = (int) isset($_POST['active']);
-        $person->normalise();
+        $person->fromForm($_POST);
 
         if (!$person->validate()) {
             return $this->go('/people', null, 'A person needs a name');
@@ -101,15 +87,10 @@ class PeopleController extends HomeController
         }
 
         // a new picture, or the remove tick. A bad picture does not undo the rest of the save.
-        $upload = $_FILES['photo'] ?? null;
-        $uploading = $upload && ($upload['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_NO_FILE;
         try {
-            if ($uploading) {
-                $file = PersonPhoto::store((int) $id, $upload);
-                Person::setPhoto($this->family(), (int) $id, $file);
-                PersonPhoto::delete($old_photo);
-            } elseif (isset($_POST['remove_photo']) && $old_photo) {
-                Person::setPhoto($this->family(), (int) $id, null);
+            $photo = PersonPhoto::fromRequest((int) $id, $_FILES['photo'] ?? null, isset($_POST['remove_photo']), $old_photo);
+            if ($photo !== false) {
+                Person::setPhoto($this->family(), (int) $id, $photo);
                 PersonPhoto::delete($old_photo);
             }
         } catch (\RuntimeException $e) {

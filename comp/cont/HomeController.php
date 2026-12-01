@@ -14,6 +14,7 @@ namespace homeadmin\cont;
 
 use homeadmin\core\Application;
 use homeadmin\core\Controller;
+use homeadmin\core\Input;
 use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
 
@@ -59,8 +60,7 @@ abstract class HomeController extends Controller
      */
     protected function text(string $key, int $max = 255): string
     {
-        $value = $_POST[$key] ?? $_GET[$key] ?? '';
-        return is_string($value) ? mb_substr(trim($value), 0, $max) : '';
+        return Input::text($_POST + $_GET, $key, $max);
     }
 
     protected function int(string $key): int

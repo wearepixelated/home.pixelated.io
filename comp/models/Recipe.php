@@ -13,9 +13,10 @@
 namespace homeadmin\models;
 
 use homeadmin\core\Application;
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
+use homeadmin\core\Input;
 
-class Recipe extends DbModel
+class Recipe extends FamilyModel
 {
     public const MEALS = ['dinner' => 'Dinner', 'lunch' => 'Lunch', 'both' => 'Lunch or dinner'];
 
@@ -44,6 +45,7 @@ class Recipe extends DbModel
     public ?int $cook_minutes = null;
     public ?string $tip = null;
     public ?string $source = null;
+    public ?int $variant_of = null;
     public ?string $method = null;
     public int $active = 1;
 
@@ -54,7 +56,7 @@ class Recipe extends DbModel
 
     public function attributes(): array
     {
-        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'animal', 'gluten_free', 'garlic_free', 'allium_free', 'low_fodmap', 'image', 'image_credit', 'image_source', 'prep_minutes', 'cook_minutes', 'tip', 'source', 'method', 'active'];
+        return ['family_id', 'name', 'meal', 'diet', 'favourite', 'animal', 'gluten_free', 'garlic_free', 'allium_free', 'low_fodmap', 'image', 'image_credit', 'image_source', 'prep_minutes', 'cook_minutes', 'tip', 'source', 'variant_of', 'method', 'active'];
     }
 
     public function assigners(): array
@@ -82,19 +84,95 @@ class Recipe extends DbModel
      */
     public static function find(int $family_id, string $term = '', ?array $need = null, bool $favourites = false, ?string $slot = null): array
     {
-        $statement = self::prepare("SELECT recipes.id, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.animal, recipes.gluten_free, recipes.garlic_free, recipes.allium_free, recipes.low_fodmap, recipes.active, recipes.image,
+        $params = ['term' => '%' . $term . '%'];
+        if ($slot) {
+            $params['slot'] = $slot;
+        }
+        $statement = self::query($family_id, "SELECT recipes.id, recipes.variant_of, recipes.name, recipes.meal, recipes.diet, recipes.favourite, recipes.animal, recipes.gluten_free, recipes.garlic_free, recipes.allium_free, recipes.low_fodmap, recipes.active, recipes.image,
                                            (SELECT COUNT(*) FROM recipe_ingredients WHERE recipe_ingredients.recipe_id = recipes.id) AS ingredient_count
                                     FROM recipes
-                                    WHERE recipes.family_id = :family_id AND recipes.name LIKE :term
+                                    WHERE {family} AND recipes.name LIKE :term
                                     AND 1 = 1" . Diet::sql($need ?? Diet::none()) . ($favourites ? ' AND recipes.favourite = 1' : '') . ($slot ? " AND recipes.meal IN ('both', :slot)" : '') . "
-                                    ORDER BY recipes.active DESC, recipes.favourite DESC, recipes.name ASC LIMIT 300");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':term', '%' . $term . '%');
-        if ($slot) {
-            $statement->bindValue(':slot', $slot);
-        }
-        $statement->execute();
+                                    ORDER BY recipes.active DESC, recipes.favourite DESC, recipes.name ASC LIMIT 300", $params);
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * One row per dish. The versions of one dish ( a gluten free way, a low FODMAP way: see variant_of ) that are in $rows come together
+     * under the plainest of them, which gets "versions": the others, to show as "also gluten free".
+     *
+     * @param      array  $rows  from find(), in the order wanted
+     *
+     * @return     array  the rows that stand for a dish, each with "versions", in the order their dish first came
+     */
+    public static function dishes(array $rows): array
+    {
+        $groups = [];
+        foreach ($rows as $row) {
+            $groups[$row['variant_of'] ?? $row['id']][] = $row;
+        }
+        $rank = array_flip(array_keys(self::DIETS));
+        $dishes = [];
+        foreach ($groups as $group) {
+            usort($group, fn($a, $b) => $rank[$a['diet']] <=> $rank[$b['diet']] ?: $a['id'] <=> $b['id']);
+            $first = array_shift($group);
+            $first['versions'] = $group;
+            $dishes[] = $first;
+        }
+        return $dishes;
+    }
+
+    /**
+     * Every way a dish is made, the plainest first
+     *
+     * @param      int       $id          any one of them
+     * @param      int|null  $variant_of  that recipe's variant_of
+     *
+     * @return     array  rows ( id, name, diet, gluten_free, low_fodmap ), or none when the dish is made only one way
+     */
+    public static function versions(int $family_id, int $id, ?int $variant_of): array
+    {
+        $base = $variant_of ?: $id;
+        $rows = self::query($family_id, "SELECT id, name, diet, gluten_free, low_fodmap FROM recipes
+                                         WHERE {family} AND (id = :base OR variant_of = :base_too) ORDER BY diet + 0 ASC, id ASC LIMIT 12",
+                            ['base' => $base, 'base_too' => $base])->fetchAll(\PDO::FETCH_ASSOC);
+        return count($rows) > 1 ? $rows : [];
+    }
+
+    /**
+     * What to call one way of making a dish: "Standard", "Gluten free", "Low FODMAP"
+     *
+     * @param      array  $row  anything with gluten_free and low_fodmap
+     */
+    public static function versionLabel(array $row): string
+    {
+        return $row['low_fodmap'] ? Diet::FLAGS['low_fodmap'] : ($row['gluten_free'] ? Diet::FLAGS['gluten_free'] : 'Standard');
+    }
+
+    /**
+     * The plain recipes this one could be a version of: not itself, not a version of something else, and none at all when it has versions of its own ( one level only )
+     *
+     * @param      int  $id  this recipe, 0 for a new one
+     *
+     * @return     array  rows ( id, name )
+     */
+    public static function basesFor(int $family_id, int $id): array
+    {
+        if ($id && self::query($family_id, "SELECT 1 FROM recipes WHERE {family} AND variant_of = :id LIMIT 1", ['id' => $id])->fetchColumn()) {
+            return [];
+        }
+        return self::query($family_id, "SELECT id, name FROM recipes WHERE {family} AND variant_of IS NULL AND id <> :id ORDER BY name ASC LIMIT 1000", ['id' => $id])->fetchAll(\PDO::FETCH_ASSOC);
+    }
+
+    /**
+     * Make this recipe a version of another, if that is allowed ( see basesFor ), or of none
+     *
+     * @param      int  $wanted  the plain recipe's id, 0 for none
+     */
+    public function chooseBase(int $family_id, int $wanted): void
+    {
+        $allowed = array_map('intval', array_column(self::basesFor($family_id, (int) $this->id), 'id'));
+        $this->variant_of = ($wanted > 0 && in_array($wanted, $allowed, true)) ? $wanted : null;
     }
 
     /**
@@ -106,10 +184,8 @@ class Recipe extends DbModel
      */
     public static function rollable(int $family_id, ?array $need = null): array
     {
-        $statement = self::prepare("SELECT id, meal, favourite FROM recipes
-                                    WHERE recipes.family_id = :family_id AND recipes.active = 1" . Diet::sql($need ?? Diet::none()) . " LIMIT 1000");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT id, meal, favourite FROM recipes
+                                    WHERE {family} AND recipes.active = 1" . Diet::sql($need ?? Diet::none()) . " LIMIT 1000");
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
@@ -117,6 +193,46 @@ class Recipe extends DbModel
      * A recipe's name as people read it. The tier is part of a stored name only to keep two versions of one dish apart
      * ( "Red lentil soup, gluten free" ), the flags already say it, so it is not shown twice.
      */
+    /**
+     * Fill this recipe from a submitted form ( its own fields only: the family and the ingredient rows are not here )
+     *
+     * @param      array  $input  the form, as $_POST
+     */
+    public function fromForm(array $input): void
+    {
+        $this->name = Input::text($input, 'name', 120);
+        $this->meal = isset(self::MEALS[Input::text($input, 'meal', 6)]) ? Input::text($input, 'meal', 6) : 'dinner';
+        // one step per line: tidy blank lines and stray spaces, keep the order
+        $steps = self::steps(str_replace("\r", '', (string) ($input['method'] ?? '')));
+        $this->method = $steps ? implode("\n", array_map(fn($s) => mb_substr($s, 0, 600), array_slice($steps, 0, 30))) : null;
+        $this->prep_minutes = Input::minutes($input, 'prep_minutes');
+        $this->cook_minutes = Input::minutes($input, 'cook_minutes');
+        $this->tip = Input::text($input, 'tip', 240) ?: null;
+        $this->source = Input::text($input, 'source', 200) ?: null;
+        $this->diet = isset(self::DIETS[Input::text($input, 'diet', 20)]) ? Input::text($input, 'diet', 20) : 'vegan';
+        $this->animal = isset(Diet::ANIMAL[Input::text($input, 'animal', 12)]) ? Input::text($input, 'animal', 12) : 'vegan';
+        $this->favourite = (int) isset($input['favourite']);
+        $this->active = (int) isset($input['active']);
+    }
+
+    /**
+     * The ingredient rows a recipe form sent, as [ name, quantity, unit ]
+     *
+     * @param      array  $input  the form, as $_POST
+     */
+    public static function rowsFromForm(array $input): array
+    {
+        $column = fn(string $key): array => is_array($input[$key] ?? null) ? $input[$key] : [];
+        $quantities = $column('ing_qty');
+        $units = $column('ing_unit');
+
+        $rows = [];
+        foreach ($column('ing_name') as $i => $name) {
+            $rows[] = ['name' => is_string($name) ? $name : '', 'quantity' => $quantities[$i] ?? '', 'unit' => $units[$i] ?? ''];
+        }
+        return $rows;
+    }
+
     public static function title(?string $name): string
     {
         return preg_replace('/,\s*(gluten free|low FODMAP)$/i', '', (string) $name);
@@ -150,14 +266,6 @@ class Recipe extends DbModel
     }
 
     /**
-     * The web path of a recipe's photo, or null when it has none
-     */
-    public static function imageUrl(?string $file): ?string
-    {
-        return $file ? '/assets/media/recipes/' . rawurlencode($file) : null;
-    }
-
-    /**
      * The derived facts about a recipe: gluten_free and low_fodmap come from its diet label, garlic_free and allium_free from its ingredients.
      * Also: dev/SQL/refresh_flags.sql, the same rule for every recipe at once. Keep the two in step.
      *
@@ -178,19 +286,13 @@ class Recipe extends DbModel
      */
     public static function refreshFlags(int $family_id, int $id): void
     {
-        $recipe = self::get(['id' => $id, 'family_id' => $family_id]);
+        $recipe = self::query($family_id, "SELECT * FROM recipes WHERE id = :id AND {family}", ['id' => $id])->fetchObject(self::class);
         if (!$recipe) {
             return;
         }
         $flags = self::flagsFor($recipe->diet, self::lines($id));
-        $statement = self::prepare("UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, allium_free = :allium_free, low_fodmap = :low_fodmap
-                                    WHERE id = :id AND family_id = :family_id");
-        foreach ($flags as $key => $value) {
-            $statement->bindValue(':' . $key, $value);
-        }
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
+        self::query($family_id, "UPDATE recipes SET gluten_free = :gluten_free, garlic_free = :garlic_free, allium_free = :allium_free, low_fodmap = :low_fodmap
+                                    WHERE id = :id AND {family}", $flags + ['id' => $id]);
     }
 
     /**
@@ -225,10 +327,7 @@ class Recipe extends DbModel
      */
     public static function toggleFavourite(int $family_id, int $id): bool
     {
-        $statement = self::prepare("UPDATE recipes SET favourite = 1 - favourite WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE recipes SET favourite = 1 - favourite WHERE id = :id AND {family}", ['id' => $id]);
     }
 
     /**

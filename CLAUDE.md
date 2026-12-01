@@ -21,6 +21,7 @@ Every fact lives in one place. Where a copy is genuinely unavoidable ( a SQL enu
 | Shop aisles | `Ingredient::AISLES` | the shopping and ingredients pages read it |
 | Colours, spacing, radii, type sizes | the tokens at the top of `dev/assets/scss/comp/_base.scss` | nowhere: no hex, no loose px in a partial or a view |
 | Icons, badges, dish pictures | `core/Ui.php` | nowhere: a view calls `Ui::icon()`, `Ui::badge()`, `Ui::dish()` |
+| Which recipes are one dish made several ways | `recipes.variant_of` ( one level ), read by `Recipe::dishes()` and `Recipe::versions()` | `"version_of"` in `dev/SQL/data/recipes_*.json`, `build_recipe_seed.py` |
 | Who is in the family / which rows a user may touch | `Family::id()` and the scoping helper ( below ) | nowhere |
 
 Repeated **markup** becomes a partial in `views/shared/` or a `Ui` method. Repeated **controller steps** become a `HomeController` helper ( `owned()`, `ownedOrNew()`, `missing()`, `go()`, `guard()` ). Every POST form gets its token from `Ui::csrf()`. Repeated **SQL scoping** becomes the shared scoped query ( see "Known debt" ).
@@ -48,8 +49,6 @@ Repeated **CSS** becomes a token, a mixin or one rule with a list of selectors.
 
 ## Known debt ( fix as you touch it, in this order )
 
-1. **Family scoping is repeated by hand** ~24 times across 7 models ( `WHERE ... AND family_id = :family_id` and the matching `bindValue` ). Fix: one shared scoped-query mechanism on the base model ( a trait or `FamilyModel`: `findOwned($id)`, `ownedList()`, `whereFamily()` ). All models then use it.
-2. **`PeopleController::save` and `RecipesController::save`** do input parsing, validation, persistence and file handling together. Split: form to model on the model, files in their own class ( `PersonPhoto` already is ).
-3. **Legacy framework code** copied from the Islington project that Home does not use ( `Dates`, parts of `Controller`, `Form`/`Field` helpers, `NotFoundException` ) : delete what is unused rather than carry it.
+1. **`User` still scopes by hand** ( 4 queries ). Every other model now uses `FamilyModel::query()` with a `{family}` token; `User` extends `UserModel`, not `DbModel`, so it needs its own fix.
 
 When you fix one, delete its line from this list.

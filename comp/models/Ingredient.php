@@ -12,12 +12,12 @@
 
 namespace homeadmin\models;
 
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
 
 /**
  * An ingredient, named once per family. The aisle groups the shopping list, a staple is never put on it.
  */
-class Ingredient extends DbModel
+class Ingredient extends FamilyModel
 {
     public const AISLES = ['Fruit & veg', 'Chilled', 'Tins & dry', 'Grains & pasta', 'Bakery', 'Frozen', 'Spices & oils', 'Drinks', 'Household', 'Other'];
 
@@ -51,10 +51,7 @@ class Ingredient extends DbModel
     {
         $name = mb_substr(trim(preg_replace('/\s+/', ' ', $name)), 0, 100);
 
-        $statement = self::prepare("SELECT id FROM ingredients WHERE family_id = :family_id AND name = :name");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':name', $name);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT id FROM ingredients WHERE {family} AND name = :name", ['name' => $name]);
         if ($id = $statement->fetch(\PDO::FETCH_COLUMN)) {
             return (int) $id;
         }
@@ -70,9 +67,7 @@ class Ingredient extends DbModel
      */
     public static function forFamily(int $family_id): array
     {
-        $statement = self::prepare("SELECT id, name, aisle, staple, whole FROM ingredients WHERE family_id = :family_id ORDER BY aisle ASC, name ASC LIMIT 1000");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT id, name, aisle, staple, whole FROM ingredients WHERE {family} ORDER BY aisle ASC, name ASC LIMIT 1000");
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
@@ -82,13 +77,8 @@ class Ingredient extends DbModel
     public static function classify(int $family_id, int $id, string $aisle, bool $staple, bool $whole): bool
     {
         $aisle = in_array($aisle, self::AISLES, true) ? $aisle : 'Other';
-        $statement = self::prepare("UPDATE ingredients SET aisle = :aisle, staple = :staple, whole = :whole WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':aisle', $aisle);
-        $statement->bindValue(':staple', (int) $staple);
-        $statement->bindValue(':whole', (int) $whole);
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE ingredients SET aisle = :aisle, staple = :staple, whole = :whole WHERE id = :id AND {family}",
+                                  ['aisle' => $aisle, 'staple' => (int) $staple, 'whole' => (int) $whole, 'id' => $id]);
     }
 
     /**
@@ -96,10 +86,6 @@ class Ingredient extends DbModel
      */
     public static function setStaple(int $family_id, int $id, bool $staple): bool
     {
-        $statement = self::prepare("UPDATE ingredients SET staple = :staple WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':staple', (int) $staple);
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE ingredients SET staple = :staple WHERE id = :id AND {family}", ['staple' => (int) $staple, 'id' => $id]);
     }
 }

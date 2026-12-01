@@ -19,6 +19,7 @@ use homeadmin\cont\IngredientsController;
 use homeadmin\cont\PeopleController;
 use homeadmin\cont\PlannerController;
 use homeadmin\cont\ProfileController;
+use homeadmin\cont\RecipePhotosController;
 use homeadmin\cont\RecipesController;
 use homeadmin\cont\ShoppingController;
 use homeadmin\cont\SiteController;
@@ -49,6 +50,9 @@ $app->router->get('/recipe/plan', [RecipesController::class, 'plan']);
 $app->router->post('/recipe', [RecipesController::class, 'save']);
 $app->router->post('/recipe/favourite', [RecipesController::class, 'favourite']);
 $app->router->post('/recipe/delete', [RecipesController::class, 'delete']);
+$app->router->post('/recipe/photo', [RecipePhotosController::class, 'add']);
+$app->router->post('/recipe/photo/remove', [RecipePhotosController::class, 'remove']);
+$app->router->post('/recipe/photo/move', [RecipePhotosController::class, 'move']);
 $app->router->get('/ingredients', [IngredientsController::class, 'index']);
 $app->router->post('/ingredients', [IngredientsController::class, 'save']);
 

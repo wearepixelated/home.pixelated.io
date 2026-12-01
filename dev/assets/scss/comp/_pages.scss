@@ -78,6 +78,35 @@ a.tile:hover { background: var(--raised); }
 .recipe { display: grid; grid-template-columns: 5fr 6fr; gap: var(--s7); align-items: start; }
 .recipe .thumb { aspect-ratio: 4 / 3; border-radius: var(--r-lg); }
 .recipe .credit { margin-top: var(--s3); }
+// photo strip under the main photo ( recipe page ), the tile list on the edit page: both are the recipe's recipe_images rows
+.gallery { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+.gallery .shot { display: block; width: 72px; border: 3px solid transparent; border-radius: var(--r-sm); }
+.gallery .shot[aria-current="true"] { border-color: var(--marker); }
+.recipe .gallery .thumb { aspect-ratio: 1; border-radius: var(--r-sm); }
+// the edit page: the main photo as a header, then every photo as a tile with its own buttons, then the add form
+.edit-hero { margin: 0 0 var(--s5); }
+// a round pencil on the corner of a recipe's main photo: it opens the photo options ( the edit page's #photos )
+.photo-frame { position: relative; }
+.photo-edit { position: absolute; top: var(--s3); right: var(--s3); z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--surface); border: 2px solid var(--line); color: var(--text); }
+.photo-edit:hover, .photo-edit:focus-visible { background: var(--raised); }
+.photo-edit .icon { width: 22px; height: 22px; }
+.edit-hero .thumb { aspect-ratio: 21 / 8; border-radius: var(--r-lg); }
+.edit-hero .credit { margin-top: var(--s3); }   // the same gap as under the photo on the recipe page
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr)); gap: var(--s5) var(--s4); list-style: none; margin: 0; padding: 0; }
+.photo-tile { position: relative; display: grid; grid-template-rows: auto 1fr auto; gap: var(--s2); }   // the credit may wrap, so it takes the spare height and the buttons stay level across tiles
+.photo-tile .thumb { aspect-ratio: 4 / 3; border-radius: var(--r-sm); outline: 3px solid transparent; outline-offset: 2px; }
+.photo-tile.is-main .thumb { outline-color: var(--marker); }
+.photo-badge { position: absolute; top: var(--s2); left: var(--s2); background: var(--surface); }
+.photo-tile .credit { overflow-wrap: anywhere; }
+.photo-tools { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; align-self: end; }
+.photo-tools form { display: contents; }
+.photo-tools .btn { min-height: 44px; padding: 0 var(--s4); font-size: var(--t-body); }
+.photo-tools .btn.tool { width: 44px; padding: 0; }
+.photo-tools .btn.tool .icon { width: 20px; height: 20px; }
+.photo-tools .btn:disabled { opacity: .35; pointer-events: none; }
+.photo-tools .push { margin-left: auto; }
+.photo-add { padding: var(--s5); border: 2px dashed var(--line-strong); border-radius: var(--r); }
+.photo-add h3 { font: 600 var(--t-lead)/1.2 var(--display); }
 .r-title { display: flex; flex-direction: column; gap: var(--s4); align-items: flex-start; margin-bottom: var(--s5); }
 .r-title h1 { font-size: clamp(2.5rem, 4.6vw, 4.25rem); text-wrap: balance; }
 .warn { display: flex; gap: var(--s4); align-items: flex-start; padding: var(--s4) var(--s5); border-radius: var(--r); border: 2px solid var(--text); margin-bottom: var(--s6); }

@@ -1,1072 +1,2397 @@
 {
- "Hummus and salad wrap": null,
- "Coronation chickpea sandwich": {
-  "file": "coronation-chickpea-sandwich.jpg",
-  "credit": "https://www.flickr.com/photos/thedelicious/, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chickpea_salad_sandwich_-_01.jpg",
-  "matched": "Chickpea salad sandwich - 01.jpg",
-  "query": "chickpea sandwich"
- },
- "Tomato and basil soup": {
-  "file": "tomato-and-basil-soup.jpg",
-  "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_Basil_Bisque_-_12863421225.jpg",
-  "matched": "Tomato Basil Bisque - 12863421225.jpg",
-  "query": "Tomato and basil soup"
- },
- "Carrot and coriander soup": {
-  "file": "carrot-and-coriander-soup.jpg",
-  "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:CACIK_(Basil,_parsley,_coriander).jpg",
-  "matched": "CACIK (Basil, parsley, coriander).jpg",
-  "query": "coriander soup"
- },
- "Minestrone soup": {
-  "file": "minestrone-soup.jpg",
-  "credit": "Robert Judge, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Minestrone_soup_(2).jpg",
-  "matched": "Minestrone soup (2).jpg",
-  "query": "Minestrone soup"
- },
- "Jacket potato with baked beans": {
-  "file": "jacket-potato-with-baked-beans.jpg",
-  "credit": "me, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jacket_potato_chips.jpg",
-  "matched": "Jacket potato chips.jpg",
-  "query": "Jacket potato"
- },
- "Jacket potato with black bean chilli": {
-  "file": "jacket-potato-with-black-bean-chilli.jpg",
-  "credit": "me, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jacket_potato_chips.jpg",
-  "matched": "Jacket potato chips.jpg",
-  "query": "Jacket potato"
- },
- "Falafel pitta with tahini": {
-  "file": "falafel-pitta-with-tahini.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Falafel_%26_Haloumi_Pitta_-_FilFil_2023-10-12.jpg",
-  "matched": "Falafel & Haloumi Pitta - FilFil 2023-10-12.jpg",
-  "query": "Falafel pitta"
- },
- "Peanut noodle salad": {
-  "file": "peanut-noodle-salad.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Grapefruit_Soba_Noodle_Salad_with_Spicy_Peanut_Sauce_(3252903979).jpg",
-  "matched": "Grapefruit Soba Noodle Salad with Spicy Peanut Sauce (3252903979).jpg",
-  "query": "Peanut noodle salad"
- },
- "Greek salad with chickpeas": {
-  "file": "greek-salad-with-chickpeas.jpg",
-  "credit": "Geoff Peters from Vancouver, BC, Canada, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Greek_salad_(5178297958).jpg",
-  "matched": "Greek salad (5178297958).jpg",
-  "query": "Greek salad"
- },
- "Avocado and tomato toast": {
-  "file": "avocado-and-tomato-toast.jpg",
-  "credit": "Daderot, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Toast_with_avocado,_salsa,_tomato,_onion_-_Massachusetts.jpg",
-  "matched": "Toast with avocado, salsa, tomato, onion - Massachusetts.jpg",
-  "query": "Avocado and tomato toast"
- },
- "Quinoa and roasted veg bowl": {
-  "file": "quinoa-and-roasted-veg-bowl.jpg",
-  "credit": "goanfishcurryrice3, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Veg_thali_Special_(15081973862).jpg",
-  "matched": "Veg thali Special (15081973862).jpg",
-  "query": "veg bowl"
- },
- "Tofu banh mi baguette": {
-  "file": "tofu-banh-mi-baguette.jpg",
-  "credit": "Infrogmation of New Orleans, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Le%27s_Baguette_Banh_Mi_Cafe_New_Orleans_Food.jpg",
-  "matched": "Le's Baguette Banh Mi Cafe New Orleans Food.jpg",
-  "query": "mi baguette"
- },
+ "Hummus and salad wrap": [
+  {
+   "file": "hummus-and-salad-wrap.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/15116937923",
+   "matched": "Salad wrap",
+   "query": "salad wrap"
+  }
+ ],
+ "Coronation chickpea sandwich": [
+  {
+   "file": "coronation-chickpea-sandwich.jpg",
+   "credit": "https://www.flickr.com/photos/thedelicious/, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chickpea_salad_sandwich_-_01.jpg",
+   "matched": "Chickpea salad sandwich - 01.jpg",
+   "query": "chickpea sandwich"
+  }
+ ],
+ "Tomato and basil soup": [
+  {
+   "file": "tomato-and-basil-soup.jpg",
+   "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_Basil_Bisque_-_12863421225.jpg",
+   "matched": "Tomato Basil Bisque - 12863421225.jpg",
+   "query": "Tomato and basil soup"
+  },
+  {
+   "file": "tomato-and-basil-soup-3.jpg",
+   "credit": "mjneuby, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/23714308@N06/3474887785",
+   "matched": "Tomato Basil Soup",
+   "query": "Tomato and basil soup"
+  },
+  {
+   "file": "tomato-and-basil-soup-2.jpg",
+   "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_Basil_Bisque.jpg",
+   "matched": "Tomato Basil Bisque.jpg",
+   "query": "Tomato and basil soup"
+  }
+ ],
+ "Carrot and coriander soup": [
+  {
+   "file": "carrot-and-coriander-soup.jpg",
+   "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:CACIK_(Basil,_parsley,_coriander).jpg",
+   "matched": "CACIK (Basil, parsley, coriander).jpg",
+   "query": "coriander soup"
+  }
+ ],
+ "Minestrone soup": [
+  {
+   "file": "minestrone-soup-3.jpg",
+   "credit": "Katrin Morenz from Aachen, Deutschland, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=34968975",
+   "matched": "Minestrone soup",
+   "query": "Minestrone soup"
+  },
+  {
+   "file": "minestrone-soup.jpg",
+   "credit": "Robert Judge, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Minestrone_soup_(2).jpg",
+   "matched": "Minestrone soup (2).jpg",
+   "query": "Minestrone soup"
+  },
+  {
+   "file": "minestrone-soup-2.jpg",
+   "credit": "Katelikesbees, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Italian_minestrone_soup.jpg",
+   "matched": "Italian minestrone soup.jpg",
+   "query": "Minestrone soup"
+  }
+ ],
+ "Jacket potato with baked beans": null,
+ "Jacket potato with black bean chilli": null,
+ "Falafel pitta with tahini": [
+  {
+   "file": "falafel-pitta-with-tahini-2.jpg",
+   "credit": "rjw1, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/48524258@N00/7261641194",
+   "matched": "Spicy aubergine and falafel pitta",
+   "query": "Falafel pitta"
+  }
+ ],
+ "Peanut noodle salad": [
+  {
+   "file": "peanut-noodle-salad.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Grapefruit_Soba_Noodle_Salad_with_Spicy_Peanut_Sauce_(3252903979).jpg",
+   "matched": "Grapefruit Soba Noodle Salad with Spicy Peanut Sauce (3252903979).jpg",
+   "query": "Peanut noodle salad"
+  },
+  {
+   "file": "peanut-noodle-salad-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/87384479",
+   "matched": "buckwheat noodle salad",
+   "query": "noodle salad"
+  },
+  {
+   "file": "peanut-noodle-salad-2.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Asian_noodle_salad_(8422550140).jpg",
+   "matched": "Asian noodle salad (8422550140).jpg",
+   "query": "noodle salad"
+  }
+ ],
+ "Greek salad with chickpeas": [
+  {
+   "file": "greek-salad-with-chickpeas.jpg",
+   "credit": "Geoff Peters from Vancouver, BC, Canada, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Greek_salad_(5178297958).jpg",
+   "matched": "Greek salad (5178297958).jpg",
+   "query": "Greek salad"
+  }
+ ],
+ "Avocado and tomato toast": [
+  {
+   "file": "avocado-and-tomato-toast-2.jpg",
+   "credit": "sarahstierch, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/7633518@N08/20553991309",
+   "matched": "Charred avocado and tomato toasts. Heavy Metal farms tomatoes, garlic oil and sea salt @the_kenwood. Messy but tasty. #food #Kenwood #sonomavalley #vegetarian #foodp0rn",
+   "query": "Avocado and tomato toast"
+  },
+  {
+   "file": "avocado-and-tomato-toast.jpg",
+   "credit": "Daderot, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast_with_avocado,_salsa,_tomato,_onion_-_Massachusetts.jpg",
+   "matched": "Toast with avocado, salsa, tomato, onion - Massachusetts.jpg",
+   "query": "Avocado and tomato toast"
+  }
+ ],
+ "Quinoa and roasted veg bowl": null,
+ "Tofu banh mi baguette": [
+  {
+   "file": "tofu-banh-mi-baguette.jpg",
+   "credit": "Infrogmation of New Orleans, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Le%27s_Baguette_Banh_Mi_Cafe_New_Orleans_Food.jpg",
+   "matched": "Le's Baguette Banh Mi Cafe New Orleans Food.jpg",
+   "query": "mi baguette"
+  },
+  {
+   "file": "tofu-banh-mi-baguette-3.jpg",
+   "credit": "T.Tseng, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=87636544",
+   "matched": "Wild mushroom and barley soup - Smoked brisket bahn mi- baguette, smoked brisket, pickled daikon-carrot-cucumber, cilantro, chili dressing, garlic aioli",
+   "query": "mi baguette"
+  }
+ ],
  "Sweetcorn fritters": null,
- "Red lentil soup": {
-  "file": "red-lentil-soup.jpg",
-  "credit": "Whoisjohngalt, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg",
-  "matched": "Bowl of lentil soup with green and red lentils.jpg",
-  "query": "Red lentil soup"
- },
- "Black bean quesadilla": {
-  "file": "black-bean-quesadilla.jpg",
-  "credit": "BOSTON66, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetarian_Black_Bean_Quesadilla.jpg",
-  "matched": "Vegetarian Black Bean Quesadilla.jpg",
-  "query": "Black bean quesadilla"
- },
- "Moroccan couscous salad": {
-  "file": "moroccan-couscous-salad.jpg",
-  "credit": "Emna Mizouni, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Couscous_(mx).jpg",
-  "matched": "Couscous (mx).jpg",
-  "query": "couscous salad"
- },
- "Pasta salad with basil dressing": {
-  "file": "pasta-salad-with-basil-dressing.jpg",
-  "credit": "Javcon117* from USA, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_(2).jpg",
-  "matched": "Pasta salad (2).jpg",
-  "query": "Pasta salad"
- },
+ "Red lentil soup": [
+  {
+   "file": "red-lentil-soup.jpg",
+   "credit": "Whoisjohngalt, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg",
+   "matched": "Bowl of lentil soup with green and red lentils.jpg",
+   "query": "Red lentil soup"
+  },
+  {
+   "file": "red-lentil-soup-3.jpg",
+   "credit": "bobjudge, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/8286199@N08/3210281474",
+   "matched": "Red Lentil Soup - Creamy",
+   "query": "Red lentil soup"
+  }
+ ],
+ "Black bean quesadilla": [
+  {
+   "file": "black-bean-quesadilla-2.jpg",
+   "credit": "Cayobo, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Carnitas_and_Black_Bean_Quesadilla,_Key_West_Florida_2022.jpg",
+   "matched": "Carnitas and Black Bean Quesadilla, Key West Florida 2022.jpg",
+   "query": "Black bean quesadilla"
+  },
+  {
+   "file": "black-bean-quesadilla.jpg",
+   "credit": "BOSTON66, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetarian_Black_Bean_Quesadilla.jpg",
+   "matched": "Vegetarian Black Bean Quesadilla.jpg",
+   "query": "Black bean quesadilla"
+  }
+ ],
+ "Moroccan couscous salad": [
+  {
+   "file": "moroccan-couscous-salad-3.jpg",
+   "credit": "Cynthiadesign, CC BY-SA 4.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=60250957",
+   "matched": "Couscous salade",
+   "query": "couscous salad"
+  },
+  {
+   "file": "moroccan-couscous-salad-2.jpg",
+   "credit": "Rainer Zenz, CC BY-SA 3.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Couscous-1.jpg",
+   "matched": "Couscous-1.jpg",
+   "query": "couscous salad"
+  }
+ ],
+ "Pasta salad with basil dressing": [
+  {
+   "file": "pasta-salad-with-basil-dressing-3.jpg",
+   "credit": "jeffreyw, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/7927684@N03/5902861222",
+   "matched": "Mmm... pasta salad",
+   "query": "Pasta salad"
+  },
+  {
+   "file": "pasta-salad-with-basil-dressing.jpg",
+   "credit": "Javcon117* from USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_(2).jpg",
+   "matched": "Pasta salad (2).jpg",
+   "query": "Pasta salad"
+  }
+ ],
  "Edamame and rice bowl": null,
- "Leek and potato soup": {
-  "file": "leek-and-potato-soup.jpg",
-  "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato,_Leek,_and_Celery_Root_Soup_-_12256974905.jpg",
-  "matched": "Potato, Leek, and Celery Root Soup - 12256974905.jpg",
-  "query": "Leek and potato soup"
- },
+ "Leek and potato soup": [
+  {
+   "file": "leek-and-potato-soup-3.jpg",
+   "credit": "Homedust, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/159630537@N08/42989010822",
+   "matched": "Leek and potato soup with parsley - Credit to http://homedust.com/",
+   "query": "Leek and potato soup"
+  },
+  {
+   "file": "leek-and-potato-soup-2.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Leek_%26_Potato_%2B_celeriac_soup.jpg",
+   "matched": "Leek & Potato + celeriac soup.jpg",
+   "query": "Leek and potato soup"
+  }
+ ],
  "Mexican bean burrito": null,
- "Mushrooms on toast": {
-  "file": "mushrooms-on-toast.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mushroom_on_Toast_-_The_Canopy_2025-06-08.jpg",
-  "matched": "Mushroom on Toast - The Canopy 2025-06-08.jpg",
-  "query": "Mushrooms on toast"
- },
- "Pea and mint soup": {
-  "file": "pea-and-mint-soup.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Courgette,_Pea_%26_Mint_Soup_-_Brooklands_Cafe_2026-05-15.jpg",
-  "matched": "Courgette, Pea & Mint Soup - Brooklands Cafe 2026-05-15.jpg",
-  "query": "Pea and mint soup"
- },
- "Tofu scramble on toast": {
-  "file": "tofu-scramble-on-toast.jpg",
-  "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_raisin_vegan_french_toast_and_curry_tofu_scramble_(3383908508).jpg",
-  "matched": "Cinnamon raisin vegan french toast and curry tofu scramble (3383908508).jpg",
-  "query": "Tofu scramble on toast"
- },
+ "Mushrooms on toast": [
+  {
+   "file": "mushrooms-on-toast.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_on_Toast_-_The_Canopy_2025-06-08.jpg",
+   "matched": "Mushroom on Toast - The Canopy 2025-06-08.jpg",
+   "query": "Mushrooms on toast"
+  },
+  {
+   "file": "mushrooms-on-toast-2.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_on_Toasts_and_Mocha_-_Worthing_Cafe_2025-10-14.jpg",
+   "matched": "Mushroom on Toasts and Mocha - Worthing Cafe 2025-10-14.jpg",
+   "query": "Mushrooms on toast"
+  }
+ ],
+ "Pea and mint soup": [
+  {
+   "file": "pea-and-mint-soup-2.jpg",
+   "credit": "randomduck, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/96463101@N00/1581119882",
+   "matched": "Chilled pea soup with mint, cucumber and roasted red pepper.",
+   "query": "Pea and mint soup"
+  },
+  {
+   "file": "pea-and-mint-soup.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Courgette,_Pea_%26_Mint_Soup_-_Brooklands_Cafe_2026-05-15.jpg",
+   "matched": "Courgette, Pea & Mint Soup - Brooklands Cafe 2026-05-15.jpg",
+   "query": "Pea and mint soup"
+  }
+ ],
+ "Tofu scramble on toast": [
+  {
+   "file": "tofu-scramble-on-toast.jpg",
+   "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_raisin_vegan_french_toast_and_curry_tofu_scramble_(3383908508).jpg",
+   "matched": "Cinnamon raisin vegan french toast and curry tofu scramble (3383908508).jpg",
+   "query": "Tofu scramble on toast"
+  }
+ ],
  "Roasted pepper flatbread": null,
- "Cold soba noodle salad": {
-  "file": "cold-soba-noodle-salad.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Asian_noodle_salad_(8422550140).jpg",
-  "matched": "Asian noodle salad (8422550140).jpg",
-  "query": "noodle salad"
- },
- "Lentil and carrot salad": {
-  "file": "lentil-and-carrot-salad.jpg",
-  "credit": "Off-shell, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Korean-style_carrot.jpg",
-  "matched": "Korean-style carrot.jpg",
-  "query": "carrot salad"
- },
- "Chana masala": {
-  "file": "chana-masala.jpg",
-  "credit": "Johan Bichel Lindegaard from Copenhagen, Denmark, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
-  "matched": "Chana masala (5727362126).jpg",
-  "query": "Chana masala"
- },
- "Red lentil dahl": {
-  "file": "red-lentil-dahl.jpg",
-  "credit": "Tiia Monto, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lentil_dahl.png",
-  "matched": "Lentil dahl.png",
-  "query": "lentil dahl"
- },
- "Vegetable korma": {
-  "file": "vegetable-korma.jpg",
-  "credit": "Vis M, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Korma_03.jpg",
-  "matched": "Vegetable Korma 03.jpg",
-  "query": "Vegetable korma"
- },
- "Thai green curry with tofu": {
-  "file": "thai-green-curry-with-tofu.jpg",
-  "credit": "Kenamparo, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Thai_Green_Curry_with_Rice.jpg",
-  "matched": "Thai Green Curry with Rice.jpg",
-  "query": "Thai green curry"
- },
+ "Cold soba noodle salad": [
+  {
+   "file": "cold-soba-noodle-salad-2.jpg",
+   "credit": "joyosity, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/33993074@N00/9348003006",
+   "matched": "Cold soba noodle salad with baked tofu",
+   "query": "Cold soba noodle salad"
+  }
+ ],
+ "Lentil and carrot salad": [
+  {
+   "file": "lentil-and-carrot-salad.jpg",
+   "credit": "Off-shell, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Korean-style_carrot.jpg",
+   "matched": "Korean-style carrot.jpg",
+   "query": "carrot salad"
+  }
+ ],
+ "Chana masala": [
+  {
+   "file": "chana-masala-3.jpg",
+   "credit": "Simon Law (sfllaw) from Montréal, QC, Canada, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=1235151",
+   "matched": "Chana masala",
+   "query": "Chana masala"
+  },
+  {
+   "file": "chana-masala.jpg",
+   "credit": "Johan Bichel Lindegaard from Copenhagen, Denmark, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
+   "matched": "Chana masala (5727362126).jpg",
+   "query": "Chana masala"
+  }
+ ],
+ "Red lentil dahl": [
+  {
+   "file": "red-lentil-dahl.jpg",
+   "credit": "Tiia Monto, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Lentil_dahl.png",
+   "matched": "Lentil dahl.png",
+   "query": "lentil dahl"
+  }
+ ],
+ "Vegetable korma": [
+  {
+   "file": "vegetable-korma.jpg",
+   "credit": "Vis M, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Korma_03.jpg",
+   "matched": "Vegetable Korma 03.jpg",
+   "query": "Vegetable korma"
+  }
+ ],
+ "Thai green curry with tofu": [
+  {
+   "file": "thai-green-curry-with-tofu-3.jpg",
+   "credit": "wonderyort, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/11112304@N00/5071216434",
+   "matched": "Tofu with green curry from In the Mood for Thai",
+   "query": "Thai green curry with tofu"
+  },
+  {
+   "file": "thai-green-curry-with-tofu.jpg",
+   "credit": "Kenamparo, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Thai_Green_Curry_with_Rice.jpg",
+   "matched": "Thai Green Curry with Rice.jpg",
+   "query": "Thai green curry"
+  }
+ ],
  "Lentil bolognese": null,
- "Mushroom risotto": {
-  "file": "mushroom-risotto.jpg",
-  "credit": "spurekar, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
-  "matched": "Mushroom and Leek Risotto (49535206656).jpg",
-  "query": "Mushroom risotto"
- },
+ "Mushroom risotto": [
+  {
+   "file": "mushroom-risotto.jpg",
+   "credit": "spurekar, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
+   "matched": "Mushroom and Leek Risotto (49535206656).jpg",
+   "query": "Mushroom risotto"
+  },
+  {
+   "file": "mushroom-risotto-2.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_risotto_(3990739885).jpg",
+   "matched": "Mushroom risotto (3990739885).jpg",
+   "query": "Mushroom risotto"
+  }
+ ],
  "Aubergine parmigiana": null,
- "Three bean chilli with rice": {
-  "file": "three-bean-chilli-with-rice.jpg",
-  "credit": "Ewan Munro from London, UK, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sichuan%27s_Spicy_Green_Bean_at_Chilli_Cool,_Bloomsbury,_London_(4318447170).jpg",
-  "matched": "Sichuan's Spicy Green Bean at Chilli Cool, Bloomsbury, London (4318447170).jpg",
-  "query": "bean chilli"
- },
- "Sweet potato tacos": {
-  "file": "sweet-potato-tacos.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Roasted_sweet_potato_%2B_black_bean_tacos_(7784822910).jpg",
-  "matched": "Roasted sweet potato + black bean tacos (7784822910).jpg",
-  "query": "Sweet potato tacos"
- },
- "Tofu and vegetable stir-fry": {
-  "file": "tofu-and-vegetable-stir-fry.jpg",
-  "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
-  "matched": "Making Stir-Fry (3286445383).jpg",
-  "query": "stir fry"
- },
- "Vegetable fried rice": {
-  "file": "vegetable-fried-rice.jpg",
-  "credit": "Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Fried_Rice_-_Kolkata_2011-03-02_1839.JPG",
-  "matched": "Vegetable Fried Rice - Kolkata 2011-03-02 1839.JPG",
-  "query": "Vegetable fried rice"
- },
- "Sweet potato katsu curry": {
-  "file": "sweet-potato-katsu-curry.jpg",
-  "credit": "Ocdp, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Katsu-curry_002.jpg",
-  "matched": "Katsu-curry 002.jpg",
-  "query": "katsu curry"
- },
+ "Three bean chilli with rice": [
+  {
+   "file": "three-bean-chilli-with-rice-3.jpg",
+   "credit": "wonderyort, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/11112304@N00/5541346491",
+   "matched": "Quinoa and bean chilli with green beans and mushrooms",
+   "query": "bean chilli"
+  }
+ ],
+ "Sweet potato tacos": [
+  {
+   "file": "sweet-potato-tacos-3.jpg",
+   "credit": "T.Tseng, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/68147320@N02/27872040352",
+   "matched": "Smoked sweet potato tacos, fresno aioli, sunflower chorizo, heirloom beans",
+   "query": "Sweet potato tacos"
+  },
+  {
+   "file": "sweet-potato-tacos.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Roasted_sweet_potato_%2B_black_bean_tacos_(7784822910).jpg",
+   "matched": "Roasted sweet potato + black bean tacos (7784822910).jpg",
+   "query": "Sweet potato tacos"
+  }
+ ],
+ "Tofu and vegetable stir-fry": [
+  {
+   "file": "tofu-and-vegetable-stir-fry-2.jpg",
+   "credit": "Xaymacan, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Jamaican_stir_fry_veg.jpg",
+   "matched": "Jamaican stir fry veg.jpg",
+   "query": "stir fry"
+  },
+  {
+   "file": "tofu-and-vegetable-stir-fry.jpg",
+   "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
+   "matched": "Making Stir-Fry (3286445383).jpg",
+   "query": "stir fry"
+  },
+  {
+   "file": "tofu-and-vegetable-stir-fry-3.jpg",
+   "credit": "spurekar, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/63324741@N04/49765791966",
+   "matched": "Asparagus Stir Fry",
+   "query": "stir fry"
+  }
+ ],
+ "Vegetable fried rice": [
+  {
+   "file": "vegetable-fried-rice-2.jpg",
+   "credit": "Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Fried_Rice_-_Kolkata_2011-03-02_1841.JPG",
+   "matched": "Vegetable Fried Rice - Kolkata 2011-03-02 1841.JPG",
+   "query": "Vegetable fried rice"
+  }
+ ],
+ "Sweet potato katsu curry": null,
  "Lentil shepherd's pie": null,
- "Vegan sausage and mash": {
-  "file": "vegan-sausage-and-mash.jpg",
-  "credit": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Charlecote_Park_Sausage_and_Mash_Warwickshire_England_01_darker.jpg",
-  "matched": "Charlecote Park Sausage and Mash Warwickshire England 01 darker.jpg",
-  "query": "sausage mash"
- },
- "Jollof rice": {
-  "file": "jollof-rice.jpg",
-  "credit": "DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg",
-  "matched": "Jollof (Jollof- Rice).jpg",
-  "query": "Jollof rice"
- },
- "West African peanut stew": {
-  "file": "west-african-peanut-stew.jpg",
-  "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
-  "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
-  "query": "peanut stew"
- },
- "Ethiopian misir wot": null,
- "Jamaican rice and peas": {
-  "file": "jamaican-rice-and-peas.jpg",
-  "credit": "Xaymacan, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
-  "matched": "Jamaican rice and peas 1.jpg",
-  "query": "Jamaican rice and peas"
- },
+ "Vegan sausage and mash": [
+  {
+   "file": "vegan-sausage-and-mash.jpg",
+   "credit": "Acabashi, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Charlecote_Park_Sausage_and_Mash_Warwickshire_England_01_darker.jpg",
+   "matched": "Charlecote Park Sausage and Mash Warwickshire England 01 darker.jpg",
+   "query": "sausage mash"
+  },
+  {
+   "file": "vegan-sausage-and-mash-3.jpg",
+   "credit": "Acabashi, CC BY-SA 4.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=43780684",
+   "matched": "A plate of sausage mash onions and peas Epping Essex, England",
+   "query": "sausage mash"
+  }
+ ],
+ "Jollof rice": [
+  {
+   "file": "jollof-rice.jpg",
+   "credit": "DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg",
+   "matched": "Jollof (Jollof- Rice).jpg",
+   "query": "Jollof rice"
+  }
+ ],
+ "West African peanut stew": [
+  {
+   "file": "west-african-peanut-stew-3.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=160854499",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 04",
+   "query": "peanut stew"
+  },
+  {
+   "file": "west-african-peanut-stew.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
+   "query": "peanut stew"
+  }
+ ],
+ "Ethiopian misir wot": [
+  {
+   "file": "ethiopian-misir-wot.jpg",
+   "credit": "Andy Li, CC0 1.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=132351006",
+   "matched": "Misir Wot and Gomen Besiga - Abyssinia, Brighton",
+   "query": "misir wot"
+  }
+ ],
+ "Jamaican rice and peas": [
+  {
+   "file": "jamaican-rice-and-peas.jpg",
+   "credit": "Xaymacan, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Jamaican_rice_and_peas_1.jpg",
+   "matched": "Jamaican rice and peas 1.jpg",
+   "query": "Jamaican rice and peas"
+  },
+  {
+   "file": "jamaican-rice-and-peas-2.jpg",
+   "credit": "pelican from Tokyo, Japan, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Peas_rice_(27835381015).jpg",
+   "matched": "Peas rice (27835381015).jpg",
+   "query": "rice peas"
+  }
+ ],
  "Moroccan chickpea tagine": null,
- "Vegan mac and cheese": {
-  "file": "vegan-mac-and-cheese.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Parmigiana,_Dough_Balls,_Pistachio_Mac_%26_Cheese_-_Purezza_2024-12-17.jpg",
-  "matched": "Parmigiana, Dough Balls, Pistachio Mac & Cheese - Purezza 2024-12-17.jpg",
-  "query": "Vegan mac and cheese"
- },
- "Black bean burgers": {
-  "file": "black-bean-burgers.jpg",
-  "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bunless_Black_Bean_Burger_(45653618851).jpg",
-  "matched": "Bunless Black Bean Burger (45653618851).jpg",
-  "query": "Black bean burgers"
- },
+ "Vegan mac and cheese": null,
+ "Black bean burgers": [
+  {
+   "file": "black-bean-burgers.jpg",
+   "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bunless_Black_Bean_Burger_(45653618851).jpg",
+   "matched": "Bunless Black Bean Burger (45653618851).jpg",
+   "query": "Black bean burgers"
+  },
+  {
+   "file": "black-bean-burgers-2.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Bean_Burger_with_the_Works_(4733182546).jpg",
+   "matched": "Black Bean Burger with the Works (4733182546).jpg",
+   "query": "Black bean burgers"
+  }
+ ],
  "Roast cauliflower and chickpea traybake": null,
- "Pad Thai with tofu": {
-  "file": "pad-thai-with-tofu.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tom_Yum_(Hot_%26_Sour_Soup)_with_Tofu_-_Thai_Pad_Thai_2025-12-03.jpg",
-  "matched": "Tom Yum (Hot & Sour Soup) with Tofu - Thai Pad Thai 2025-12-03.jpg",
-  "query": "Pad Thai with tofu"
- },
- "Gnocchi in tomato sauce": {
-  "file": "gnocchi-in-tomato-sauce.jpg",
-  "credit": "Amy Aletheia Cahill, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_Red_Sauce.jpg",
-  "matched": "Gnocchi Red Sauce.jpg",
-  "query": "Gnocchi"
- },
- "Pasta arrabbiata": {
-  "file": "pasta-arrabbiata.jpg",
-  "credit": "Katrin Gilger, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pasta_all%C2%B4arrabbiata_(5864409158).jpg",
-  "matched": "Pasta all´arrabbiata (5864409158).jpg",
-  "query": "Pasta arrabbiata"
- },
+ "Pad Thai with tofu": [
+  {
+   "file": "pad-thai-with-tofu-3.jpg",
+   "credit": "Joelk75, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/75001512@N00/4732043820",
+   "matched": "pad thai with tofu",
+   "query": "Pad Thai with tofu"
+  },
+  {
+   "file": "pad-thai-with-tofu-2.jpg",
+   "credit": "avlxyz, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pad_Thai_tofu_and_veg_-_Mint_Thai_AUD9.jpg",
+   "matched": "Pad Thai tofu and veg - Mint Thai AUD9.jpg",
+   "query": "Pad Thai with tofu"
+  }
+ ],
+ "Gnocchi in tomato sauce": [
+  {
+   "file": "gnocchi-in-tomato-sauce.jpg",
+   "credit": "Amy Aletheia Cahill, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_Red_Sauce.jpg",
+   "matched": "Gnocchi Red Sauce.jpg",
+   "query": "Gnocchi"
+  },
+  {
+   "file": "gnocchi-in-tomato-sauce-3.jpg",
+   "credit": "rjw1, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/48524258@N00/11673115423",
+   "matched": "pheasant, roasted vegetables, okara gnocchi and tomato sauce",
+   "query": "Gnocchi in tomato sauce"
+  }
+ ],
+ "Pasta arrabbiata": [
+  {
+   "file": "pasta-arrabbiata-2.jpg",
+   "credit": "Katrin Gilger, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/26242865@N04/5863855957",
+   "matched": "Pasta all´arrabbiata",
+   "query": "Pasta arrabbiata"
+  },
+  {
+   "file": "pasta-arrabbiata.jpg",
+   "credit": "Katrin Gilger, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasta_all%C2%B4arrabbiata_(5864409158).jpg",
+   "matched": "Pasta all´arrabbiata (5864409158).jpg",
+   "query": "Pasta arrabbiata"
+  }
+ ],
  "Spinach and mushroom lasagne": null,
- "Sag aloo with chickpeas": null,
- "Stuffed peppers with rice and beans": {
-  "file": "stuffed-peppers-with-rice-and-beans.jpg",
-  "credit": "jeffreyw, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Stuffed_peppers_(15441051855).jpg",
-  "matched": "Stuffed peppers (15441051855).jpg",
-  "query": "Stuffed peppers"
- },
- "Teriyaki tofu with rice": null,
- "Coconut noodle soup": {
-  "file": "coconut-noodle-soup.jpg",
-  "credit": "Ceeseven, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sago_Soup_with_Assorted_Fruits_%26_Coconut_Noodle.jpg",
-  "matched": "Sago Soup with Assorted Fruits & Coconut Noodle.jpg",
-  "query": "Coconut noodle soup"
- },
- "Mapo-style tofu": {
-  "file": "mapo-style-tofu.jpg",
-  "credit": "Sichuanfoodlover, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg",
-  "matched": "Authentic Mapo Tofu.jpg",
-  "query": "Mapo-style tofu"
- },
- "Butter bean and kale stew": null,
- "Spinach and tofu filo pie": {
-  "file": "spinach-and-tofu-filo-pie.jpg",
-  "credit": "Chamarasca, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Gran_figura_de_pie_filo_de_cuchillo_1.jpg",
-  "matched": "Gran figura de pie filo de cuchillo 1.jpg",
-  "query": "filo pie"
- },
- "Veggie flatbread pizza": {
-  "file": "veggie-flatbread-pizza.jpg",
-  "credit": "Blogger GrootOO7, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Flatbread_Pizza.jpg",
-  "matched": "Flatbread Pizza.jpg",
-  "query": "flatbread pizza"
- },
- "Tandoori cauliflower with rice": null,
- "Creamy mushroom pasta": {
-  "file": "creamy-mushroom-pasta.jpg",
-  "credit": "Sharon Chen, CC BY 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Pasta.jpg",
-  "matched": "Creamy Mushroom Pasta.jpg",
-  "query": "Creamy mushroom pasta"
- },
- "Veggie burrito bowl": null,
+ "Sag aloo with chickpeas": [
+  {
+   "file": "sag-aloo-with-chickpeas-2.jpg",
+   "credit": "LoopZilla, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/24987280@N00/13175765355",
+   "matched": "Sag aloo",
+   "query": "Sag aloo"
+  },
+  {
+   "file": "sag-aloo-with-chickpeas.jpg",
+   "credit": "goblinbox_(queen_of_ad_hoc_bento), CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/25977089@N00/4725630426",
+   "matched": "Sag Aloo",
+   "query": "Sag aloo"
+  }
+ ],
+ "Stuffed peppers with rice and beans": [
+  {
+   "file": "stuffed-peppers-with-rice-and-beans-3.jpg",
+   "credit": "suavehouse113, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/94513428@N00/3921374103",
+   "matched": "Stuffed Peppers",
+   "query": "Stuffed peppers"
+  },
+  {
+   "file": "stuffed-peppers-with-rice-and-beans.jpg",
+   "credit": "jeffreyw, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Stuffed_peppers_(15441051855).jpg",
+   "matched": "Stuffed peppers (15441051855).jpg",
+   "query": "Stuffed peppers"
+  }
+ ],
+ "Teriyaki tofu with rice": [
+  {
+   "file": "teriyaki-tofu-with-rice.jpg",
+   "credit": "Bob Doran, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/11304144@N00/4933034613",
+   "matched": "Teriyaki Tofu Sticks",
+   "query": "Teriyaki tofu"
+  }
+ ],
+ "Coconut noodle soup": [
+  {
+   "file": "coconut-noodle-soup-2.jpg",
+   "credit": "avlxyz, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/10559879@N00/894126031",
+   "matched": "Dumpling Noodle Soup - Noodle Kingdom",
+   "query": "noodle soup"
+  }
+ ],
+ "Mapo-style tofu": [
+  {
+   "file": "mapo-style-tofu.jpg",
+   "credit": "Sichuanfoodlover, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Authentic_Mapo_Tofu.jpg",
+   "matched": "Authentic Mapo Tofu.jpg",
+   "query": "Mapo-style tofu"
+  }
+ ],
+ "Butter bean and kale stew": [
+  {
+   "file": "butter-bean-and-kale-stew.jpg",
+   "credit": "maceelaine, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/51873080@N00/4259922659",
+   "matched": "Lentils and Kale!",
+   "query": "kale stew"
+  }
+ ],
+ "Spinach and tofu filo pie": null,
+ "Veggie flatbread pizza": [
+  {
+   "file": "veggie-flatbread-pizza-2.jpg",
+   "credit": "Ruth Hartnup from Vancouver, Canada, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_garlic_flatbread_pizza_at_Trilussa_(22011804006).jpg",
+   "matched": "Tomato and garlic flatbread pizza at Trilussa (22011804006).jpg",
+   "query": "flatbread pizza"
+  },
+  {
+   "file": "veggie-flatbread-pizza.jpg",
+   "credit": "Blogger GrootOO7, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Flatbread_Pizza.jpg",
+   "matched": "Flatbread Pizza.jpg",
+   "query": "flatbread pizza"
+  }
+ ],
+ "Tandoori cauliflower with rice": [
+  {
+   "file": "tandoori-cauliflower-with-rice-2.jpg",
+   "credit": "jules:stonesoup, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/58367355@N00/49566764983",
+   "matched": "Tandoori Cauliflower-2",
+   "query": "Tandoori cauliflower"
+  },
+  {
+   "file": "tandoori-cauliflower-with-rice.jpg",
+   "credit": "jules:stonesoup, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/58367355@N00/49567266901",
+   "matched": "Tandoori Cauliflower",
+   "query": "Tandoori cauliflower"
+  }
+ ],
+ "Creamy mushroom pasta": [
+  {
+   "file": "creamy-mushroom-pasta.jpg",
+   "credit": "Sharon Chen, CC BY 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Creamy_Mushroom_Pasta.jpg",
+   "matched": "Creamy Mushroom Pasta.jpg",
+   "query": "Creamy mushroom pasta"
+  },
+  {
+   "file": "creamy-mushroom-pasta-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/90075624",
+   "matched": "mushroom pasta salad from Ohio City Pasta",
+   "query": "mushroom pasta"
+  },
+  {
+   "file": "creamy-mushroom-pasta-2.jpg",
+   "credit": "Peachyeung316, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Fried_Pasta_with_Mushrooms_and_Nuts.jpg",
+   "matched": "Fried Pasta with Mushrooms and Nuts.jpg",
+   "query": "mushroom pasta"
+  }
+ ],
+ "Veggie burrito bowl": [
+  {
+   "file": "veggie-burrito-bowl-2.jpg",
+   "credit": "sarahstierch, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/7633518@N08/52493469421",
+   "matched": "Burrito bowl",
+   "query": "burrito bowl"
+  }
+ ],
  "Harissa roast veg and chickpeas": null,
- "Butternut squash soup": {
-  "file": "butternut-squash-soup.jpg",
-  "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Butternut_Squash_Soup.jpg",
-  "matched": "Butternut Squash Soup.jpg",
-  "query": "Butternut squash soup"
- },
- "Beetroot and hummus sandwich": {
-  "file": "beetroot-and-hummus-sandwich.jpg",
-  "credit": "Melissa, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Heart_shaped_sandwich_lunch_box_with_cumcumbers_and_hummus_(8459976360).jpg",
-  "matched": "Heart shaped sandwich lunch box with cumcumbers and hummus (8459976360).jpg",
-  "query": "hummus sandwich"
- },
- "Chickpea and cucumber salad": {
-  "file": "chickpea-and-cucumber-salad.jpg",
-  "credit": "Thegreatmutata, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Asian_Cucumber_Salad.jpg",
-  "matched": "Asian Cucumber Salad.jpg",
-  "query": "cucumber salad"
- },
- "Rice paper rolls with peanut dip": {
-  "file": "rice-paper-rolls-with-peanut-dip.jpg",
-  "credit": "deror_avi, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Rice_paper_for_spring_rolls_P1130022.JPG",
-  "matched": "Rice paper for spring rolls P1130022.JPG",
-  "query": "Rice paper rolls"
- },
- "Red lentil soup, gluten free": {
-  "file": "red-lentil-soup-gluten-free.jpg",
-  "credit": "Whoisjohngalt, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg",
-  "matched": "Bowl of lentil soup with green and red lentils.jpg",
-  "query": "Red lentil soup"
- },
- "Black bean tacos": {
-  "file": "black-bean-tacos.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Roasted_sweet_potato_%2B_black_bean_tacos_(7784822910).jpg",
-  "matched": "Roasted sweet potato + black bean tacos (7784822910).jpg",
-  "query": "Black bean tacos"
- },
- "Jacket potato with baked beans, gluten free": {
-  "file": "jacket-potato-with-baked-beans-gluten-free.jpg",
-  "credit": "me, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jacket_potato_chips.jpg",
-  "matched": "Jacket potato chips.jpg",
-  "query": "Jacket potato"
- },
- "Hummus and roast veg wrap": {
-  "file": "hummus-and-roast-veg-wrap.jpg",
-  "credit": "AMRIT RAISAR, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Veg_Wrap._Bread_and_Roses_Cafe.jpg",
-  "matched": "Veg Wrap. Bread and Roses Cafe.jpg",
-  "query": "veg wrap"
- },
- "Quinoa tabbouleh": {
-  "file": "quinoa-tabbouleh.jpg",
-  "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Banh_Mi_Burger_%26_Quinoa_Tabbouleh_(15405648083).jpg",
-  "matched": "Banh Mi Burger & Quinoa Tabbouleh (15405648083).jpg",
-  "query": "Quinoa tabbouleh"
- },
- "Sweetcorn and potato chowder": {
-  "file": "sweetcorn-and-potato-chowder.jpg",
-  "credit": "Rootology, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato_and_corn_chowder.jpg",
-  "matched": "Potato and corn chowder.jpg",
-  "query": "potato chowder"
- },
- "Tomato soup with gluten-free toast": {
-  "file": "tomato-soup-with-gluten-free-toast.jpg",
-  "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg",
-  "matched": "Tomato soup, Turkish style.jpg",
-  "query": "Tomato soup"
- },
- "Avocado and tomato on gluten-free toast": {
-  "file": "avocado-and-tomato-on-gluten-free-toast.jpg",
-  "credit": "Daderot, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Toast_with_avocado,_salsa,_tomato,_onion_-_Massachusetts.jpg",
-  "matched": "Toast with avocado, salsa, tomato, onion - Massachusetts.jpg",
-  "query": "Avocado and tomato on toast"
- },
+ "Butternut squash soup": [
+  {
+   "file": "butternut-squash-soup-2.jpg",
+   "credit": "JIP, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Butternut_squash_soup_at_a_sittning.jpg",
+   "matched": "Butternut squash soup at a sittning.jpg",
+   "query": "Butternut squash soup"
+  },
+  {
+   "file": "butternut-squash-soup.jpg",
+   "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Butternut_Squash_Soup.jpg",
+   "matched": "Butternut Squash Soup.jpg",
+   "query": "Butternut squash soup"
+  }
+ ],
+ "Beetroot and hummus sandwich": [
+  {
+   "file": "beetroot-and-hummus-sandwich-3.jpg",
+   "credit": "mjhoy, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/15306388@N00/3029528819",
+   "matched": "hummus sandwich",
+   "query": "hummus sandwich"
+  }
+ ],
+ "Chickpea and cucumber salad": [
+  {
+   "file": "chickpea-and-cucumber-salad.jpg",
+   "credit": "Thegreatmutata, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Asian_Cucumber_Salad.jpg",
+   "matched": "Asian Cucumber Salad.jpg",
+   "query": "cucumber salad"
+  },
+  {
+   "file": "chickpea-and-cucumber-salad-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/2828953365",
+   "matched": "chickpea cucumber salad",
+   "query": "Chickpea and cucumber salad"
+  },
+  {
+   "file": "chickpea-and-cucumber-salad-2.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cucumber_salad_(7583512640).jpg",
+   "matched": "Cucumber salad (7583512640).jpg",
+   "query": "cucumber salad"
+  }
+ ],
+ "Rice paper rolls with peanut dip": [
+  {
+   "file": "rice-paper-rolls-with-peanut-dip-3.jpg",
+   "credit": "David McKelvey, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/94735786@N00/7060795167",
+   "matched": "Rice Paper Rolls, Urban Discovery Tour, Hanoi",
+   "query": "Rice paper rolls"
+  }
+ ],
+ "Red lentil soup, gluten free": [
+  {
+   "file": "red-lentil-soup-gluten-free.jpg",
+   "credit": "Whoisjohngalt, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bowl_of_lentil_soup_with_green_and_red_lentils.jpg",
+   "matched": "Bowl of lentil soup with green and red lentils.jpg",
+   "query": "Red lentil soup"
+  },
+  {
+   "file": "red-lentil-soup-gluten-free-3.jpg",
+   "credit": "bobjudge, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/8286199@N08/3210281474",
+   "matched": "Red Lentil Soup - Creamy",
+   "query": "Red lentil soup"
+  }
+ ],
+ "Black bean tacos": [
+  {
+   "file": "black-bean-tacos-3.jpg",
+   "credit": "goblinbox_(queen_of_ad_hoc_bento), CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/25977089@N00/25871634952",
+   "matched": "black bean tacos",
+   "query": "Black bean tacos"
+  }
+ ],
+ "Jacket potato with baked beans, gluten free": null,
+ "Hummus and roast veg wrap": [
+  {
+   "file": "hummus-and-roast-veg-wrap.jpg",
+   "credit": "AMRIT RAISAR, CC BY 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Veg_Wrap._Bread_and_Roses_Cafe.jpg",
+   "matched": "Veg Wrap. Bread and Roses Cafe.jpg",
+   "query": "veg wrap"
+  },
+  {
+   "file": "hummus-and-roast-veg-wrap-2.jpg",
+   "credit": "Brihaspati, CC BY 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Veg_wraps_at_Wikimania_2025.jpg",
+   "matched": "Veg wraps at Wikimania 2025.jpg",
+   "query": "veg wrap"
+  }
+ ],
+ "Quinoa tabbouleh": [
+  {
+   "file": "quinoa-tabbouleh-3.jpg",
+   "credit": "mastermaq, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/24311648@N00/15839231859",
+   "matched": "Banh Mi Burger & Quinoa Tabbouleh",
+   "query": "Quinoa tabbouleh"
+  },
+  {
+   "file": "quinoa-tabbouleh-2.jpg",
+   "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Banh_Mi_Burger_%26_Quinoa_Tabbouleh_(15837858388).jpg",
+   "matched": "Banh Mi Burger & Quinoa Tabbouleh (15837858388).jpg",
+   "query": "Quinoa tabbouleh"
+  }
+ ],
+ "Sweetcorn and potato chowder": [
+  {
+   "file": "sweetcorn-and-potato-chowder-2.jpg",
+   "credit": "Whitney from Chicago, IL, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Roasted_Corn_and_Potato_Chowder.jpg",
+   "matched": "Roasted Corn and Potato Chowder.jpg",
+   "query": "potato chowder"
+  }
+ ],
+ "Tomato soup with gluten-free toast": [
+  {
+   "file": "tomato-soup-with-gluten-free-toast.jpg",
+   "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg",
+   "matched": "Tomato soup, Turkish style.jpg",
+   "query": "Tomato soup"
+  },
+  {
+   "file": "tomato-soup-with-gluten-free-toast-2.jpg",
+   "credit": "Unknown, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup.jpg",
+   "matched": "Tomato soup.jpg",
+   "query": "Tomato soup"
+  }
+ ],
+ "Avocado and tomato on gluten-free toast": [
+  {
+   "file": "avocado-and-tomato-on-gluten-free-toast.jpg",
+   "credit": "Daderot, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Toast_with_avocado,_salsa,_tomato,_onion_-_Massachusetts.jpg",
+   "matched": "Toast with avocado, salsa, tomato, onion - Massachusetts.jpg",
+   "query": "Avocado and tomato on toast"
+  },
+  {
+   "file": "avocado-and-tomato-on-gluten-free-toast-2.jpg",
+   "credit": "Horacio Cambeiro, CC BY-SA 3.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Argentine_avocado_salad_with_tomato_and_red_bell_pepper_in_a_glass_bowl.jpg",
+   "matched": "Argentine avocado salad with tomato and red bell pepper in a glass bowl.jpg",
+   "query": "Avocado and tomato"
+  }
+ ],
  "Sesame tofu rice bowl": null,
- "Cold rice noodle salad with tamari dressing": {
-  "file": "cold-rice-noodle-salad-with-tamari-dressing.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Asian_noodle_salad_(8422550140).jpg",
-  "matched": "Asian noodle salad (8422550140).jpg",
-  "query": "noodle salad"
- },
- "Smashed chickpea sandwich": {
-  "file": "smashed-chickpea-sandwich.jpg",
-  "credit": "https://www.flickr.com/photos/thedelicious/, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chickpea_salad_sandwich_-_01.jpg",
-  "matched": "Chickpea salad sandwich - 01.jpg",
-  "query": "chickpea sandwich"
- },
- "Vietnamese-style rice noodle bowl": {
-  "file": "vietnamese-style-rice-noodle-bowl.jpg",
-  "credit": "Mobius6, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Udon_noodle_Bowl_(Nongshim)_20210701_003.jpg",
-  "matched": "Udon noodle Bowl (Nongshim) 20210701 003.jpg",
-  "query": "noodle bowl"
- },
- "Mexican rice and bean bowl": null,
+ "Cold rice noodle salad with tamari dressing": null,
+ "Smashed chickpea sandwich": null,
+ "Vietnamese-style rice noodle bowl": [
+  {
+   "file": "vietnamese-style-rice-noodle-bowl.jpg",
+   "credit": "Mobius6, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Udon_noodle_Bowl_(Nongshim)_20210701_003.jpg",
+   "matched": "Udon noodle Bowl (Nongshim) 20210701 003.jpg",
+   "query": "noodle bowl"
+  },
+  {
+   "file": "vietnamese-style-rice-noodle-bowl-2.jpg",
+   "credit": "Mobius6, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Udon_noodle_Bowl_(Nongshim)_20210701_002.jpg",
+   "matched": "Udon noodle Bowl (Nongshim) 20210701 002.jpg",
+   "query": "noodle bowl"
+  }
+ ],
+ "Mexican rice and bean bowl": [
+  {
+   "file": "mexican-rice-and-bean-bowl.jpg",
+   "credit": "ella.o, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/155807330@N05/43110762724",
+   "matched": "Beans bowl",
+   "query": "bean bowl"
+  }
+ ],
  "Baked chickpea falafel with salad": null,
- "Sweet potato and black bean jacket": {
-  "file": "sweet-potato-and-black-bean-jacket.jpg",
-  "credit": "Jenn G from Seattle, WA, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Columbus_Blue_Jackets_at_Seattle_Kraken_-_2024-01-28_-_Oliver_Bjorkstrand_and_Jake_Bean_(53496518138).jpg",
-  "matched": "Columbus Blue Jackets at Seattle Kraken - 2024-01-28 - Oliver Bjorkstrand and Jake Bean (53496518138).jpg",
-  "query": "bean jacket"
- },
- "Pea and mint soup, gluten free": {
-  "file": "pea-and-mint-soup-gluten-free.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Courgette,_Pea_%26_Mint_Soup_-_Brooklands_Cafe_2026-05-15.jpg",
-  "matched": "Courgette, Pea & Mint Soup - Brooklands Cafe 2026-05-15.jpg",
-  "query": "Pea and mint soup"
- },
- "Carrot and coriander soup, gluten free": {
-  "file": "carrot-and-coriander-soup-gluten-free.jpg",
-  "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:CACIK_(Basil,_parsley,_coriander).jpg",
-  "matched": "CACIK (Basil, parsley, coriander).jpg",
-  "query": "coriander soup"
- },
- "Chickpea flour pancakes with spinach": null,
- "Edamame fried rice": {
-  "file": "edamame-fried-rice.jpg",
-  "credit": "nakashi from Chofu, Tokyo, JAPAN, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Edamame,_croquette,_fried_rice,_nozawana_no_ohitashi,_sour,_and_sake_at_ikkenme_sakaba,_kichijoji_(31288580187).jpg",
-  "matched": "Edamame, croquette, fried rice, nozawana no ohitashi, sour, and sake at ikkenme sakaba, kichijoji (31288580187).jpg",
-  "query": "Edamame fried rice"
- },
+ "Sweet potato and black bean jacket": null,
+ "Pea and mint soup, gluten free": [
+  {
+   "file": "pea-and-mint-soup-gluten-free-2.jpg",
+   "credit": "randomduck, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/96463101@N00/1581119882",
+   "matched": "Chilled pea soup with mint, cucumber and roasted red pepper.",
+   "query": "Pea and mint soup"
+  },
+  {
+   "file": "pea-and-mint-soup-gluten-free.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Courgette,_Pea_%26_Mint_Soup_-_Brooklands_Cafe_2026-05-15.jpg",
+   "matched": "Courgette, Pea & Mint Soup - Brooklands Cafe 2026-05-15.jpg",
+   "query": "Pea and mint soup"
+  }
+ ],
+ "Carrot and coriander soup, gluten free": [
+  {
+   "file": "carrot-and-coriander-soup-gluten-free.jpg",
+   "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:CACIK_(Basil,_parsley,_coriander).jpg",
+   "matched": "CACIK (Basil, parsley, coriander).jpg",
+   "query": "coriander soup"
+  }
+ ],
+ "Chickpea flour pancakes with spinach": [
+  {
+   "file": "chickpea-flour-pancakes-with-spinach-2.jpg",
+   "credit": "Teresa Trimm, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/7714612@N04/14477243741",
+   "matched": "Coconut Flour Pancakes",
+   "query": "flour pancakes"
+  },
+  {
+   "file": "chickpea-flour-pancakes-with-spinach.jpg",
+   "credit": "Teresa Trimm, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/7714612@N04/14479345902",
+   "matched": "Batter for coconut flour pancakes",
+   "query": "flour pancakes"
+  }
+ ],
+ "Edamame fried rice": null,
  "Greek-style salad with marinated tofu": null,
- "Butternut squash soup, gluten free": {
-  "file": "butternut-squash-soup-gluten-free.jpg",
-  "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Butternut_Squash_Soup.jpg",
-  "matched": "Butternut Squash Soup.jpg",
-  "query": "Butternut squash soup"
- },
- "Mushroom and vegan cheese quesadilla": {
-  "file": "mushroom-and-vegan-cheese-quesadilla.jpg",
-  "credit": "Famartin, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:2020-03-24_15_01_10_A_cheese_quesadilla_from_Taco_Bell_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
-  "matched": "2020-03-24 15 01 10 A cheese quesadilla from Taco Bell in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
-  "query": "cheese quesadilla"
- },
- "Kale and white bean soup": {
-  "file": "kale-and-white-bean-soup.jpg",
-  "credit": "Personal Creations, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chick_peas_garbanzo_beans_in_a_personalized_glass_mason_jar_next_to_a_bowl_of_Tuscan_kale_and_white_bean_soup_and_spaghetti_squash_with_Mediterranean_vegetable_pesto_sauce_on_a_wood_table_(16085956870).jpg",
-  "matched": "Chick peas garbanzo beans in a personalized glass mason jar next to a bowl of Tuscan kale and white bean soup and spaghetti squash with Mediterranean vegetable pesto sauce on a wood table (16085956870).jpg",
-  "query": "Kale and white bean soup"
- },
- "Beetroot and lentil salad": {
-  "file": "beetroot-and-lentil-salad.jpg",
-  "credit": "Joey Doll, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lentil_salad_(29308018298).jpg",
-  "matched": "Lentil salad (29308018298).jpg",
-  "query": "lentil salad"
- },
- "Gluten-free pasta salad with olives": {
-  "file": "gluten-free-pasta-salad-with-olives.jpg",
-  "credit": "MOs810, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_with_sun-dried_tomatoes_and_green_olives_(Poznan).jpg",
-  "matched": "Pasta salad with sun-dried tomatoes and green olives (Poznan).jpg",
-  "query": "pasta salad with olives"
- },
- "Chana masala, gluten free": {
-  "file": "chana-masala-gluten-free.jpg",
-  "credit": "Johan Bichel Lindegaard from Copenhagen, Denmark, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
-  "matched": "Chana masala (5727362126).jpg",
-  "query": "Chana masala"
- },
- "Red lentil dal": {
-  "file": "red-lentil-dal.jpg",
-  "credit": "Sm faysal, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Home_made_Dal_vorta_(Mashed_lentil).jpg",
-  "matched": "Home made Dal vorta (Mashed lentil).jpg",
-  "query": "lentil dal"
- },
- "Thai-style coconut vegetable curry": {
-  "file": "thai-style-coconut-vegetable-curry.jpg",
-  "credit": "Dolon Prova, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mixed_vegetable_curry_1.jpg",
-  "matched": "Mixed vegetable curry 1.jpg",
-  "query": "vegetable curry"
- },
- "Tofu and vegetable stir-fry, gluten free": {
-  "file": "tofu-and-vegetable-stir-fry-gluten-free.jpg",
-  "credit": "Sonny doe, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Homemade_Chinese_stir_fry_noodles.jpg",
-  "matched": "Homemade Chinese stir fry noodles.jpg",
-  "query": "stir fry"
- },
+ "Butternut squash soup, gluten free": [
+  {
+   "file": "butternut-squash-soup-gluten-free-2.jpg",
+   "credit": "JIP, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Butternut_squash_soup_at_a_sittning.jpg",
+   "matched": "Butternut squash soup at a sittning.jpg",
+   "query": "Butternut squash soup"
+  },
+  {
+   "file": "butternut-squash-soup-gluten-free.jpg",
+   "credit": "Visitor7, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Butternut_Squash_Soup.jpg",
+   "matched": "Butternut Squash Soup.jpg",
+   "query": "Butternut squash soup"
+  }
+ ],
+ "Mushroom and vegan cheese quesadilla": [
+  {
+   "file": "mushroom-and-vegan-cheese-quesadilla.jpg",
+   "credit": "Famartin, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2020-03-24_15_01_10_A_cheese_quesadilla_from_Taco_Bell_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
+   "matched": "2020-03-24 15 01 10 A cheese quesadilla from Taco Bell in the Dulles section of Sterling, Loudoun County, Virginia.jpg",
+   "query": "cheese quesadilla"
+  },
+  {
+   "file": "mushroom-and-vegan-cheese-quesadilla-2.jpg",
+   "credit": "Corn cheese, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cheese_quesadilla.jpg",
+   "matched": "Cheese quesadilla.jpg",
+   "query": "cheese quesadilla"
+  }
+ ],
+ "Kale and white bean soup": null,
+ "Beetroot and lentil salad": [
+  {
+   "file": "beetroot-and-lentil-salad-2.jpg",
+   "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Kabocha_Lentil_Salad_(45603480082).jpg",
+   "matched": "Kabocha Lentil Salad (45603480082).jpg",
+   "query": "lentil salad"
+  },
+  {
+   "file": "beetroot-and-lentil-salad.jpg",
+   "credit": "Joey Doll, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Lentil_salad_(29308018298).jpg",
+   "matched": "Lentil salad (29308018298).jpg",
+   "query": "lentil salad"
+  },
+  {
+   "file": "beetroot-and-lentil-salad-3.jpg",
+   "credit": "kurmanstaff, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/62558987@N07/11740627065",
+   "matched": "Lentil Salad KCI_1361",
+   "query": "lentil salad"
+  }
+ ],
+ "Gluten-free pasta salad with olives": [
+  {
+   "file": "gluten-free-pasta-salad-with-olives-2.jpg",
+   "credit": "jeffreyw, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_with_olives_and_caper_berries.jpg",
+   "matched": "Pasta salad with olives and caper berries.jpg",
+   "query": "pasta salad with olives"
+  },
+  {
+   "file": "gluten-free-pasta-salad-with-olives.jpg",
+   "credit": "MOs810, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_with_sun-dried_tomatoes_and_green_olives_(Poznan).jpg",
+   "matched": "Pasta salad with sun-dried tomatoes and green olives (Poznan).jpg",
+   "query": "pasta salad with olives"
+  }
+ ],
+ "Chana masala, gluten free": [
+  {
+   "file": "chana-masala-gluten-free.jpg",
+   "credit": "Johan Bichel Lindegaard from Copenhagen, Denmark, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg",
+   "matched": "Chana masala (5727362126).jpg",
+   "query": "Chana masala"
+  },
+  {
+   "file": "chana-masala-gluten-free-3.jpg",
+   "credit": "goblinbox_(queen_of_ad_hoc_bento), CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/25977089@N00/5018422715",
+   "matched": "Chana Masala",
+   "query": "Chana masala"
+  }
+ ],
+ "Red lentil dal": [
+  {
+   "file": "red-lentil-dal-2.jpg",
+   "credit": "Pelican, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dal_soup_(Indian_lentil_dish).jpg",
+   "matched": "Dal soup (Indian lentil dish).jpg",
+   "query": "lentil dal"
+  },
+  {
+   "file": "red-lentil-dal.jpg",
+   "credit": "Sm faysal, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Home_made_Dal_vorta_(Mashed_lentil).jpg",
+   "matched": "Home made Dal vorta (Mashed lentil).jpg",
+   "query": "lentil dal"
+  }
+ ],
+ "Thai-style coconut vegetable curry": [
+  {
+   "file": "thai-style-coconut-vegetable-curry-3.jpg",
+   "credit": "pelican, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/85936780@N00/387626674",
+   "matched": "Vegetable curry",
+   "query": "vegetable curry"
+  },
+  {
+   "file": "thai-style-coconut-vegetable-curry.jpg",
+   "credit": "Dolon Prova, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mixed_vegetable_curry_1.jpg",
+   "matched": "Mixed vegetable curry 1.jpg",
+   "query": "vegetable curry"
+  }
+ ],
+ "Tofu and vegetable stir-fry, gluten free": [
+  {
+   "file": "tofu-and-vegetable-stir-fry-gluten-free-2.jpg",
+   "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
+   "matched": "Making Stir-Fry (3286445383).jpg",
+   "query": "stir fry"
+  },
+  {
+   "file": "tofu-and-vegetable-stir-fry-gluten-free-3.jpg",
+   "credit": "spurekar, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/63324741@N04/49765791966",
+   "matched": "Asparagus Stir Fry",
+   "query": "stir fry"
+  }
+ ],
  "Lentil bolognese with gluten-free spaghetti": null,
- "Mushroom risotto, gluten free": {
-  "file": "mushroom-risotto-gluten-free.jpg",
-  "credit": "spurekar, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
-  "matched": "Mushroom and Leek Risotto (49535206656).jpg",
-  "query": "Mushroom risotto"
- },
- "Polenta with roast vegetables": {
-  "file": "polenta-with-roast-vegetables.jpg",
-  "credit": "Alessio Sbarbaro User_talk:Yoggysot, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_cinghiale_02.jpg",
-  "matched": "Polenta con cinghiale 02.jpg",
-  "query": "Polenta"
- },
- "West African peanut stew, gluten free": {
-  "file": "west-african-peanut-stew-gluten-free.jpg",
-  "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
-  "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
-  "query": "peanut stew"
- },
- "Jollof rice with fried plantain": {
-  "file": "jollof-rice-with-fried-plantain.jpg",
-  "credit": "DromoTetteh, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jollof_(Jollof-_Rice).jpg",
-  "matched": "Jollof (Jollof- Rice).jpg",
-  "query": "Jollof rice"
- },
+ "Mushroom risotto, gluten free": [
+  {
+   "file": "mushroom-risotto-gluten-free.jpg",
+   "credit": "spurekar, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
+   "matched": "Mushroom and Leek Risotto (49535206656).jpg",
+   "query": "Mushroom risotto"
+  },
+  {
+   "file": "mushroom-risotto-gluten-free-2.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom_risotto_(3990739885).jpg",
+   "matched": "Mushroom risotto (3990739885).jpg",
+   "query": "Mushroom risotto"
+  }
+ ],
+ "Polenta with roast vegetables": [
+  {
+   "file": "polenta-with-roast-vegetables.jpg",
+   "credit": "Alessio Sbarbaro User_talk:Yoggysot, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_cinghiale_02.jpg",
+   "matched": "Polenta con cinghiale 02.jpg",
+   "query": "Polenta"
+  }
+ ],
+ "West African peanut stew, gluten free": [
+  {
+   "file": "west-african-peanut-stew-gluten-free.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
+   "query": "peanut stew"
+  },
+  {
+   "file": "west-african-peanut-stew-gluten-free-2.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_01.jpg",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 01.jpg",
+   "query": "peanut stew"
+  }
+ ],
+ "Jollof rice with fried plantain": null,
  "Jerk chickpeas with rice": null,
- "Caribbean coconut rice and beans": {
-  "file": "caribbean-coconut-rice-and-beans.jpg",
-  "credit": "BlessNathan, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Rice,_beans_and_green_vegetables.jpg",
-  "matched": "Rice, beans and green vegetables.jpg",
-  "query": "rice beans"
- },
- "Ethiopian-style lentil stew": {
-  "file": "ethiopian-style-lentil-stew.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg",
-  "matched": "Homemade Lentil Soup - Lavash 2025-02-10.jpg",
-  "query": "lentil stew"
- },
+ "Caribbean coconut rice and beans": [
+  {
+   "file": "caribbean-coconut-rice-and-beans.jpg",
+   "credit": "BlessNathan, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Rice,_beans_and_green_vegetables.jpg",
+   "matched": "Rice, beans and green vegetables.jpg",
+   "query": "rice beans"
+  },
+  {
+   "file": "caribbean-coconut-rice-and-beans-3.jpg",
+   "credit": "miikkahoo, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/25016563@N00/2327308394",
+   "matched": "rice & beans with grilled sweet potato",
+   "query": "rice beans"
+  }
+ ],
+ "Ethiopian-style lentil stew": [
+  {
+   "file": "ethiopian-style-lentil-stew.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg",
+   "matched": "Homemade Lentil Soup - Lavash 2025-02-10.jpg",
+   "query": "lentil stew"
+  },
+  {
+   "file": "ethiopian-style-lentil-stew-2.jpg",
+   "credit": "Emna Mizouni, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Lentil_soup_from_Sicily.jpg",
+   "matched": "Lentil soup from Sicily.jpg",
+   "query": "lentil stew"
+  }
+ ],
  "Butternut and chickpea tagine": null,
- "Black bean burgers, gluten free": {
-  "file": "black-bean-burgers-gluten-free.jpg",
-  "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Bunless_Black_Bean_Burger_(45653618851).jpg",
-  "matched": "Bunless Black Bean Burger (45653618851).jpg",
-  "query": "Black bean burgers"
- },
+ "Black bean burgers, gluten free": [
+  {
+   "file": "black-bean-burgers-gluten-free.jpg",
+   "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bunless_Black_Bean_Burger_(45653618851).jpg",
+   "matched": "Bunless Black Bean Burger (45653618851).jpg",
+   "query": "Black bean burgers"
+  },
+  {
+   "file": "black-bean-burgers-gluten-free-2.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Black_Bean_Burger_with_the_Works_(4733182546).jpg",
+   "matched": "Black Bean Burger with the Works (4733182546).jpg",
+   "query": "Black bean burgers"
+  }
+ ],
  "Lentil shepherd's pie, gluten free": null,
- "Vegan bean chilli with rice": {
-  "file": "vegan-bean-chilli-with-rice.jpg",
-  "credit": "Ewan Munro from London, UK, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sichuan%27s_Spicy_Green_Bean_at_Chilli_Cool,_Bloomsbury,_London_(4318447170).jpg",
-  "matched": "Sichuan's Spicy Green Bean at Chilli Cool, Bloomsbury, London (4318447170).jpg",
-  "query": "bean chilli"
- },
- "Aubergine and tomato curry": {
-  "file": "aubergine-and-tomato-curry.jpg",
-  "credit": "Beryllium Transistor, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kitamoto_tomato_curry.jpg",
-  "matched": "Kitamoto tomato curry.jpg",
-  "query": "tomato curry"
- },
- "Sweet potato and spinach curry": {
-  "file": "sweet-potato-and-spinach-curry.jpg",
-  "credit": "David Pursehouse from Kawasaki, Japan, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato_%26_Spinach_Curry_(2111915965).jpg",
-  "matched": "Potato & Spinach Curry (2111915965).jpg",
-  "query": "spinach curry"
- },
+ "Vegan bean chilli with rice": null,
+ "Aubergine and tomato curry": [
+  {
+   "file": "aubergine-and-tomato-curry.jpg",
+   "credit": "Beryllium Transistor, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitamoto_tomato_curry.jpg",
+   "matched": "Kitamoto tomato curry.jpg",
+   "query": "tomato curry"
+  },
+  {
+   "file": "aubergine-and-tomato-curry-2.jpg",
+   "credit": "毒島みるく, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_curry_of_Matsuya.jpg",
+   "matched": "Tomato curry of Matsuya.jpg",
+   "query": "tomato curry"
+  }
+ ],
+ "Sweet potato and spinach curry": [
+  {
+   "file": "sweet-potato-and-spinach-curry.jpg",
+   "credit": "David Pursehouse from Kawasaki, Japan, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Potato_%26_Spinach_Curry_(2111915965).jpg",
+   "matched": "Potato & Spinach Curry (2111915965).jpg",
+   "query": "spinach curry"
+  },
+  {
+   "file": "sweet-potato-and-spinach-curry-2.jpg",
+   "credit": "DreamyFlutura11, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Spinach_Curry.jpg",
+   "matched": "Spinach Curry.jpg",
+   "query": "spinach curry"
+  }
+ ],
  "Roast vegetable and chickpea traybake": null,
- "Tofu Pad Thai": {
-  "file": "tofu-pad-thai.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tom_Yum_(Hot_%26_Sour_Soup)_with_Tofu_-_Thai_Pad_Thai_2025-12-03.jpg",
-  "matched": "Tom Yum (Hot & Sour Soup) with Tofu - Thai Pad Thai 2025-12-03.jpg",
-  "query": "Tofu Pad Thai"
- },
+ "Tofu Pad Thai": [
+  {
+   "file": "tofu-pad-thai-3.jpg",
+   "credit": "Stacy Spensley, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/21001756@N06/3118514171",
+   "matched": "tofu pad thai",
+   "query": "Tofu Pad Thai"
+  },
+  {
+   "file": "tofu-pad-thai-2.jpg",
+   "credit": "avlxyz, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pad_Thai_tofu_and_veg_-_Mint_Thai_AUD9.jpg",
+   "matched": "Pad Thai tofu and veg - Mint Thai AUD9.jpg",
+   "query": "Tofu Pad Thai"
+  }
+ ],
  "Teriyaki-style tofu with rice": null,
- "Gluten-free vegetable pasta bake": null,
- "Aloo gobi": {
-  "file": "aloo-gobi.jpg",
-  "credit": "やましこ, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg",
-  "matched": "Aloo Gobi Matar (49653225183).jpg",
-  "query": "Aloo gobi"
- },
- "Black bean enchilada bake": null,
- "Mexican stuffed peppers": {
-  "file": "mexican-stuffed-peppers.jpg",
-  "credit": "A Healthier Michigan from Detroit, United States, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mexican_Stuffed_Bell_Peppers_(37673754461).jpg",
-  "matched": "Mexican Stuffed Bell Peppers (37673754461).jpg",
-  "query": "Mexican stuffed peppers"
- },
- "Mushroom stroganoff with rice": {
-  "file": "mushroom-stroganoff-with-rice.jpg",
-  "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baked_Mushroom_Stroganoff_Spud_with_Squash_(3612329429).jpg",
-  "matched": "Baked Mushroom Stroganoff Spud with Squash (3612329429).jpg",
-  "query": "Mushroom stroganoff"
- },
+ "Gluten-free vegetable pasta bake": [
+  {
+   "file": "gluten-free-vegetable-pasta-bake-2.jpg",
+   "credit": "Steve A Johnson, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/14529257@N03/4978196518",
+   "matched": "Pasta Bake",
+   "query": "pasta bake"
+  }
+ ],
+ "Aloo gobi": [
+  {
+   "file": "aloo-gobi.jpg",
+   "credit": "やましこ, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg",
+   "matched": "Aloo Gobi Matar (49653225183).jpg",
+   "query": "Aloo gobi"
+  },
+  {
+   "file": "aloo-gobi-3.jpg",
+   "credit": "Geoff Peters 604, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/54359128@N00/3170159574",
+   "matched": "aloo gobi (cauliflower and potato)",
+   "query": "Aloo gobi"
+  },
+  {
+   "file": "aloo-gobi-2.jpg",
+   "credit": "Tom Ipri, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Variation_on_Aloo_Gobi_(6575226121).jpg",
+   "matched": "Variation on Aloo Gobi (6575226121).jpg",
+   "query": "Aloo gobi"
+  }
+ ],
+ "Black bean enchilada bake": [
+  {
+   "file": "black-bean-enchilada-bake.jpg",
+   "credit": "mbaylor, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/47469309@N00/1555804161",
+   "matched": "Layered Enchilada Bake",
+   "query": "enchilada bake"
+  },
+  {
+   "file": "black-bean-enchilada-bake-2.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/25128194@N02/4657126057",
+   "matched": "Black Bean Enchilada with Soy Cheeze",
+   "query": "Black bean enchilada bake"
+  }
+ ],
+ "Mexican stuffed peppers": [
+  {
+   "file": "mexican-stuffed-peppers.jpg",
+   "credit": "A Healthier Michigan from Detroit, United States, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mexican_Stuffed_Bell_Peppers_(37673754461).jpg",
+   "matched": "Mexican Stuffed Bell Peppers (37673754461).jpg",
+   "query": "Mexican stuffed peppers"
+  }
+ ],
+ "Mushroom stroganoff with rice": [
+  {
+   "file": "mushroom-stroganoff-with-rice-2.jpg",
+   "credit": "rhettigan, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/33990010@N02/4784227049",
+   "matched": "mushroom stroganoff at noodles & co in crystal city",
+   "query": "Mushroom stroganoff"
+  }
+ ],
  "Cannellini bean and kale stew": null,
- "Tempeh satay with rice": {
-  "file": "tempeh-satay-with-rice.jpg",
-  "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tempeh_Satay_(4099200403).jpg",
-  "matched": "Tempeh Satay (4099200403).jpg",
-  "query": "Tempeh satay"
- },
- "Rice noodle vegetable laksa": {
-  "file": "rice-noodle-vegetable-laksa.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Mixed_Vegetables_with_Singapore_Laksa_Noodles_Soup_-_Noodles_Soup,_Brighton.jpg",
-  "matched": "Mixed Vegetables with Singapore Laksa Noodles Soup - Noodles Soup, Brighton.jpg",
-  "query": "vegetable laksa"
- },
- "Lentil-stuffed butternut squash": null,
- "Ratatouille with baked potato": {
-  "file": "ratatouille-with-baked-potato.jpg",
-  "credit": "André Loconte, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:20170329_ratatouille-fin-cuisson.jpg",
-  "matched": "20170329 ratatouille-fin-cuisson.jpg",
-  "query": "Ratatouille"
- },
- "Creamy butternut gluten-free pasta": null,
- "Crispy tofu, chips and peas": {
-  "file": "crispy-tofu-chips-and-peas.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:12_meatballs_with_chips_and_peas_-_IKEA_Brighton_2025-09-03.jpg",
-  "matched": "12 meatballs with chips and peas - IKEA Brighton 2025-09-03.jpg",
-  "query": "chips peas"
- },
- "Leek and potato bake": null,
- "Tofu scramble on gluten-free toast": {
-  "file": "tofu-scramble-on-gluten-free-toast.jpg",
-  "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_raisin_vegan_french_toast_and_curry_tofu_scramble_(3383908508).jpg",
-  "matched": "Cinnamon raisin vegan french toast and curry tofu scramble (3383908508).jpg",
-  "query": "Tofu scramble on toast"
- },
+ "Tempeh satay with rice": null,
+ "Rice noodle vegetable laksa": [
+  {
+   "file": "rice-noodle-vegetable-laksa.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mixed_Vegetables_with_Singapore_Laksa_Noodles_Soup_-_Noodles_Soup,_Brighton.jpg",
+   "matched": "Mixed Vegetables with Singapore Laksa Noodles Soup - Noodles Soup, Brighton.jpg",
+   "query": "vegetable laksa"
+  }
+ ],
+ "Lentil-stuffed butternut squash": [
+  {
+   "file": "lentil-stuffed-butternut-squash.jpg",
+   "credit": "levork, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/86805026@N00/3763970917",
+   "matched": "Butternut squash",
+   "query": "butternut squash"
+  }
+ ],
+ "Ratatouille with baked potato": [
+  {
+   "file": "ratatouille-with-baked-potato-2.jpg",
+   "credit": "Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
+   "matched": "Ratatouille 001.jpg",
+   "query": "Ratatouille"
+  },
+  {
+   "file": "ratatouille-with-baked-potato-3.jpg",
+   "credit": "Marcus Guimarães, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=3240482",
+   "matched": "Ratatouille",
+   "query": "Ratatouille"
+  }
+ ],
+ "Creamy butternut gluten-free pasta": [
+  {
+   "file": "creamy-butternut-gluten-free-pasta.jpg",
+   "credit": "saaleha, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/38895964@N00/7403825570",
+   "matched": "Vegan Butternut Pasta Marinara",
+   "query": "butternut pasta"
+  }
+ ],
+ "Crispy tofu, chips and peas": null,
+ "Leek and potato bake": [
+  {
+   "file": "leek-and-potato-bake-2.jpg",
+   "credit": "villoks, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/55817020@N00/6949187931",
+   "matched": "Marshmallow - Sweet Potato bake",
+   "query": "potato bake"
+  }
+ ],
+ "Tofu scramble on gluten-free toast": [
+  {
+   "file": "tofu-scramble-on-gluten-free-toast.jpg",
+   "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_raisin_vegan_french_toast_and_curry_tofu_scramble_(3383908508).jpg",
+   "matched": "Cinnamon raisin vegan french toast and curry tofu scramble (3383908508).jpg",
+   "query": "Tofu scramble on toast"
+  }
+ ],
  "Bean and sweetcorn burrito wraps": null,
- "Potato and leek soup": {
-  "file": "potato-and-leek-soup.jpg",
-  "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato,_Leek,_and_Celery_Root_Soup_-_12256974905.jpg",
-  "matched": "Potato, Leek, and Celery Root Soup - 12256974905.jpg",
-  "query": "Potato and leek soup"
- },
- "Roasted vegetable quinoa bowl": {
-  "file": "roasted-vegetable-quinoa-bowl.jpg",
-  "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegan_Quinoa_Bowl_(44040185371).jpg",
-  "matched": "Vegan Quinoa Bowl (44040185371).jpg",
-  "query": "quinoa bowl"
- },
+ "Potato and leek soup": [
+  {
+   "file": "potato-and-leek-soup-3.jpg",
+   "credit": "avlxyz, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/10559879@N00/2589214033",
+   "matched": "Alpha's Plate 4 - Potato and Leek Soup - Il Barocco, Palazzo Versace",
+   "query": "Potato and leek soup"
+  },
+  {
+   "file": "potato-and-leek-soup-2.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Leek_%26_Potato_%2B_celeriac_soup.jpg",
+   "matched": "Leek & Potato + celeriac soup.jpg",
+   "query": "Potato and leek soup"
+  }
+ ],
+ "Roasted vegetable quinoa bowl": [
+  {
+   "file": "roasted-vegetable-quinoa-bowl.jpg",
+   "credit": "Ella Olsson from Stockholm, Sweden, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegan_Quinoa_Bowl_(44040185371).jpg",
+   "matched": "Vegan Quinoa Bowl (44040185371).jpg",
+   "query": "quinoa bowl"
+  }
+ ],
  "Sticky tamari aubergine rice bowl": null,
- "Hummus and roast veg plate": {
-  "file": "hummus-and-roast-veg-plate.jpg",
-  "credit": "Leonhard Lenz, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Erling_Kjeldsens_veg_Troms%C3%B8_2022-09-06_02.jpg",
-  "matched": "Erling Kjeldsens veg Tromsø 2022-09-06 02.jpg",
-  "query": "veg plate"
- },
- "Thai peanut rice paper rolls": {
-  "file": "thai-peanut-rice-paper-rolls.jpg",
-  "credit": "Ser Amantio di Nicolao, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Stacked_rolls_of_toilet_paper,_Tunnicliff%27s_Tavern.jpg",
-  "matched": "Stacked rolls of toilet paper, Tunnicliff's Tavern.jpg",
-  "query": "paper rolls"
- },
- "Vietnamese tofu vermicelli bowl": {
-  "file": "vietnamese-tofu-vermicelli-bowl.jpg",
-  "credit": "Jjj84206, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Oyster_Vermicelli.jpg",
-  "matched": "Oyster Vermicelli.jpg",
-  "query": "vermicelli bowl"
- },
- "Jacket potato with chives and coconut yoghurt": {
-  "file": "jacket-potato-with-chives-and-coconut-yoghurt.jpg",
-  "credit": "me, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Jacket_potato_chips.jpg",
-  "matched": "Jacket potato chips.jpg",
-  "query": "Jacket potato"
- },
- "Spiced tofu corn tortilla tacos": {
-  "file": "spiced-tofu-corn-tortilla-tacos.jpg",
-  "credit": "Kurt Kaiser, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tacos_in_a_soft_tortilla_4.jpg",
-  "matched": "Tacos in a soft tortilla 4.jpg",
-  "query": "tortilla tacos"
- },
- "Greek-style tofu salad": {
-  "file": "greek-style-tofu-salad.jpg",
-  "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Me_Casa_Tofu_Salad_(3725200265).jpg",
-  "matched": "Me Casa Tofu Salad (3725200265).jpg",
-  "query": "tofu salad"
- },
- "Carrot and ginger soup": {
-  "file": "carrot-and-ginger-soup.jpg",
-  "credit": "Sharon from Sydney, Australia, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Carrot_ginger_soup_with_rice_noodles_with_Asian_slaw.jpg",
-  "matched": "Carrot ginger soup with rice noodles with Asian slaw.jpg",
-  "query": "Carrot and ginger soup"
- },
- "Tomato and basil soup with gluten-free toast": {
-  "file": "tomato-and-basil-soup-with-gluten-free-toast.jpg",
-  "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_Basil_Bisque_-_12863421225.jpg",
-  "matched": "Tomato Basil Bisque - 12863421225.jpg",
-  "query": "Tomato and basil soup"
- },
- "Quinoa herb salad with lemon": null,
+ "Hummus and roast veg plate": [
+  {
+   "file": "hummus-and-roast-veg-plate-3.jpg",
+   "credit": "moria, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/49503029034@N01/67815173",
+   "matched": "Veg Plate",
+   "query": "veg plate"
+  }
+ ],
+ "Thai peanut rice paper rolls": null,
+ "Vietnamese tofu vermicelli bowl": [
+  {
+   "file": "vietnamese-tofu-vermicelli-bowl-3.jpg",
+   "credit": "wonderyort, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/11112304@N00/4041423224",
+   "matched": "Vermicelli bowl",
+   "query": "vermicelli bowl"
+  },
+  {
+   "file": "vietnamese-tofu-vermicelli-bowl.jpg",
+   "credit": "Jjj84206, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Oyster_Vermicelli.jpg",
+   "matched": "Oyster Vermicelli.jpg",
+   "query": "vermicelli bowl"
+  }
+ ],
+ "Jacket potato with chives and coconut yoghurt": null,
+ "Spiced tofu corn tortilla tacos": [
+  {
+   "file": "spiced-tofu-corn-tortilla-tacos.jpg",
+   "credit": "Kurt Kaiser, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tacos_in_a_soft_tortilla_4.jpg",
+   "matched": "Tacos in a soft tortilla 4.jpg",
+   "query": "tortilla tacos"
+  },
+  {
+   "file": "spiced-tofu-corn-tortilla-tacos-2.jpg",
+   "credit": "Kurt Kaiser, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tacos_in_a_soft_tortilla_8.jpg",
+   "matched": "Tacos in a soft tortilla 8.jpg",
+   "query": "tortilla tacos"
+  }
+ ],
+ "Greek-style tofu salad": [
+  {
+   "file": "greek-style-tofu-salad-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/133263236",
+   "matched": "tofu salad",
+   "query": "tofu salad"
+  },
+  {
+   "file": "greek-style-tofu-salad.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Me_Casa_Tofu_Salad_(3725200265).jpg",
+   "matched": "Me Casa Tofu Salad (3725200265).jpg",
+   "query": "tofu salad"
+  }
+ ],
+ "Carrot and ginger soup": [
+  {
+   "file": "carrot-and-ginger-soup-3.jpg",
+   "credit": "Joelk75, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/75001512@N00/4448161930",
+   "matched": "carrot and ginger soup",
+   "query": "Carrot and ginger soup"
+  },
+  {
+   "file": "carrot-and-ginger-soup.jpg",
+   "credit": "Sharon from Sydney, Australia, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrot_ginger_soup_with_rice_noodles_with_Asian_slaw.jpg",
+   "matched": "Carrot ginger soup with rice noodles with Asian slaw.jpg",
+   "query": "Carrot and ginger soup"
+  }
+ ],
+ "Tomato and basil soup with gluten-free toast": null,
+ "Quinoa herb salad with lemon": [
+  {
+   "file": "quinoa-herb-salad-with-lemon.jpg",
+   "credit": "[cipher], CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/36521954194@N01/2835597000",
+   "matched": "pot herb salad",
+   "query": "herb salad"
+  }
+ ],
  "Sesame tamari rice bowl with green beans": null,
- "Potato and kale soup": null,
- "Peanut noodle salad, low FODMAP": {
-  "file": "peanut-noodle-salad-low-fodmap.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Grapefruit_Soba_Noodle_Salad_with_Spicy_Peanut_Sauce_(3252903979).jpg",
-  "matched": "Grapefruit Soba Noodle Salad with Spicy Peanut Sauce (3252903979).jpg",
-  "query": "Peanut noodle salad"
- },
- "Smoked paprika chickpea lettuce cups": {
-  "file": "smoked-paprika-chickpea-lettuce-cups.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lettuce_cups_w_scallion_pancakes_(4354349207).jpg",
-  "matched": "Lettuce cups w scallion pancakes (4354349207).jpg",
-  "query": "lettuce cups"
- },
- "Stuffed sweet potato with tahini and spinach": {
-  "file": "stuffed-sweet-potato-with-tahini-and-spinach.jpg",
-  "credit": "T.Tseng, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sweet_potato_-_32916790297.jpg",
-  "matched": "Sweet potato - 32916790297.jpg",
-  "query": "sweet potato"
- },
- "Tofu scramble on gluten-free toast, low FODMAP": {
-  "file": "tofu-scramble-on-gluten-free-toast-low-fodmap.jpg",
-  "credit": "Tony Webster from Minneapolis, Minnesota, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tacopocalypse_Vegan_Tofu_Scramble,_Des_Moines,_Iowa_(24301627930).jpg",
-  "matched": "Tacopocalypse Vegan Tofu Scramble, Des Moines, Iowa (24301627930).jpg",
-  "query": "Tofu scramble"
- },
+ "Potato and kale soup": [
+  {
+   "file": "potato-and-kale-soup.jpg",
+   "credit": "roland, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034347371@N01/4430597807",
+   "matched": "Portuguese Potato Kale Soup aka 'Caldo Verde' -- 0313201019797",
+   "query": "Potato and kale soup"
+  }
+ ],
+ "Peanut noodle salad, low FODMAP": [
+  {
+   "file": "peanut-noodle-salad-low-fodmap.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Grapefruit_Soba_Noodle_Salad_with_Spicy_Peanut_Sauce_(3252903979).jpg",
+   "matched": "Grapefruit Soba Noodle Salad with Spicy Peanut Sauce (3252903979).jpg",
+   "query": "Peanut noodle salad"
+  },
+  {
+   "file": "peanut-noodle-salad-low-fodmap-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/87384479",
+   "matched": "buckwheat noodle salad",
+   "query": "noodle salad"
+  }
+ ],
+ "Smoked paprika chickpea lettuce cups": [
+  {
+   "file": "smoked-paprika-chickpea-lettuce-cups.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Lettuce_cups_w_scallion_pancakes_(4354349207).jpg",
+   "matched": "Lettuce cups w scallion pancakes (4354349207).jpg",
+   "query": "lettuce cups"
+  }
+ ],
+ "Stuffed sweet potato with tahini and spinach": [
+  {
+   "file": "stuffed-sweet-potato-with-tahini-and-spinach-3.jpg",
+   "credit": "jules:stonesoup, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/58367355@N00/22695911596",
+   "matched": "Stuffed Sweet Potato with Tahini Sauce-2",
+   "query": "Stuffed sweet potato"
+  }
+ ],
+ "Tofu scramble on gluten-free toast, low FODMAP": [
+  {
+   "file": "tofu-scramble-on-gluten-free-toast-low-fodmap.jpg",
+   "credit": "Tony Webster from Minneapolis, Minnesota, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tacopocalypse_Vegan_Tofu_Scramble,_Des_Moines,_Iowa_(24301627930).jpg",
+   "matched": "Tacopocalypse Vegan Tofu Scramble, Des Moines, Iowa (24301627930).jpg",
+   "query": "Tofu scramble"
+  }
+ ],
  "Japanese-style tofu rice bowl": null,
- "Spiced lentil and tomato soup": {
-  "file": "spiced-lentil-and-tomato-soup.jpg",
-  "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg",
-  "matched": "Tomato soup, Turkish style.jpg",
-  "query": "tomato soup"
- },
- "Cucumber and sesame noodle salad": {
-  "file": "cucumber-and-sesame-noodle-salad.jpg",
-  "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Asian_noodle_salad_(8422550140).jpg",
-  "matched": "Asian noodle salad (8422550140).jpg",
-  "query": "noodle salad"
- },
- "Walnut and spinach gluten-free pasta salad": {
-  "file": "walnut-and-spinach-gluten-free-pasta-salad.jpg",
-  "credit": "Javcon117* from USA, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pasta_salad_(2).jpg",
-  "matched": "Pasta salad (2).jpg",
-  "query": "pasta salad"
- },
- "Roasted red pepper and tomato soup": {
-  "file": "roasted-red-pepper-and-tomato-soup.jpg",
-  "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Roasted_Red_Pepper_and_Tomato_Soup.jpg",
-  "matched": "Roasted Red Pepper and Tomato Soup.jpg",
-  "query": "Roasted red pepper and tomato soup"
- },
- "Vietnamese tofu lettuce wraps": {
-  "file": "vietnamese-tofu-lettuce-wraps.jpg",
-  "credit": "City Foodsters, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Kentuckyaki_Pig%E2%80%99s_Ear_Lettuce_Wraps,_Cabbage_and_Red_Onion_%E2%80%9CSlaw,%E2%80%9D_-_Toasted_Peanuts,_Cucumber-Lime_Dressing_(15383076453).jpg",
-  "matched": "Kentuckyaki Pig’s Ear Lettuce Wraps, Cabbage and Red Onion “Slaw,” - Toasted Peanuts, Cucumber-Lime Dressing (15383076453).jpg",
-  "query": "lettuce wraps"
- },
- "Mexican rice and pepper bowl": {
-  "file": "mexican-rice-and-pepper-bowl.jpg",
-  "credit": "krzysiu.net (Krzysztof Blachnicki), CC BY 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Homemade_lemon_pepper.jpg",
-  "matched": "Homemade lemon pepper.jpg",
-  "query": "pepper bowl"
- },
- "Potato salad with chives and mustard": {
-  "file": "potato-salad-with-chives-and-mustard.jpg",
-  "credit": "Ocdp, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato_salad_001.jpg",
-  "matched": "Potato salad 001.jpg",
-  "query": "Potato salad"
- },
- "Basil pumpkin seed pesto rice salad": {
-  "file": "basil-pumpkin-seed-pesto-rice-salad.jpg",
-  "credit": "Tayzar44, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Burmese_rice_salad.jpg",
-  "matched": "Burmese rice salad.jpg",
-  "query": "rice salad"
- },
- "Coconut ginger rice soup": {
-  "file": "coconut-ginger-rice-soup.jpg",
-  "credit": "Reji Jacob, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baamboo_Rice_Soup.jpg",
-  "matched": "Baamboo Rice Soup.jpg",
-  "query": "rice soup"
- },
- "Crispy tempeh salad": null,
- "Pineapple tofu fried rice": {
-  "file": "pineapple-tofu-fried-rice.jpg",
-  "credit": "Stephanie cheks, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Fried_rice_ingredients.jpg",
-  "matched": "Fried rice ingredients.jpg",
-  "query": "fried rice"
- },
+ "Spiced lentil and tomato soup": null,
+ "Cucumber and sesame noodle salad": null,
+ "Walnut and spinach gluten-free pasta salad": null,
+ "Roasted red pepper and tomato soup": [
+  {
+   "file": "roasted-red-pepper-and-tomato-soup-2.jpg",
+   "credit": "Andy / Andrew Fogg from near Cambridge, UK, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Roast_red_pepper_and_tomato_soup_(9329225756).jpg",
+   "matched": "Roast red pepper and tomato soup (9329225756).jpg",
+   "query": "Roasted red pepper and tomato soup"
+  },
+  {
+   "file": "roasted-red-pepper-and-tomato-soup.jpg",
+   "credit": "Thriving Vegetarian, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Roasted_Red_Pepper_and_Tomato_Soup.jpg",
+   "matched": "Roasted Red Pepper and Tomato Soup.jpg",
+   "query": "Roasted red pepper and tomato soup"
+  }
+ ],
+ "Vietnamese tofu lettuce wraps": [
+  {
+   "file": "vietnamese-tofu-lettuce-wraps.jpg",
+   "credit": "City Foodsters, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Kentuckyaki_Pig%E2%80%99s_Ear_Lettuce_Wraps,_Cabbage_and_Red_Onion_%E2%80%9CSlaw,%E2%80%9D_-_Toasted_Peanuts,_Cucumber-Lime_Dressing_(15383076453).jpg",
+   "matched": "Kentuckyaki Pig’s Ear Lettuce Wraps, Cabbage and Red Onion “Slaw,” - Toasted Peanuts, Cucumber-Lime Dressing (15383076453).jpg",
+   "query": "lettuce wraps"
+  },
+  {
+   "file": "vietnamese-tofu-lettuce-wraps-3.jpg",
+   "credit": "Geoff Peters 604, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/54359128@N00/3010140566",
+   "matched": "lettuce wrap",
+   "query": "lettuce wraps"
+  }
+ ],
+ "Mexican rice and pepper bowl": [
+  {
+   "file": "mexican-rice-and-pepper-bowl-2.jpg",
+   "credit": "George M. Groutas, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/22083482@N03/14708894853",
+   "matched": "Pepper Storm",
+   "query": "pepper bowl"
+  }
+ ],
+ "Potato salad with chives and mustard": [
+  {
+   "file": "potato-salad-with-chives-and-mustard-2.jpg",
+   "credit": "jules, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Potato_salad-2.jpg",
+   "matched": "Potato salad-2.jpg",
+   "query": "Potato salad"
+  },
+  {
+   "file": "potato-salad-with-chives-and-mustard.jpg",
+   "credit": "Ocdp, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Potato_salad_001.jpg",
+   "matched": "Potato salad 001.jpg",
+   "query": "Potato salad"
+  }
+ ],
+ "Basil pumpkin seed pesto rice salad": [
+  {
+   "file": "basil-pumpkin-seed-pesto-rice-salad-3.jpg",
+   "credit": "The Marmot, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/38142119@N00/15266665731",
+   "matched": "Chilled Rice Salad - 3",
+   "query": "rice salad"
+  },
+  {
+   "file": "basil-pumpkin-seed-pesto-rice-salad-2.jpg",
+   "credit": "Karen and Brad Emerson, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Rice_salad_(3513765313).jpg",
+   "matched": "Rice salad (3513765313).jpg",
+   "query": "rice salad"
+  }
+ ],
+ "Coconut ginger rice soup": [
+  {
+   "file": "coconut-ginger-rice-soup.jpg",
+   "credit": "Reji Jacob, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Baamboo_Rice_Soup.jpg",
+   "matched": "Baamboo Rice Soup.jpg",
+   "query": "rice soup"
+  }
+ ],
+ "Crispy tempeh salad": [
+  {
+   "file": "crispy-tempeh-salad.jpg",
+   "credit": "Stacy Spensley, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/21001756@N06/4070654377",
+   "matched": "vegetarian tempeh lettuce wraps",
+   "query": "tempeh salad"
+  }
+ ],
+ "Pineapple tofu fried rice": [
+  {
+   "file": "pineapple-tofu-fried-rice-2.jpg",
+   "credit": "Peachyeung316, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Fried_rice_in_home.jpg",
+   "matched": "Fried rice in home.jpg",
+   "query": "fried rice"
+  }
+ ],
  "Thai-style coconut tofu curry": null,
- "Spiced potato and spinach curry": {
-  "file": "spiced-potato-and-spinach-curry.jpg",
-  "credit": "David Pursehouse from Kawasaki, Japan, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato_%26_Spinach_Curry_(2111915965).jpg",
-  "matched": "Potato & Spinach Curry (2111915965).jpg",
-  "query": "spinach curry"
- },
- "Chickpea and spinach curry": {
-  "file": "chickpea-and-spinach-curry.jpg",
-  "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg",
-  "matched": "Spinach-Chickpea Curry (3117324894).jpg",
-  "query": "Chickpea and spinach curry"
- },
- "Tofu Pad Thai, low FODMAP": {
-  "file": "tofu-pad-thai-low-fodmap.jpg",
-  "credit": "Andy Li, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tom_Yum_(Hot_%26_Sour_Soup)_with_Tofu_-_Thai_Pad_Thai_2025-12-03.jpg",
-  "matched": "Tom Yum (Hot & Sour Soup) with Tofu - Thai Pad Thai 2025-12-03.jpg",
-  "query": "Tofu Pad Thai"
- },
- "Polenta with roasted tomatoes and olives": {
-  "file": "polenta-with-roasted-tomatoes-and-olives.jpg",
-  "credit": "Alessio Sbarbaro User_talk:Yoggysot, CC BY-SA 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_cinghiale_02.jpg",
-  "matched": "Polenta con cinghiale 02.jpg",
-  "query": "Polenta"
- },
- "Gluten-free pasta with tomato and basil": {
-  "file": "gluten-free-pasta-with-tomato-and-basil.jpg",
-  "credit": "Abi Porter, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_basil_pasta_(4925750112).jpg",
-  "matched": "Tomato and basil pasta (4925750112).jpg",
-  "query": "pasta with tomato and basil"
- },
- "Aubergine and tomato gluten-free pasta": {
-  "file": "aubergine-and-tomato-gluten-free-pasta.jpg",
-  "credit": "Geoffreyrabbit, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_truffle_sauce_fried_pasta_dishes.jpg",
-  "matched": "Tomato and truffle sauce fried pasta dishes.jpg",
-  "query": "tomato pasta"
- },
- "Pak choi and ginger tofu stir-fry": {
-  "file": "pak-choi-and-ginger-tofu-stir-fry.jpg",
-  "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
-  "matched": "Making Stir-Fry (3286445383).jpg",
-  "query": "stir fry"
- },
+ "Spiced potato and spinach curry": null,
+ "Chickpea and spinach curry": [
+  {
+   "file": "chickpea-and-spinach-curry.jpg",
+   "credit": "Kari Sullivan from Austin, TX, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg",
+   "matched": "Spinach-Chickpea Curry (3117324894).jpg",
+   "query": "Chickpea and spinach curry"
+  },
+  {
+   "file": "chickpea-and-spinach-curry-3.jpg",
+   "credit": "chordmonkey, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/34046467@N06/3497938959",
+   "matched": "Sweet potato, chickpea and spinach curry",
+   "query": "Chickpea and spinach curry"
+  }
+ ],
+ "Tofu Pad Thai, low FODMAP": [
+  {
+   "file": "tofu-pad-thai-low-fodmap-3.jpg",
+   "credit": "Stacy Spensley, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/21001756@N06/3118514171",
+   "matched": "tofu pad thai",
+   "query": "Tofu Pad Thai"
+  },
+  {
+   "file": "tofu-pad-thai-low-fodmap-2.jpg",
+   "credit": "avlxyz, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pad_Thai_tofu_and_veg_-_Mint_Thai_AUD9.jpg",
+   "matched": "Pad Thai tofu and veg - Mint Thai AUD9.jpg",
+   "query": "Tofu Pad Thai"
+  }
+ ],
+ "Polenta with roasted tomatoes and olives": null,
+ "Gluten-free pasta with tomato and basil": [
+  {
+   "file": "gluten-free-pasta-with-tomato-and-basil.jpg",
+   "credit": "Abi Porter, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_basil_pasta_(4925750112).jpg",
+   "matched": "Tomato and basil pasta (4925750112).jpg",
+   "query": "pasta with tomato and basil"
+  }
+ ],
+ "Aubergine and tomato gluten-free pasta": [
+  {
+   "file": "aubergine-and-tomato-gluten-free-pasta-3.jpg",
+   "credit": "ted_major, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/47429460@N00/4853433370",
+   "matched": "tomato pasta",
+   "query": "tomato pasta"
+  },
+  {
+   "file": "aubergine-and-tomato-gluten-free-pasta.jpg",
+   "credit": "Geoffreyrabbit, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tomato_and_truffle_sauce_fried_pasta_dishes.jpg",
+   "matched": "Tomato and truffle sauce fried pasta dishes.jpg",
+   "query": "tomato pasta"
+  }
+ ],
+ "Pak choi and ginger tofu stir-fry": null,
  "Teriyaki-style tofu with rice and broccoli": null,
- "West African peanut stew, low FODMAP": {
-  "file": "west-african-peanut-stew-low-fodmap.jpg",
-  "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
-  "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
-  "query": "peanut stew"
- },
- "Jollof-style rice": {
-  "file": "jollof-style-rice.jpg",
-  "credit": "Charles Haynes, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ghanaian_Jollof_Rice.jpg",
-  "matched": "Ghanaian Jollof Rice.jpg",
-  "query": "Jollof-style rice"
- },
- "Lentil and carrot cottage pie": {
-  "file": "lentil-and-carrot-cottage-pie.jpg",
-  "credit": "Finbar.concaig, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Australian_cottage_pie.jpg",
-  "matched": "Australian cottage pie.jpg",
-  "query": "cottage pie"
- },
+ "West African peanut stew, low FODMAP": [
+  {
+   "file": "west-african-peanut-stew-low-fodmap-3.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=160854499",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 04",
+   "query": "peanut stew"
+  },
+  {
+   "file": "west-african-peanut-stew-low-fodmap.jpg",
+   "credit": "Ssemmanda will, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Baganda_peanut_stew_(Ekinyeebwa)_03.jpg",
+   "matched": "Baganda peanut stew (Ekinyeebwa) 03.jpg",
+   "query": "peanut stew"
+  }
+ ],
+ "Jollof-style rice": [
+  {
+   "file": "jollof-style-rice.jpg",
+   "credit": "Charles Haynes, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ghanaian_Jollof_Rice.jpg",
+   "matched": "Ghanaian Jollof Rice.jpg",
+   "query": "Jollof-style rice"
+  }
+ ],
+ "Lentil and carrot cottage pie": [
+  {
+   "file": "lentil-and-carrot-cottage-pie-3.jpg",
+   "credit": "randomduck, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/96463101@N00/2343873328",
+   "matched": "Cottage Pie (veggie shepherd's pie)",
+   "query": "cottage pie"
+  },
+  {
+   "file": "lentil-and-carrot-cottage-pie-2.jpg",
+   "credit": "CNEcija12345, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cottage_pie_pot.jpg",
+   "matched": "Cottage pie pot.jpg",
+   "query": "cottage pie"
+  }
+ ],
  "Rosemary potato and carrot traybake": null,
- "Sweet potato coconut stew": {
-  "file": "sweet-potato-coconut-stew.jpg",
-  "credit": "Emna Mizouni, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Coconut_soup.jpg",
-  "matched": "Coconut soup.jpg",
-  "query": "coconut stew"
- },
- "Tempeh and green bean stir-fry": {
-  "file": "tempeh-and-green-bean-stir-fry.jpg",
-  "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
-  "matched": "Making Stir-Fry (3286445383).jpg",
-  "query": "stir fry"
- },
+ "Sweet potato coconut stew": [
+  {
+   "file": "sweet-potato-coconut-stew.jpg",
+   "credit": "Emna Mizouni, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Coconut_soup.jpg",
+   "matched": "Coconut soup.jpg",
+   "query": "coconut stew"
+  }
+ ],
+ "Tempeh and green bean stir-fry": null,
  "Pepper fajita tacos with tofu": null,
  "Tomato polenta bake": null,
- "Indian-style tofu tikka": {
-  "file": "indian-style-tofu-tikka.jpg",
-  "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_(4940053063).jpg",
-  "matched": "Tofu Tikka Masala with Brown Rice and Chilies (4940053063).jpg",
-  "query": "tofu tikka"
- },
- "Saag-style potato and spinach": {
-  "file": "saag-style-potato-and-spinach.jpg",
-  "credit": "Alabama Extension, CC0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Cranberry_Spinach_Sweet_Potato_(49164485281).jpg",
-  "matched": "Cranberry Spinach Sweet Potato (49164485281).jpg",
-  "query": "potato spinach"
- },
- "Ginger tofu with sushi rice": {
-  "file": "ginger-tofu-with-sushi-rice.jpg",
-  "credit": "Jen Arrr, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Ginger_Tofu_(6947935841).jpg",
-  "matched": "Ginger Tofu (6947935841).jpg",
-  "query": "Ginger tofu"
- },
- "Vegetable fried rice with tofu": {
-  "file": "vegetable-fried-rice-with-tofu.jpg",
-  "credit": "Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Fried_Rice_-_Kolkata_2011-03-02_1839.JPG",
-  "matched": "Vegetable Fried Rice - Kolkata 2011-03-02 1839.JPG",
-  "query": "Vegetable fried rice"
- },
- "Quinoa stuffed peppers": {
-  "file": "quinoa-stuffed-peppers.jpg",
-  "credit": "Mark Bonica, CC BY 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Quinoa_stuffed_peppers.jpg",
-  "matched": "Quinoa stuffed peppers.jpg",
-  "query": "Quinoa stuffed peppers"
- },
+ "Indian-style tofu tikka": [
+  {
+   "file": "indian-style-tofu-tikka-3.jpg",
+   "credit": "joyosity, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/33993074@N00/18539092721",
+   "matched": "Tofu tikka masala",
+   "query": "tofu tikka"
+  },
+  {
+   "file": "indian-style-tofu-tikka.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tofu_Tikka_Masala_with_Brown_Rice_and_Chilies_(4940053063).jpg",
+   "matched": "Tofu Tikka Masala with Brown Rice and Chilies (4940053063).jpg",
+   "query": "tofu tikka"
+  }
+ ],
+ "Saag-style potato and spinach": [
+  {
+   "file": "saag-style-potato-and-spinach.jpg",
+   "credit": "Alabama Extension, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Cranberry_Spinach_Sweet_Potato_(49164485281).jpg",
+   "matched": "Cranberry Spinach Sweet Potato (49164485281).jpg",
+   "query": "potato spinach"
+  }
+ ],
+ "Ginger tofu with sushi rice": [
+  {
+   "file": "ginger-tofu-with-sushi-rice.jpg",
+   "credit": "Jen Arrr, CC BY-SA 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ginger_Tofu_(6947935841).jpg",
+   "matched": "Ginger Tofu (6947935841).jpg",
+   "query": "Ginger tofu"
+  },
+  {
+   "file": "ginger-tofu-with-sushi-rice-3.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/15298183817",
+   "matched": "Ginger tofu",
+   "query": "Ginger tofu"
+  }
+ ],
+ "Vegetable fried rice with tofu": [
+  {
+   "file": "vegetable-fried-rice-with-tofu-3.jpg",
+   "credit": "CandyTX, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/85177432@N00/4654399883",
+   "matched": "Vegetable Fried Rice",
+   "query": "Vegetable fried rice"
+  }
+ ],
+ "Quinoa stuffed peppers": [
+  {
+   "file": "quinoa-stuffed-peppers.jpg",
+   "credit": "Mark Bonica, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Quinoa_stuffed_peppers.jpg",
+   "matched": "Quinoa stuffed peppers.jpg",
+   "query": "Quinoa stuffed peppers"
+  }
+ ],
  "Potato and kale patties": null,
  "Lemon herb quinoa traybake": null,
  "Sticky maple tamari tempeh with rice": null,
- "Gluten-free pesto pasta with green beans": {
-  "file": "gluten-free-pesto-pasta-with-green-beans.jpg",
-  "credit": "Ralff Nestor Nacor, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Pasta_Pesto,_Dec_2025.jpg",
-  "matched": "Pasta Pesto, Dec 2025.jpg",
-  "query": "pesto pasta"
- },
- "Spiced lentil and spinach dal": {
-  "file": "spiced-lentil-and-spinach-dal.jpg",
-  "credit": "Likhita Suresh, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Humble_wholesome_Spinach_Dal_with_rice.JPG",
-  "matched": "Humble wholesome Spinach Dal with rice.JPG",
-  "query": "spinach dal"
- },
+ "Gluten-free pesto pasta with green beans": [
+  {
+   "file": "gluten-free-pesto-pasta-with-green-beans-3.jpg",
+   "credit": "tomatoes and friends, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/49845772@N03/7891158180",
+   "matched": "Avocado Pesto Pasta",
+   "query": "pesto pasta"
+  }
+ ],
+ "Spiced lentil and spinach dal": [
+  {
+   "file": "spiced-lentil-and-spinach-dal-2.jpg",
+   "credit": "Yummy O Yummy, CC BY 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dal_Palak_Spinach_and_lentil_curry_(15914333462).jpg",
+   "matched": "Dal Palak Spinach and lentil curry (15914333462).jpg",
+   "query": "spinach dal"
+  },
+  {
+   "file": "spiced-lentil-and-spinach-dal-3.jpg",
+   "credit": "Shockingly Tasty, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/49506223@N00/6688564555",
+   "matched": "spinach dal",
+   "query": "spinach dal"
+  }
+ ],
  "Moroccan-style carrot and chickpea tagine": null,
  "Vegetable hotpot with potato top": null,
- "Smoky lentil chilli with rice": {
-  "file": "smoky-lentil-chilli-with-rice.jpg",
-  "credit": "avlxyz, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Lentil_Burger_with_pesto_and_hot_chilli_sauce_-_Lentil_As_Anything.jpg",
-  "matched": "Lentil Burger with pesto and hot chilli sauce - Lentil As Anything.jpg",
-  "query": "lentil chilli"
- },
- "Vietnamese tofu noodle soup": null,
- "Thai basil tofu stir-fry": {
-  "file": "thai-basil-tofu-stir-fry.jpg",
-  "credit": "Mack Male from Edmonton, AB, Canada, CC BY-SA 2.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Making_Stir-Fry_(3286445383).jpg",
-  "matched": "Making Stir-Fry (3286445383).jpg",
-  "query": "stir fry"
- },
- "Satay tofu with rice": null,
- "Roasted tomato soup with rice": {
-  "file": "roasted-tomato-soup-with-rice.jpg",
-  "credit": "E4024, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Turkish_style.jpg",
-  "matched": "Tomato soup, Turkish style.jpg",
-  "query": "tomato soup"
- },
- "Peanut butter rice noodles": {
-  "file": "peanut-butter-rice-noodles.jpg",
-  "credit": "N509FZ, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Thin_rice_noodles_cooked_in_small_pot_in_Kunming_(20210322091628).jpg",
-  "matched": "Thin rice noodles cooked in small pot in Kunming (20210322091628).jpg",
-  "query": "rice noodles"
- },
- "Ginger rice congee with tofu": {
-  "file": "ginger-rice-congee-with-tofu.jpg",
-  "credit": "PJeganathan, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Rice_Congee_20210718_133317.jpg",
-  "matched": "Rice Congee 20210718 133317.jpg",
-  "query": "rice congee"
- },
- "Crispy potato pancakes": {
-  "file": "crispy-potato-pancakes.jpg",
-  "credit": "Missvain, CC BY 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Potato_pancakes_-_December_2023_-_Sarah_Stierch_02.jpg",
-  "matched": "Potato pancakes - December 2023 - Sarah Stierch 02.jpg",
-  "query": "potato pancakes"
- },
- "Greek lemon potatoes with tomato salad": {
-  "file": "greek-lemon-potatoes-with-tomato-salad.jpg",
-  "credit": "FBenjr123, CC BY-SA 4.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Sirloin_tips_with_potatoes_and_carrots_in_lemon_grass_01.jpg",
-  "matched": "Sirloin tips with potatoes and carrots in lemon grass 01.jpg",
-  "query": "lemon potatoes"
- },
- "Quinoa vegetable pilaf": {
-  "file": "quinoa-vegetable-pilaf.jpg",
-  "credit": "Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
-  "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Pilaf_-_The_Indismart_Hotel_-_Salt_Lake_City_-_Kolkata_2023-08-13_3311.jpg",
-  "matched": "Vegetable Pilaf - The Indismart Hotel - Salt Lake City - Kolkata 2023-08-13 3311.jpg",
-  "query": "vegetable pilaf"
- },
- "Savoury walnut rice bowl": null
+ "Smoky lentil chilli with rice": null,
+ "Vietnamese tofu noodle soup": [
+  {
+   "file": "vietnamese-tofu-noodle-soup-2.jpg",
+   "credit": "-JvL-, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/32051524@N08/10277424663",
+   "matched": "Noodle soup",
+   "query": "noodle soup"
+  }
+ ],
+ "Thai basil tofu stir-fry": null,
+ "Satay tofu with rice": [
+  {
+   "file": "satay-tofu-with-rice.jpg",
+   "credit": "stu_spivack, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35034346243@N01/75406194",
+   "matched": "tofu satay",
+   "query": "Satay tofu"
+  }
+ ],
+ "Roasted tomato soup with rice": [
+  {
+   "file": "roasted-tomato-soup-with-rice-3.jpg",
+   "credit": "missy & the universe, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/33598632@N00/3038743060",
+   "matched": "Roasted tomato soup",
+   "query": "Roasted tomato soup"
+  }
+ ],
+ "Peanut butter rice noodles": [
+  {
+   "file": "peanut-butter-rice-noodles.jpg",
+   "credit": "N509FZ, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Thin_rice_noodles_cooked_in_small_pot_in_Kunming_(20210322091628).jpg",
+   "matched": "Thin rice noodles cooked in small pot in Kunming (20210322091628).jpg",
+   "query": "rice noodles"
+  }
+ ],
+ "Ginger rice congee with tofu": null,
+ "Crispy potato pancakes": [
+  {
+   "file": "crispy-potato-pancakes-3.jpg",
+   "credit": "Photo made by Daniel Spils and uploaded to flickr.com, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=853277",
+   "matched": "Potato pancakes",
+   "query": "potato pancakes"
+  },
+  {
+   "file": "crispy-potato-pancakes-2.jpg",
+   "credit": "Missvain, CC BY 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Potato_pancakes_-_December_2023_-_Sarah_Stierch_03.jpg",
+   "matched": "Potato pancakes - December 2023 - Sarah Stierch 03.jpg",
+   "query": "potato pancakes"
+  }
+ ],
+ "Greek lemon potatoes with tomato salad": null,
+ "Quinoa vegetable pilaf": [
+  {
+   "file": "quinoa-vegetable-pilaf-2.jpg",
+   "credit": "Monali.mishra, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Pilaf.jpg",
+   "matched": "Vegetable Pilaf.jpg",
+   "query": "vegetable pilaf"
+  },
+  {
+   "file": "quinoa-vegetable-pilaf.jpg",
+   "credit": "Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Pilaf_-_The_Indismart_Hotel_-_Salt_Lake_City_-_Kolkata_2023-08-13_3311.jpg",
+   "matched": "Vegetable Pilaf - The Indismart Hotel - Salt Lake City - Kolkata 2023-08-13 3311.jpg",
+   "query": "vegetable pilaf"
+  }
+ ],
+ "Savoury walnut rice bowl": null,
+ "Spicy fried aubergines (renghan lothiu)": null,
+ "Cabbage pancakes (kobi pura)": null,
+ "Mixed vegetable soup (sabzhi rassa)": null,
+ "Creamy marrow & potato soup (dhudi bataka rassa)": null,
+ "Spiced potato & pea toastie (mumbai sandwich)": null,
+ "Spiced savoury tapioca (sabudana kichdi)": [
+  {
+   "file": "spiced-savoury-tapioca-sabudana-kichdi.jpg",
+   "credit": "Yakshitha, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Sabudana_Kichdi-Mangalore-Karnataka-DSC001.jpg",
+   "matched": "Sabudana Kichdi-Mangalore-Karnataka-DSC001.jpg",
+   "query": "sabudana kichdi"
+  }
+ ],
+ "Savoury Indian porridge (sakabhaji upma)": null,
+ "Vine tomato satay (tameta reveya)": null,
+ "Potato & tomato curry (bataka tameta)": null,
+ "Potato & onion curry (khanda bataka)": null,
+ "Tomato, carom and French bean curry (fansi)": null,
+ "Bottle gourd and coriander dumplings (dudhi na muthiya)": null,
+ "Fenugreek- and garlic-infused spinach curry (lasan bhaji)": null,
+ "Shredded paneer curry (paneer & mattar bhurgi)": null,
+ "Cabbage & pea curry (sukhu kobi wattana)": null,
+ "Pepper & sweetcorn curry (shimla makai)": null,
+ "Classic punjabi-style kidney bean curry (rajma)": [
+  {
+   "file": "classic-punjabi-style-kidney-bean-curry-rajma-3.jpg",
+   "credit": "yummyoyummy, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/127963413@N05/15728955029",
+   "matched": "Rajma Curry – Kerala Style",
+   "query": "curry rajma"
+  },
+  {
+   "file": "classic-punjabi-style-kidney-bean-curry-rajma.jpg",
+   "credit": "Miansari66, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Rajma..JPG",
+   "matched": "Rajma..JPG",
+   "query": "curry rajma"
+  }
+ ],
+ "Black-eyed bean curry (chora)": null,
+ "Soya mince & pea curry (soya & wattana keema)": null,
+ "Mashed vegetable curry rolls (pav bhaji)": [
+  {
+   "file": "mashed-vegetable-curry-rolls-pav-bhaji-2.jpg",
+   "credit": "PJeganathan, CC BY-SA 3.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Pav_Bhaji_from_Bangalore.jpg",
+   "matched": "Pav Bhaji from Bangalore.jpg",
+   "query": "pav bhaji"
+  },
+  {
+   "file": "mashed-vegetable-curry-rolls-pav-bhaji.jpg",
+   "credit": "Nehabca24, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Homemade_Pav_Bhaji.jpg",
+   "matched": "Homemade Pav Bhaji.jpg",
+   "query": "pav bhaji"
+  }
+ ],
+ "Griddled pepper & paneer (paneer tikka)": [
+  {
+   "file": "griddled-pepper-paneer-paneer-tikka-2.jpg",
+   "credit": "Srikoundinya66, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Paneer_tikka_1.jpg",
+   "matched": "Paneer tikka 1.jpg",
+   "query": "paneer tikka"
+  },
+  {
+   "file": "griddled-pepper-paneer-paneer-tikka.jpg",
+   "credit": "Rutvi Mistry, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Paneer_Tikka_in_India.jpg",
+   "matched": "Paneer Tikka in India.jpg",
+   "query": "paneer tikka"
+  }
+ ],
+ "Spicy lentil curry (dhal fry)": null,
+ "Green mung bean curry (mung dhal)": null,
+ "Mushy pea soup with potato patties (ragdha pethis)": null,
+ "Curried fresh fenugreek & potatoes (methi bhaji bataka)": null,
+ "Spiced sprouted mung beans (mung vadhu)": null,
+ "Stuffed bitter melon satay (karella na reveya)": null,
+ "Pointed gourd and potato curry (sukhu parvar bataka)": null,
+ "South Indian mixed vegetable pancakes (uttapam)": [
+  {
+   "file": "south-indian-mixed-vegetable-pancakes-uttapam.jpg",
+   "credit": "Martin Ehrensvärd, CC BY-SA 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/86446746@N00/16444895873",
+   "matched": "Breakfast in Kolkata airport: Delicious onion uttapam (pancake) with sambar (sauce) and coconut chutney",
+   "query": "pancakes uttapam"
+  }
+ ],
+ "Smoky mashed aubergine curry (renghan bharta)": null,
+ "Steamed dumplings (idli sambar)": [
+  {
+   "file": "steamed-dumplings-idli-sambar.jpg",
+   "credit": "Sutapa Pal, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Idli_Sambar-Noida-UP-SP004.jpg",
+   "matched": "Idli Sambar-Noida-UP-SP004.jpg",
+   "query": "idli sambar"
+  },
+  {
+   "file": "steamed-dumplings-idli-sambar-2.jpg",
+   "credit": "Priyam1307, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Idli_sambar_mix.jpg",
+   "matched": "Idli sambar mix.jpg",
+   "query": "idli sambar"
+  }
+ ],
+ "Mild creamy curry (vegetable korma)": null,
+ "Bay leaf infused new potato curry (dum aloo)": [
+  {
+   "file": "bay-leaf-infused-new-potato-curry-dum-aloo-2.jpg",
+   "credit": "Mrudit161187, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dum_Aloo_Kashmiri.jpg",
+   "matched": "Dum Aloo Kashmiri.jpg",
+   "query": "dum aloo"
+  },
+  {
+   "file": "bay-leaf-infused-new-potato-curry-dum-aloo.jpg",
+   "credit": "Zeel Patel, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dum_Aloo_-_Indian_Sabji.JPG",
+   "matched": "Dum Aloo - Indian Sabji.JPG",
+   "query": "dum aloo"
+  }
+ ],
+ "Courgette and spinach parcels (turai patra)": null,
+ "Lentil dough ball curry (bhagat muthia)": null,
+ "Rajasthani dough ball curry (rajasthani gatta)": null,
+ "Creamy paneer curry (sabzi & paneer makni)": null,
+ "Puffed rice, potato and chickpea chaat (sev momra bhel)": null,
+ "Indian chickpea salad (chana dhal chaat)": null,
+ "Indian fried bread (bread bhajia)": null,
+ "Mashed potato and chilli sandwich (dabeli)": null,
+ "Spicy bread and potato patties (pav vada)": [
+  {
+   "file": "spicy-bread-and-potato-patties-pav-vada-2.jpg",
+   "credit": "Sharvarism, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Crunchy_Crispy_Vada_pav.jpg",
+   "matched": "Crunchy Crispy Vada pav.jpg",
+   "query": "pav vada"
+  },
+  {
+   "file": "spicy-bread-and-potato-patties-pav-vada.jpg",
+   "credit": "आशीष भटनागर, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vada_pav_and_Misal_pav.jpg",
+   "matched": "Vada pav and Misal pav.jpg",
+   "query": "pav vada"
+  }
+ ],
+ "Tapioca, peanut and potato bhajis (sabudana vada)": [
+  {
+   "file": "tapioca-peanut-and-potato-bhajis-sabudana-vada-2.jpg",
+   "credit": "Aarti tripathi pandey, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Sabudana_vada_with_chutney.JPG",
+   "matched": "Sabudana vada with chutney.JPG",
+   "query": "sabudana vada"
+  }
+ ],
+ "Sweetcorn & onion bhajis (makai khanda vada)": null,
+ "Semolina-encrusted sweetcorn bhajis (makai cutlets)": null,
+ "Green pigeon pea and gram flour bhajis (tuvar dhokri vada)": null,
+ "Crispy cheese and potato balls (paneer spheres)": null,
+ "Leek, broccoli, spinach and asparagus croquettes (mausami tikki)": null,
+ "Cheesy spinach parcels (palak & paneer googra)": null,
+ "Spicy yoghurty tortillas (vagarela tortillas)": null,
+ "Spicy coconut peas (vagarela wattana)": null,
+ "Curried baked beans (vagarela beans)": null,
+ "Green chilli pizza toast (cheese & ajmo toast)": null,
+ "Spicy veggie burgers": [
+  {
+   "file": "spicy-veggie-burgers.jpg",
+   "credit": "Barry Pousman from New York, NY, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Veggie_burgers_(6369824503).jpg",
+   "matched": "Veggie burgers (6369824503).jpg",
+   "query": "veggie burgers"
+  },
+  {
+   "file": "spicy-veggie-burgers-2.jpg",
+   "credit": "Mike Burns, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Veggie_burgers_flickr_user_mikeburns_creative_commons.jpg",
+   "matched": "Veggie burgers flickr user mikeburns creative commons.jpg",
+   "query": "veggie burgers"
+  }
+ ],
+ "Spicy pea and potato pasties": null,
+ "Spicy veggie pie": [
+  {
+   "file": "spicy-veggie-pie.jpg",
+   "credit": "Vegan Feast Catering, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chili_Beans,_Collard_Greens,_%26_Veggie_Pot_Pie_(4021606912).jpg",
+   "matched": "Chili Beans, Collard Greens, & Veggie Pot Pie (4021606912).jpg",
+   "query": "veggie pie"
+  }
+ ],
+ "Indo-italian macaroni cheese": [
+  {
+   "file": "indo-italian-macaroni-cheese.jpg",
+   "credit": "WalkingRadiance, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:PXL_20221215_231825450_macaroni_and_cheese_and_green_beans_and_mashed_potatoes.jpg",
+   "matched": "PXL 20221215 231825450 macaroni and cheese and green beans and mashed potatoes.jpg",
+   "query": "macaroni cheese"
+  },
+  {
+   "file": "indo-italian-macaroni-cheese-2.jpg",
+   "credit": "Sumeet Jain from San Francisco, USA, CC BY-SA 2.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_(2)_(cropped).jpg",
+   "matched": "Macaroni and cheese (2) (cropped).jpg",
+   "query": "macaroni cheese"
+  }
+ ],
+ "Indo-italian veggie lasagne": [
+  {
+   "file": "indo-italian-veggie-lasagne.jpg",
+   "credit": "jules, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=18808949",
+   "matched": "Veggie lasagne, September 2011",
+   "query": "veggie lasagne"
+  }
+ ],
+ "Indo-italian veggie cannelloni": null,
+ "Paneer ravioli": null,
+ "Spicy mushroom and pepper pizza": [
+  {
+   "file": "spicy-mushroom-and-pepper-pizza.jpg",
+   "credit": "Chris Light, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Red_Pepper_Pizza_1149.jpg",
+   "matched": "Red Pepper Pizza 1149.jpg",
+   "query": "pepper pizza"
+  },
+  {
+   "file": "spicy-mushroom-and-pepper-pizza-2.jpg",
+   "credit": "Sneha G Gupta, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chilly_and_pepper_loaded_Pizza.jpg",
+   "matched": "Chilly and pepper loaded Pizza.jpg",
+   "query": "pepper pizza"
+  }
+ ],
+ "Indo-chinese marinated cheese stir-fry (chilli paneer)": [
+  {
+   "file": "indo-chinese-marinated-cheese-stir-fry-chilli-paneer.jpg",
+   "credit": "Vikramdewangan22889, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Paneer_Chilli_with_Hakka_Noodels.JPG",
+   "matched": "Paneer Chilli with Hakka Noodels.JPG",
+   "query": "chilli paneer"
+  },
+  {
+   "file": "indo-chinese-marinated-cheese-stir-fry-chilli-paneer-2.jpg",
+   "credit": "Gpkp, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Paneer_Chilli,_Bengaluru_(2026)_01.jpg",
+   "matched": "Paneer Chilli, Bengaluru (2026) 01.jpg",
+   "query": "chilli paneer"
+  }
+ ],
+ "Indo-chinese street-style rice and noodles (chinese bhel)": [
+  {
+   "file": "indo-chinese-street-style-rice-and-noodles-chinese-bhel.jpg",
+   "credit": "Harshmander Rastogi, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinese_Bhel.jpg",
+   "matched": "Chinese Bhel.jpg",
+   "query": "chinese bhel"
+  }
+ ],
+ "Indo-chinese street food noodles (hakka noodles)": [
+  {
+   "file": "indo-chinese-street-food-noodles-hakka-noodles.jpg",
+   "credit": "SGUae, CC BY 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Tasty_hakka_noodles_image.jpg",
+   "matched": "Tasty hakka noodles image.jpg",
+   "query": "hakka noodles"
+  },
+  {
+   "file": "indo-chinese-street-food-noodles-hakka-noodles-2.jpg",
+   "credit": "Billjones94, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Hot_and_spicy_hakka_noodles_in_West_Bengal,_India,_photographed_on_December_5,_2023.jpg",
+   "matched": "Hot and spicy hakka noodles in West Bengal, India, photographed on December 5, 2023.jpg",
+   "query": "hakka noodles"
+  }
+ ],
+ "Indo-chinese fried rice (szechuan rice)": null,
+ "Manchurian cabbage dough balls with vegetable stir-fry": [
+  {
+   "file": "manchurian-cabbage-dough-balls-with-vegetable-stir-fry.jpg",
+   "credit": "Shixart1985, CC BY 2.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dough_balls_on_the_baking_paper.jpg",
+   "matched": "Dough balls on the baking paper.jpg",
+   "query": "dough balls"
+  },
+  {
+   "file": "manchurian-cabbage-dough-balls-with-vegetable-stir-fry-2.jpg",
+   "credit": "Andy Li, CC0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dough_Balls,_Lasagna,_Smoked_Meatballs,_Purezza,_Brighton.jpg",
+   "matched": "Dough Balls, Lasagna, Smoked Meatballs, Purezza, Brighton.jpg",
+   "query": "dough balls"
+  }
+ ],
+ "Hot and spicy stir-fry soup (manchow soup)": [
+  {
+   "file": "hot-and-spicy-stir-fry-soup-manchow-soup.jpg",
+   "credit": "Sumit Surai, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Veg_Manchow_Soup.jpg",
+   "matched": "Veg Manchow Soup.jpg",
+   "query": "manchow soup"
+  },
+  {
+   "file": "hot-and-spicy-stir-fry-soup-manchow-soup-2.jpg",
+   "credit": "Vis M, CC BY-SA 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Manchow_soup.jpg",
+   "matched": "Manchow soup.jpg",
+   "query": "manchow soup"
+  }
+ ],
+ "Indo-mexican veggie enchiladas": [
+  {
+   "file": "indo-mexican-veggie-enchiladas.jpg",
+   "credit": "ozmafan, CC BY 2.0, via Openverse",
+   "via": "openverse",
+   "source": "https://www.flickr.com/photos/35735307@N00/2544355852",
+   "matched": "cooking veggie enchiladas",
+   "query": "veggie enchiladas"
+  }
+ ],
+ "Indian-style ‘falafel’ in toasted pitta (chana dhal vada)": null,
+ "Classic gujarati mixed vegetable pot (undhiyu)": null,
+ "Vegetable patties in coriander, garlic and tomato sauce (vegetable kofta)": [
+  {
+   "file": "vegetable-patties-in-coriander-garlic-and-tomato-sauce-vegetable-kofta.jpg",
+   "credit": "RegionVisitor90, CC0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Patties_@_Northern_Tavern,_Sefton_Park_20240806-131327.jpg",
+   "matched": "Vegetable Patties @ Northern Tavern, Sefton Park 20240806-131327.jpg",
+   "query": "Vegetable patties"
+  }
+ ],
+ "Dhal bhati & churma": null,
+ "Vegetable rice with mint masala (hyderabadi biryani)": [
+  {
+   "file": "vegetable-rice-with-mint-masala-hyderabadi-biryani.jpg",
+   "credit": "Ceeseven, CC BY-SA 4.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Rice_in_Bowl.jpg",
+   "matched": "Vegetable Rice in Bowl.jpg",
+   "query": "Vegetable rice"
+  },
+  {
+   "file": "vegetable-rice-with-mint-masala-hyderabadi-biryani-2.jpg",
+   "credit": "Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons",
+   "via": "commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Malapascua,_Vegetable_fried_rice,_Philippines.jpg",
+   "matched": "Malapascua, Vegetable fried rice, Philippines.jpg",
+   "query": "Vegetable rice"
+  }
+ ],
+ "Fluffy tomato rice (tameta pilau)": null,
+ "Pigeon pea rice (tuvar pilau)": null,
+ "Pigeon peas and rice (tuvar dhal kichdi)": null,
+ "Traditional yellow lentil soup (dhal)": [
+  {
+   "file": "traditional-yellow-lentil-soup-dhal.jpg",
+   "credit": "Ji-Elle, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Dhal-Sri_Lanka_(2).jpg",
+   "matched": "Dhal-Sri Lanka (2).jpg",
+   "query": "soup dhal"
+  }
+ ],
+ "Aromatic vegetable and lentil soup (sambar)": [
+  {
+   "file": "aromatic-vegetable-and-lentil-soup-sambar.jpg",
+   "credit": "Gpics at English Wikipedia, CC BY-SA 3.0, via Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Idli_with_Sambar.jpg",
+   "matched": "Idli with Sambar.jpg",
+   "query": "soup sambar"
+  }
+ ]
 }

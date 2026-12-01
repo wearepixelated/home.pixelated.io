@@ -20,6 +20,7 @@ use homeadmin\models\MealPlan;
 use homeadmin\models\planning\Plan;
 use homeadmin\models\Ingredient;
 use homeadmin\models\Recipe;
+use homeadmin\models\RecipeImage;
 
 class RecipesController extends HomeController
 {
@@ -47,7 +48,7 @@ class RecipesController extends HomeController
         if ($who !== '') {
             $need = Diet::combine($need, $who === 'us' ? Diet::combine(...array_values($person_needs)) : $person_needs[(int) $who]);
         }
-        $all = Recipe::find($this->family(), $term, $need, $favourites);
+        $all = Recipe::dishes(Recipe::find($this->family(), $term, $need, $favourites));
 
         $suits = ['us' => ['who' => 'us', 'name' => 'us', 'keys' => DietNeeds::fromNeed(Diet::combine(...array_values($person_needs)))]];
         foreach ($people as $person) {
@@ -90,8 +91,15 @@ class RecipesController extends HomeController
             $factor = min(40.0, round($override * 4) / 4);
         }
 
+        $photos = RecipeImage::forRecipe($this->family(), (int) $recipe->id);
+        $asked = $this->int('photo');
+        $shown = array_values(array_filter($photos, fn($p) => (int) $p['id'] === $asked))[0] ?? $photos[0] ?? null;
+
         return $this->render('recipes/recipe', [
             'recipe' => $recipe,
+            'photos' => $photos,
+            'shown' => $shown,
+            'versions' => Recipe::versions($this->family(), (int) $recipe->id, $recipe->variant_of),
             'lines' => $lines,
             'steps' => Recipe::steps($recipe->method),
             'has_garlic' => Recipe::hasGarlic($lines),
@@ -151,21 +159,9 @@ class RecipesController extends HomeController
         }
 
         $recipe->family_id = $this->family();
-        $recipe->name = $this->text('name', 120);
-        $recipe->meal = isset(Recipe::MEALS[$this->text('meal', 6)]) ? $this->text('meal', 6) : 'dinner';
-        // one step per line: tidy blank lines and stray spaces, keep the order
-        $steps = Recipe::steps(str_replace("\r", '', (string) ($_POST['method'] ?? '')));
-        $recipe->method = $steps ? implode("\n", array_map(fn($s) => mb_substr($s, 0, 600), array_slice($steps, 0, 30))) : null;
-        $recipe->prep_minutes = $this->minutes('prep_minutes');
-        $recipe->cook_minutes = $this->minutes('cook_minutes');
-        $recipe->tip = $this->text('tip', 240) ?: null;
-        $recipe->source = $this->text('source', 200) ?: null;
-        $recipe->diet = isset(Recipe::DIETS[$this->text('diet', 20)]) ? $this->text('diet', 20) : 'vegan';
-        $recipe->animal = isset(Diet::ANIMAL[$this->text('animal', 12)]) ? $this->text('animal', 12) : 'vegan';
-        $recipe->favourite = (int) isset($_POST['favourite']);
-        $recipe->active = (int) isset($_POST['active']);
-
-        $rows = $this->ingredientRows();
+        $recipe->fromForm($_POST);
+        $recipe->chooseBase($this->family(), $this->int('variant_of'));
+        $rows = Recipe::rowsFromForm($_POST);
         if (!$recipe->validate()) {
             $this->setErrors($recipe->getErrors());
             return $this->form($recipe, $rows);
@@ -204,38 +200,16 @@ class RecipesController extends HomeController
         return $this->go('/recipes', 'Recipe removed');
     }
 
-    /**
-     * Whole minutes from a form field, or null when blank
-     */
-    private function minutes(string $key): ?int
-    {
-        $value = $this->text($key, 4);
-        return $value === '' ? null : max(0, min(1440, (int) $value));
-    }
-
     private function form(Recipe $recipe, array $lines): string
     {
         return $this->render('recipes/recipe.edit', [
             'recipe' => $recipe,
+            'bases' => Recipe::basesFor($this->family(), (int) $recipe->id),
+            'photos' => $recipe->id ? RecipeImage::forRecipe($this->family(), (int) $recipe->id) : [],
             'lines' => array_merge($lines, array_fill(0, self::SPARE_ROWS, ['name' => '', 'quantity' => '', 'unit' => ''])),
             'ingredient_names' => array_column(Ingredient::forFamily($this->family()), 'name'),
             'has_garlic' => Recipe::hasGarlic($lines),
         ]);
     }
 
-    /**
-     * The ingredient rows the form sent, as [ name, quantity, unit ]
-     */
-    private function ingredientRows(): array
-    {
-        $names = $this->list('ing_name');
-        $quantities = $this->list('ing_qty');
-        $units = $this->list('ing_unit');
-
-        $rows = [];
-        foreach ($names as $i => $name) {
-            $rows[] = ['name' => is_string($name) ? $name : '', 'quantity' => $quantities[$i] ?? '', 'unit' => $units[$i] ?? ''];
-        }
-        return $rows;
-    }
 }

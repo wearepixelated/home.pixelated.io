@@ -8,7 +8,7 @@
  * @Project: home.pixelated.io
 
  * The page you cook from: the photo, how long it takes, the ingredients, the numbered steps. Editing is /recipe/edit.
- * Needs: $recipe ( a Recipe ), $lines, $steps, $has_garlic, $people, $eating_ids, $factor ( adult portions ), $nobody, $override, $meal ( [ date, slot ] or null ).
+ * Needs: $recipe ( a Recipe ), $photos ( its photo rows ), $shown ( the one on show, or null ), $versions ( every way the dish is made, or none ), $lines, $steps, $has_garlic, $people, $eating_ids, $factor ( adult portions ), $nobody, $override, $meal ( [ date, slot ] or null ).
 
 ------------------------------------------------------------------------------*/
 
@@ -20,19 +20,24 @@ $name = Recipe::title($recipe->name);
 $this->title = $name;
 $csrf = Ui::csrf();
 $time = $recipe->timeLabel();
-$photo = Recipe::imageUrl($recipe->image);
-$dish = ['id' => $recipe->id, 'name' => $recipe->name, 'image' => $recipe->image];
+$dish = fn(?array $photo) => ['id' => $recipe->id, 'name' => $recipe->name, 'image' => $photo['file'] ?? null];
+// a link to a recipe page ( this one showing another photo, or another version of the dish ), keeping the meal and the portions that were asked for
+$at = fn(int $id, ?int $photo = null) => '/recipe?' . http_build_query(array_filter(['id' => $id, 'photo' => $photo, 'date' => $meal[0] ?? null, 'slot' => $meal[1] ?? null, 'portions' => $override ? $factor : null]));
 
 ?>
 <p class="crumb"><a class="link-grow" href="/recipes">Recipes</a></p>
 <div class="recipe">
-    <div>
-        <?= Ui::dish($dish); ?>
-        <?php if ($photo && $recipe->image_credit) { ?>
-            <p class="credit">Photo: <?= Ui::e($recipe->image_credit); ?><?php if ($recipe->image_source && str_starts_with($recipe->image_source, 'https://commons.wikimedia.org/')) { ?> ( <a class="link-grow" href="<?= Ui::e($recipe->image_source); ?>" target="_blank" rel="noopener">source</a> )<?php } ?></p>
-        <?php } else { ?>
-            <p class="credit">No photo yet.</p>
+    <div class="photo-frame">
+        <a class="photo-edit" href="/recipe/edit?id=<?= (int) $recipe->id; ?>#photos" aria-label="Edit the photos" title="Edit the photos"><?= Ui::icon('edit'); ?></a>
+        <?= Ui::dish($dish($shown)); ?>
+        <?php if (count($photos) > 1) { ?>
+            <nav class="gallery" aria-label="Photos of <?= Ui::e($name); ?>">
+                <?php foreach ($photos as $n => $photo) { $now = $shown && (int) $photo['id'] === (int) $shown['id']; ?>
+                    <a class="shot" href="<?= Ui::e($at((int) $recipe->id, (int) $photo['id'])); ?>" aria-label="Photo <?= $n + 1; ?>"<?= $now ? ' aria-current="true"' : ''; ?>><?= Ui::dish($dish($photo), '', true); ?></a>
+                <?php } ?>
+            </nav>
         <?php } ?>
+        <?= $shown ? Ui::credit($shown['credit'], $shown['source']) : '<p class="credit">No photo yet. <a class="link-grow" href="/recipe/edit?id=' . (int) $recipe->id . '#photos">Add one</a></p>'; ?>
     </div>
     <div>
         <div class="r-title">
@@ -42,8 +47,16 @@ $dish = ['id' => $recipe->id, 'name' => $recipe->name, 'image' => $recipe->image
                 <span class="pill"><?= Ui::e(Recipe::MEALS[$recipe->meal] ?? ''); ?></span>
                 <?php if ($time) { ?><span class="pill"><?= Ui::e($time); ?><?= $recipe->prep_minutes !== null ? ', ' . (int) $recipe->prep_minutes . ' prep' : ''; ?></span><?php } ?>
             </div>
+            <?php if ($versions) { ?>
+                <div class="chips" role="group" aria-label="Ways to make this dish">
+                    <span class="muted">Made as</span>
+                    <?php foreach ($versions as $version) { ?>
+                        <a class="chip" href="<?= Ui::e($at((int) $version['id'])); ?>" aria-pressed="<?= (int) $version['id'] === (int) $recipe->id ? 'true' : 'false'; ?>"><?= Ui::e(Recipe::versionLabel($version)); ?></a>
+                    <?php } ?>
+                </div>
+            <?php } ?>
             <div class="actions">
-                <a class="btn btn-primary" href="/recipe/plan?id=<?= (int) $recipe->id; ?>"><?= Ui::icon('planner'); ?>Add to the plan</a>
+                <a class="btn btn-primary" href="/recipe/plan"?id=<?= (int) $recipe->id; ?>"><?= Ui::icon('planner'); ?>Add to the plan</a>
                 <form method="post" action="/recipe/favourite" class="inline">
                     <?= $csrf; ?><input type="hidden" name="id" value="<?= (int) $recipe->id; ?>">
                     <button class="heart inline" type="submit" aria-pressed="<?= $recipe->favourite ? 'true' : 'false'; ?>" aria-label="<?= $recipe->favourite ? 'Remove from' : 'Add to'; ?> favourites"><?= Ui::icon('heart'); ?></button>

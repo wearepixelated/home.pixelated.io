@@ -117,6 +117,13 @@ svg.icon { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-w
 }
 textarea.field { padding: var(--s4) var(--s5); min-height: 160px; resize: vertical; }
 .field::placeholder { color: var(--muted); }
+// a file input: the browser's own grey button is replaced by one that matches .btn
+input[type="file"].field { display: flex; align-items: center; padding: var(--s2) var(--s3); cursor: pointer; font-size: var(--t-body); }
+input[type="file"].field::file-selector-button {
+  min-height: 44px; margin-right: var(--s3); padding: 0 var(--s5); border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--text); font: 600 var(--t-body)/1 var(--display); cursor: pointer;
+}
+input[type="file"].field::file-selector-button:hover { background: var(--raised); }
 label.lbl { display: block; font: 600 var(--t-body)/1.2 var(--display); margin-bottom: var(--s2); }
 .pill { display: inline-flex; align-items: center; min-height: 36px; padding: 0 var(--s4); border-radius: 999px; background: var(--raised); font-size: var(--t-small); font-weight: 600; }
 .on-photo .pill { background: rgba(20, 14, 10, .62); color: var(--on-photo); }

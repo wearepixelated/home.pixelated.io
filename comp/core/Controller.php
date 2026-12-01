@@ -64,16 +64,6 @@ class Controller
     }
 
     /**
-     * Is the signed in user an admin ( the only other role is a plain user )
-     *
-     * @return     bool  admin
-     */
-    public function isAdmin(): bool
-    {
-        return Application::$app->user?->role === 'admin';
-    }
-
-    /**
      * Sets the layout.
      *
      * @param      <type>  $layout  The layout
@@ -97,19 +87,6 @@ class Controller
     }
 
     /**
-     * Render the explicit view ( useful for Ajax )
-     *
-     * @param      <type>  $view    The view
-     * @param      array   $params  The parameters
-     *
-     * @return     string  ( description_of_the_return_value )
-     */
-    public function renderViewOnly($view, $params = []): string
-    {
-        return Application::$app->router->renderViewOnly($view, $params);
-    }
-
-    /**
      * Register Middleware
      *
      * @param      \homeadmin\core\middlewares\BaseMiddleware  $middleware  The middleware
@@ -127,16 +104,6 @@ class Controller
     public function getMiddlewares(): array
     {
         return $this->middlewares;
-    }
-
-    /**
-     * Gets the errors.
-     *
-     * @return     <type>  The errors.
-     */
-    public function getErrors()
-    {
-        return $this->errors;
     }
 
     /**

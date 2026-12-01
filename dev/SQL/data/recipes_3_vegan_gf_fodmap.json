@@ -881,7 +881,8 @@
   ],
   "prep": 20,
   "cook": 8,
-  "tip": "Rinse the rice noodles well so they do not clump, and dress them while still slightly warm."
+  "tip": "Rinse the rice noodles well so they do not clump, and dress them while still slightly warm.",
+  "version_of": "Peanut noodle salad"
  },
  {
   "name": "Smoked paprika chickpea lettuce cups",
@@ -1117,7 +1118,8 @@
   ],
   "prep": 10,
   "cook": 15,
-  "tip": "Press the tofu well first; wet tofu steams instead of scrambling."
+  "tip": "Press the tofu well first; wet tofu steams instead of scrambling.",
+  "version_of": "Tofu scramble on toast"
  },
  {
   "name": "Japanese-style tofu rice bowl",
@@ -2406,7 +2408,8 @@
   ],
   "prep": 20,
   "cook": 15,
-  "tip": "Have everything chopped and the sauce mixed before you start; the stir-fry moves quickly."
+  "tip": "Have everything chopped and the sauce mixed before you start; the stir-fry moves quickly.",
+  "version_of": "Pad Thai with tofu"
  },
  {
   "name": "Polenta with roasted tomatoes and olives",
@@ -2836,7 +2839,8 @@
   ],
   "prep": 20,
   "cook": 45,
-  "tip": "The stew thickens overnight; add a splash of water when reheating."
+  "tip": "The stew thickens overnight; add a splash of water when reheating.",
+  "version_of": "West African peanut stew"
  },
  {
   "name": "Jollof-style rice",

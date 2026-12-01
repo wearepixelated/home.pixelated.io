@@ -101,12 +101,7 @@ class AbsencesController extends HomeController
     public function delete(): string
     {
         $this->guard();
-        // only an absence of one of this family's people
-        $statement = Absence::prepare("DELETE absences FROM absences JOIN people ON people.id = absences.person_id
-                                       WHERE absences.id = :id AND people.family_id = :family_id");
-        $statement->bindValue(':id', $this->int('id'));
-        $statement->bindValue(':family_id', $this->family());
-        $statement->execute();
+        Absence::remove($this->family(), $this->int('id'));
         return $this->go('/absences', 'Removed');
     }
 }

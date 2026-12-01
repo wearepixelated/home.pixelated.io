@@ -212,7 +212,8 @@
   ],
   "prep": 10,
   "cook": 30,
-  "tip": "The soup thickens as it cools, so loosen it with a splash of water when reheating."
+  "tip": "The soup thickens as it cools, so loosen it with a splash of water when reheating.",
+  "version_of": "Red lentil soup"
  },
  {
   "name": "Black bean tacos",
@@ -332,7 +333,8 @@
   ],
   "prep": 5,
   "cook": 75,
-  "tip": "For a quicker potato, microwave it for 8 minutes first, then finish in the oven for 20 minutes to crisp the skin."
+  "tip": "For a quicker potato, microwave it for 8 minutes first, then finish in the oven for 20 minutes to crisp the skin.",
+  "version_of": "Jacket potato with baked beans"
  },
  {
   "name": "Hummus and roast veg wrap",
@@ -667,7 +669,8 @@
   ],
   "prep": 10,
   "cook": 5,
-  "tip": "Keep the avocado stone in the bowl of leftovers to slow browning, and press cling film onto its surface."
+  "tip": "Keep the avocado stone in the bowl of leftovers to slow browning, and press cling film onto its surface.",
+  "version_of": "Avocado and tomato toast"
  },
  {
   "name": "Sesame tofu rice bowl",
@@ -1210,7 +1213,8 @@
   ],
   "prep": 10,
   "cook": 20,
-  "tip": "Overcooking turns the peas a dull khaki, so keep the simmer short to hold the colour."
+  "tip": "Overcooking turns the peas a dull khaki, so keep the simmer short to hold the colour.",
+  "version_of": "Pea and mint soup"
  },
  {
   "name": "Carrot and coriander soup, gluten free",
@@ -1277,7 +1281,8 @@
   ],
   "prep": 15,
   "cook": 35,
-  "tip": "The soup freezes well for up to three months, so cook a big batch."
+  "tip": "The soup freezes well for up to three months, so cook a big batch.",
+  "version_of": "Carrot and coriander soup"
  },
  {
   "name": "Chickpea flour pancakes with spinach",
@@ -1531,7 +1536,8 @@
   ],
   "prep": 20,
   "cook": 40,
-  "tip": "Roasting the squash at 200C for 30 minutes first gives a deeper, sweeter flavour."
+  "tip": "Roasting the squash at 200C for 30 minutes first gives a deeper, sweeter flavour.",
+  "version_of": "Butternut squash soup"
  },
  {
   "name": "Mushroom and vegan cheese quesadilla",
@@ -1866,7 +1872,8 @@
   ],
   "prep": 15,
   "cook": 35,
-  "tip": "Garam masala goes in last because its aroma fades with long cooking."
+  "tip": "Garam masala goes in last because its aroma fades with long cooking.",
+  "version_of": "Chana masala"
  },
  {
   "name": "Red lentil dal",
@@ -2109,7 +2116,8 @@
   ],
   "prep": 20,
   "cook": 35,
-  "tip": "Keep the heat high and the pan uncrowded so the vegetables sear rather than steam."
+  "tip": "Keep the heat high and the pan uncrowded so the vegetables sear rather than steam.",
+  "version_of": "Tofu and vegetable stir-fry"
  },
  {
   "name": "Lentil bolognese with gluten-free spaghetti",
@@ -2271,7 +2279,8 @@
   ],
   "prep": 15,
   "cook": 40,
-  "tip": "The risotto should flow slowly across the plate; loosen with a splash of hot stock if it sets."
+  "tip": "The risotto should flow slowly across the plate; loosen with a splash of hot stock if it sets.",
+  "version_of": "Mushroom risotto"
  },
  {
   "name": "Polenta with roast vegetables",
@@ -2433,7 +2442,8 @@
   ],
   "prep": 20,
   "cook": 40,
-  "tip": "Loosening the peanut butter in a little hot liquid first prevents it clumping in the stew."
+  "tip": "Loosening the peanut butter in a little hot liquid first prevents it clumping in the stew.",
+  "version_of": "West African peanut stew"
  },
  {
   "name": "Jollof rice with fried plantain",
@@ -2905,7 +2915,8 @@
   ],
   "prep": 25,
   "cook": 45,
-  "tip": "Bake the patties at 200C for 25 minutes, turning once, if you prefer not to fry."
+  "tip": "Bake the patties at 200C for 25 minutes, turning once, if you prefer not to fry.",
+  "version_of": "Black bean burgers"
  },
  {
   "name": "Lentil shepherd's pie, gluten free",
@@ -2986,7 +2997,8 @@
   ],
   "prep": 20,
   "cook": 65,
-  "tip": "Brush the mash with a little oil before baking for a more golden crust."
+  "tip": "Brush the mash with a little oil before baking for a more golden crust.",
+  "version_of": "Lentil shepherd's pie"
  },
  {
   "name": "Vegan bean chilli with rice",
@@ -3377,7 +3389,8 @@
   ],
   "prep": 25,
   "cook": 20,
-  "tip": "Do not oversoak the noodles, as they finish cooking in the wok."
+  "tip": "Do not oversoak the noodles, as they finish cooking in the wok.",
+  "version_of": "Pad Thai with tofu"
  },
  {
   "name": "Teriyaki-style tofu with rice",
@@ -4445,7 +4458,8 @@
   ],
   "prep": 10,
   "cook": 15,
-  "tip": "A pinch of black pepper and a squeeze of lemon lift the flavour if it tastes flat."
+  "tip": "A pinch of black pepper and a squeeze of lemon lift the flavour if it tastes flat.",
+  "version_of": "Tofu scramble on toast"
  },
  {
   "name": "Bean and sweetcorn burrito wraps",
@@ -4565,7 +4579,8 @@
   ],
   "prep": 15,
   "cook": 35,
-  "tip": "Over-blending potato can make it gluey, so blend only until just smooth."
+  "tip": "Over-blending potato can make it gluey, so blend only until just smooth.",
+  "version_of": "Leek and potato soup"
  },
  {
   "name": "Roasted vegetable quinoa bowl",

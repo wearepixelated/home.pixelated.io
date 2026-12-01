@@ -120,12 +120,16 @@ CREATE TABLE IF NOT EXISTS recipes (
     cook_minutes SMALLINT UNSIGNED NULL,
     tip          VARCHAR(240) NULL,
     source       VARCHAR(200) NULL,
+    -- one dish made in more than one way ( plain, gluten free, low FODMAP ): each way is a full recipe of its own, and the others point at the plain one.
+    -- One level only ( the plain one has no variant_of ). Deleting the plain one leaves the others standing alone. Also: Recipe::versions(), Recipe::dishes(), Part 4 below.
+    variant_of   INT UNSIGNED NULL,
     method      TEXT NULL,
     active      TINYINT(1) NOT NULL DEFAULT 1,
     created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id),
     KEY recipes_family (family_id, active),
-    CONSTRAINT recipes_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
+    CONSTRAINT recipes_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
+    CONSTRAINT recipes_variant_fk FOREIGN KEY (variant_of) REFERENCES recipes (id) ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
 -- An ingredient is named once per family. aisle groups the shopping list. staple = always in the cupboard,
@@ -164,6 +168,25 @@ CREATE TABLE IF NOT EXISTS recipe_ingredients (
     KEY recipe_ingredients_ingredient (ingredient_id),
     CONSTRAINT ri_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE CASCADE,
     CONSTRAINT ri_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id)
+) ENGINE=InnoDB;
+
+-- A recipe's photos. position 1 is the main one. The main photo is ALSO copied onto recipes.image / image_credit / image_source,
+-- so lists, the planner and Today need no join: RecipeImage::syncCover() keeps that copy in step on every change.
+-- file is a name in public/assets/media/recipes/ ( fetched, committed ) or an "up-..." name in public/assets/media/images/recipes/ ( uploaded, git ignored ): see RecipePhoto::url().
+-- Also: Part 4 backfill below, dev/bin/build_recipe_seed.py ( writes the fetched ones ).
+CREATE TABLE IF NOT EXISTS recipe_images (
+    id          INT UNSIGNED NOT NULL AUTO_INCREMENT,
+    family_id   INT UNSIGNED NOT NULL,
+    recipe_id   INT UNSIGNED NOT NULL,
+    file        VARCHAR(120) NOT NULL,
+    credit      VARCHAR(300) NOT NULL DEFAULT '',
+    source      VARCHAR(300) NULL,
+    position    SMALLINT UNSIGNED NOT NULL DEFAULT 1,
+    created     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (id),
+    KEY recipe_images_recipe (recipe_id, position),
+    CONSTRAINT ri_img_recipe_fk FOREIGN KEY (recipe_id) REFERENCES recipes (id) ON DELETE CASCADE,
+    CONSTRAINT ri_img_family_fk FOREIGN KEY (family_id) REFERENCES families (id)
 ) ENGINE=InnoDB;
 
 -- A week's EXTRA requirements, on top of what the people eating each meal need: "this week is also low FODMAP", "this week everyone eats vegan".
@@ -252,6 +275,9 @@ ALTER TABLE recipes ADD COLUMN IF NOT EXISTS prep_minutes SMALLINT UNSIGNED NULL
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS cook_minutes SMALLINT UNSIGNED NULL AFTER prep_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS tip VARCHAR(240) NULL AFTER cook_minutes;
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS source VARCHAR(200) NULL AFTER tip;
+-- a dish made in more than one way: see the recipes table above
+ALTER TABLE recipes ADD COLUMN IF NOT EXISTS variant_of INT UNSIGNED NULL AFTER source;
+ALTER TABLE recipes ADD CONSTRAINT recipes_variant_fk FOREIGN KEY IF NOT EXISTS (variant_of) REFERENCES recipes (id) ON DELETE SET NULL;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS week_start_day TINYINT UNSIGNED NOT NULL DEFAULT 1 AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS lunch_time TIME NOT NULL DEFAULT '12:00:00' AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS dinner_time TIME NOT NULL DEFAULT '17:00:00' AFTER lunch_time;
@@ -277,6 +303,10 @@ ALTER TABLE shops ADD COLUMN IF NOT EXISTS plan_hash CHAR(32) NULL AFTER status;
 ALTER TABLE ingredients ADD COLUMN IF NOT EXISTS whole TINYINT(1) NOT NULL DEFAULT 0 AFTER staple;
 -- a person's picture: a file name in public/assets/media/images/people/ ( see PersonPhoto )
 ALTER TABLE people ADD COLUMN IF NOT EXISTS photo VARCHAR(80) NULL AFTER hue;
+-- every photo a recipe already has becomes its first recipe_images row ( safe to re-run: a recipe with any row is skipped )
+INSERT INTO recipe_images (family_id, recipe_id, file, credit, source, position)
+SELECT r.family_id, r.id, r.image, COALESCE(r.image_credit, ''), r.image_source, 1 FROM recipes r
+WHERE r.image IS NOT NULL AND NOT EXISTS (SELECT 1 FROM recipe_images i WHERE i.recipe_id = r.id);
 
 -- ---------------------------------------------------------------------------------------------
 -- Part 3. Seed: the family, its first admin and the three people

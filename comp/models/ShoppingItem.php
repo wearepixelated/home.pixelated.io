@@ -13,9 +13,9 @@
 namespace homeadmin\models;
 
 use homeadmin\core\Application;
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
 
-class ShoppingItem extends DbModel
+class ShoppingItem extends FamilyModel
 {
     public int $id = 0;
     public int $family_id = 0;
@@ -49,11 +49,8 @@ class ShoppingItem extends DbModel
      */
     public static function forShop(int $family_id, int $shop_id): array
     {
-        $statement = self::prepare("SELECT id, ingredient_id, name, quantity, unit, aisle, source, ticked, have FROM shopping_items
-                                    WHERE family_id = :family_id AND shop_id = :shop_id ORDER BY have ASC, ticked ASC, aisle ASC, name ASC LIMIT 1000");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':shop_id', $shop_id);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT id, ingredient_id, name, quantity, unit, aisle, source, ticked, have FROM shopping_items
+                                    WHERE {family} AND shop_id = :shop_id ORDER BY have ASC, ticked ASC, aisle ASC, name ASC LIMIT 1000", ['shop_id' => $shop_id]);
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
@@ -68,19 +65,13 @@ class ShoppingItem extends DbModel
     public static function replacePlanRows(int $family_id, int $shop_id, array $rows): void
     {
         Application::$app->db->transaction(function () use ($family_id, $shop_id, $rows) {
-            $ticks = self::prepare("SELECT ingredient_id, unit, ticked, have FROM shopping_items WHERE family_id = :family_id AND shop_id = :shop_id AND source = 'plan' AND (ticked = 1 OR have = 1)");
-            $ticks->bindValue(':family_id', $family_id);
-            $ticks->bindValue(':shop_id', $shop_id);
-            $ticks->execute();
+            $ticks = self::query($family_id, "SELECT ingredient_id, unit, ticked, have FROM shopping_items WHERE {family} AND shop_id = :shop_id AND source = 'plan' AND (ticked = 1 OR have = 1)", ['shop_id' => $shop_id]);
             $kept = [];
             foreach ($ticks->fetchAll(\PDO::FETCH_ASSOC) as $row) {
                 $kept[$row['ingredient_id'] . '|' . $row['unit']] = $row;
             }
 
-            $delete = self::prepare("DELETE FROM shopping_items WHERE family_id = :family_id AND shop_id = :shop_id AND source = 'plan'");
-            $delete->bindValue(':family_id', $family_id);
-            $delete->bindValue(':shop_id', $shop_id);
-            $delete->execute();
+            self::query($family_id, "DELETE FROM shopping_items WHERE {family} AND shop_id = :shop_id AND source = 'plan'", ['shop_id' => $shop_id]);
 
             $insert = self::prepare("INSERT INTO shopping_items (family_id, shop_id, ingredient_id, name, quantity, unit, aisle, source, ticked, have)
                                      VALUES (:family_id, :shop_id, :ingredient_id, :name, :quantity, :unit, :aisle, 'plan', :ticked, :have)");
@@ -102,10 +93,7 @@ class ShoppingItem extends DbModel
 
     public static function toggleTick(int $family_id, int $id): bool
     {
-        $statement = self::prepare("UPDATE shopping_items SET ticked = 1 - ticked WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE shopping_items SET ticked = 1 - ticked WHERE id = :id AND {family}", ['id' => $id]);
     }
 
     /**
@@ -115,10 +103,7 @@ class ShoppingItem extends DbModel
      */
     public static function clear(int $family_id, int $shop_id, bool $plan_only = false): int
     {
-        $statement = self::prepare("DELETE FROM shopping_items WHERE family_id = :family_id AND shop_id = :shop_id AND " . ($plan_only ? "source = 'plan'" : 'ticked = 1'));
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':shop_id', $shop_id);
-        $statement->execute();
+        $statement = self::query($family_id, "DELETE FROM shopping_items WHERE {family} AND shop_id = :shop_id AND " . ($plan_only ? "source = 'plan'" : 'ticked = 1'), ['shop_id' => $shop_id]);
         return $statement->rowCount();
     }
 
@@ -127,18 +112,12 @@ class ShoppingItem extends DbModel
      */
     public static function toggleHave(int $family_id, int $id): bool
     {
-        $statement = self::prepare("UPDATE shopping_items SET have = 1 - have, ticked = 0 WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE shopping_items SET have = 1 - have, ticked = 0 WHERE id = :id AND {family}", ['id' => $id]);
     }
 
     public static function remove(int $family_id, int $id): bool
     {
-        $statement = self::prepare("DELETE FROM shopping_items WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "DELETE FROM shopping_items WHERE id = :id AND {family}", ['id' => $id]);
     }
 
     /**
@@ -148,11 +127,8 @@ class ShoppingItem extends DbModel
      */
     public static function counts(int $family_id): array
     {
-        $statement = self::prepare("SELECT COUNT(*) AS total, COALESCE(SUM(ticked = 0 AND have = 0), 0) AS left_to_get FROM shopping_items WHERE family_id = :family_id
-                                    AND shop_id = (SELECT id FROM shops WHERE family_id = :shop_family AND status = 'open' ORDER BY id DESC LIMIT 1)");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':shop_family', $family_id);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT COUNT(*) AS total, COALESCE(SUM(ticked = 0 AND have = 0), 0) AS left_to_get FROM shopping_items WHERE {family}
+                                    AND shop_id = (SELECT id FROM shops WHERE {family:shops} AND status = 'open' ORDER BY id DESC LIMIT 1)");
         $row = $statement->fetch(\PDO::FETCH_ASSOC);
         return ['total' => (int) $row['total'], 'left' => (int) $row['left_to_get']];
     }

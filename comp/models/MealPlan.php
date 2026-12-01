@@ -12,12 +12,12 @@
 
 namespace homeadmin\models;
 
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
 
 /**
  * Two meals a day, lunch and dinner. One row per date and slot.
  */
-class MealPlan extends DbModel
+class MealPlan extends FamilyModel
 {
     public const SLOTS = ['lunch' => 'Lunch', 'dinner' => 'Dinner'];
 
@@ -50,16 +50,12 @@ class MealPlan extends DbModel
      */
     public static function between(int $family_id, string $from, string $to): array
     {
-        $statement = self::prepare("SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image, recipes.image_credit AS recipe_credit, recipes.diet AS recipe_diet,
+        $statement = self::query($family_id, "SELECT meal_plan.id, meal_plan.plan_date, meal_plan.slot, meal_plan.recipe_id, meal_plan.locked, recipes.name AS recipe_name, recipes.image AS recipe_image, recipes.image_credit AS recipe_credit, recipes.diet AS recipe_diet,
                                            recipes.animal AS recipe_animal, recipes.gluten_free AS recipe_gluten_free, recipes.garlic_free AS recipe_garlic_free, recipes.allium_free AS recipe_allium_free, recipes.low_fodmap AS recipe_low_fodmap
                                     FROM meal_plan
                                     LEFT JOIN recipes ON recipes.id = meal_plan.recipe_id
-                                    WHERE meal_plan.family_id = :family_id AND meal_plan.plan_date BETWEEN :from_date AND :to_date
-                                    LIMIT 800");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':from_date', $from);
-        $statement->bindValue(':to_date', $to);
-        $statement->execute();
+                                    WHERE {family} AND meal_plan.plan_date BETWEEN :from_date AND :to_date
+                                    LIMIT 800", ['from_date' => $from, 'to_date' => $to]);
 
         $out = [];
         foreach ($statement->fetchAll(\PDO::FETCH_ASSOC) as $row) {
@@ -77,18 +73,13 @@ class MealPlan extends DbModel
             return false;
         }
 
-        $statement = self::prepare("INSERT INTO meal_plan (family_id, plan_date, slot, recipe_id, locked)
+        // :family_id is the value stored in the new row; the recipe is only used when it is this family's
+        return (bool) self::query($family_id, "INSERT INTO meal_plan (family_id, plan_date, slot, recipe_id, locked)
                                     SELECT :family_id, :plan_date, :slot, recipes.id, :locked
                                     FROM (SELECT :recipe_id AS id) AS wanted
-                                    LEFT JOIN recipes ON recipes.id = wanted.id AND recipes.family_id = :recipe_family_id
-                                    ON DUPLICATE KEY UPDATE recipe_id = VALUES(recipe_id), locked = VALUES(locked)");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':plan_date', $date);
-        $statement->bindValue(':slot', $slot);
-        $statement->bindValue(':locked', (int) $locked);
-        $statement->bindValue(':recipe_id', $recipe_id, $recipe_id === null ? \PDO::PARAM_NULL : \PDO::PARAM_INT);
-        $statement->bindValue(':recipe_family_id', $family_id);
-        return $statement->execute();
+                                    LEFT JOIN recipes ON recipes.id = wanted.id AND {family:recipes}
+                                    ON DUPLICATE KEY UPDATE recipe_id = VALUES(recipe_id), locked = VALUES(locked)",
+                                  ['family_id' => $family_id, 'plan_date' => $date, 'slot' => $slot, 'locked' => (int) $locked, 'recipe_id' => $recipe_id]);
     }
 
     /**
@@ -98,20 +89,13 @@ class MealPlan extends DbModel
      */
     public static function toggleDayLock(int $family_id, string $date): bool
     {
-        $statement = self::prepare("SELECT COUNT(*) AS planned, COALESCE(SUM(locked), 0) AS locked_count FROM meal_plan
-                                    WHERE family_id = :family_id AND plan_date = :plan_date AND recipe_id IS NOT NULL");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':plan_date', $date);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT COUNT(*) AS planned, COALESCE(SUM(locked), 0) AS locked_count FROM meal_plan
+                                    WHERE {family} AND plan_date = :plan_date AND recipe_id IS NOT NULL", ['plan_date' => $date]);
         $row = $statement->fetch(\PDO::FETCH_ASSOC);
         $lock = (int) $row['planned'] > 0 && (int) $row['locked_count'] < (int) $row['planned'];
 
-        $update = self::prepare("UPDATE meal_plan SET locked = :locked
-                                 WHERE family_id = :family_id AND plan_date = :plan_date AND recipe_id IS NOT NULL");
-        $update->bindValue(':locked', (int) $lock);
-        $update->bindValue(':family_id', $family_id);
-        $update->bindValue(':plan_date', $date);
-        $update->execute();
+        self::query($family_id, "UPDATE meal_plan SET locked = :locked
+                                 WHERE {family} AND plan_date = :plan_date AND recipe_id IS NOT NULL", ['locked' => (int) $lock, 'plan_date' => $date]);
         return $lock;
     }
 
@@ -122,11 +106,7 @@ class MealPlan extends DbModel
      */
     public static function clearRange(int $family_id, string $from, string $to): int
     {
-        $statement = self::prepare("DELETE FROM meal_plan WHERE family_id = :family_id AND plan_date BETWEEN :from_date AND :to_date AND locked = 0");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':from_date', $from);
-        $statement->bindValue(':to_date', $to);
-        $statement->execute();
+        $statement = self::query($family_id, "DELETE FROM meal_plan WHERE {family} AND plan_date BETWEEN :from_date AND :to_date AND locked = 0", ['from_date' => $from, 'to_date' => $to]);
         return $statement->rowCount();
     }
 
@@ -137,11 +117,7 @@ class MealPlan extends DbModel
      */
     public static function lockRange(int $family_id, string $from, string $to): int
     {
-        $statement = self::prepare("UPDATE meal_plan SET locked = 1 WHERE family_id = :family_id AND plan_date BETWEEN :from_date AND :to_date AND recipe_id IS NOT NULL AND locked = 0");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':from_date', $from);
-        $statement->bindValue(':to_date', $to);
-        $statement->execute();
+        $statement = self::query($family_id, "UPDATE meal_plan SET locked = 1 WHERE {family} AND plan_date BETWEEN :from_date AND :to_date AND recipe_id IS NOT NULL AND locked = 0", ['from_date' => $from, 'to_date' => $to]);
         return $statement->rowCount();
     }
 
@@ -152,12 +128,8 @@ class MealPlan extends DbModel
      */
     public static function recipesBetween(int $family_id, string $from, string $to): array
     {
-        $statement = self::prepare("SELECT plan_date AS date, recipe_id FROM meal_plan
-                                    WHERE family_id = :family_id AND plan_date BETWEEN :from_date AND :to_date AND recipe_id IS NOT NULL LIMIT 800");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':from_date', $from);
-        $statement->bindValue(':to_date', $to);
-        $statement->execute();
+        $statement = self::query($family_id, "SELECT plan_date AS date, recipe_id FROM meal_plan
+                                    WHERE {family} AND plan_date BETWEEN :from_date AND :to_date AND recipe_id IS NOT NULL LIMIT 800", ['from_date' => $from, 'to_date' => $to]);
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 }

@@ -15,6 +15,7 @@ namespace homeadmin\core;
 use homeadmin\models\Diet;
 use homeadmin\models\PersonPhoto;
 use homeadmin\models\Recipe;
+use homeadmin\models\RecipePhoto;
 
 /**
  * The small pieces every page draws the same way: icons, a person's badge, a dish's picture.
@@ -42,6 +43,7 @@ final class Ui
         'alert' => '<path d="M12 3.5l9.5 16.5h-19L12 3.5zM12 10v4.5M12 17.5v.01"/>',
         'more' => '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
         'dice' => '<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1"/><circle cx="15.5" cy="15.5" r="1"/><circle cx="12" cy="12" r="1"/>',
+        'edit' => '<path d="M4 20h4.2L19.4 8.8a2.4 2.4 0 0 0-3.4-3.4L4.8 16.6 4 20zM14.5 7l3.5 3.5"/>',
         'camera' => '<path d="M4 8h3l1.5-2.5h7L17 8h3a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 8z"/><circle cx="12" cy="13.5" r="3.5"/>',
     ];
 
@@ -144,11 +146,24 @@ final class Ui
     {
         $hue = self::PLATE_HUES[((int) ($recipe['id'] ?? 0)) % count(self::PLATE_HUES)];
         $letter = self::e(mb_strtoupper(mb_substr(Recipe::title($recipe['name'] ?? '?'), 0, 1)));
-        $photo = Recipe::imageUrl($recipe['image'] ?? null);
+        $photo = RecipePhoto::url($recipe['image'] ?? null);
         if ($photo) {
             return '<span class="thumb ' . self::e($class) . '" style="--h:' . $hue . '" data-letter="' . $letter . '"><img src="' . self::e($photo) . '" alt="" ' . ($lazy ? 'loading="lazy" ' : '') . 'decoding="async"></span>';
         }
         return '<span class="thumb plate ' . self::e($class) . '" style="--h:' . $hue . '"><b>' . $letter . '</b></span>';
+    }
+
+    /**
+     * "Photo: who took it ( source )" under a picture. The source is only linked when it is an https address.
+     */
+    public static function credit(?string $credit, ?string $source): string
+    {
+        if (!$credit) {
+            return '';
+        }
+        $link = ($source && str_starts_with($source, 'https://') && filter_var($source, FILTER_VALIDATE_URL))
+            ? ' ( <a class="link-grow" href="' . self::e($source) . '" target="_blank" rel="noopener noreferrer">source</a> )' : '';
+        return '<p class="credit">Photo: ' . self::e($credit) . $link . '</p>';
     }
 
     /**

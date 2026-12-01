@@ -12,12 +12,12 @@
 
 namespace homeadmin\models;
 
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
 
 /**
  * Someone not eating for a while: a fast, a trip. A date range and the meals missed.
  */
-class Absence extends DbModel
+class Absence extends FamilyModel
 {
     public const SLOTS = ['both' => 'Lunch and dinner', 'lunch' => 'Lunch only', 'dinner' => 'Dinner only'];
 
@@ -82,15 +82,12 @@ class Absence extends DbModel
      */
     public static function overlapping(int $family_id, string $from, string $to): array
     {
-        $statement = self::prepare("SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note
+        // an absence has no family of its own: it is the family of its person
+        $statement = self::query($family_id, "SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note
                                     FROM absences
                                     JOIN people ON people.id = absences.person_id
-                                    WHERE people.family_id = :family_id AND absences.end_date >= :from_date AND absences.start_date <= :to_date
-                                    ORDER BY absences.start_date ASC LIMIT 500");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->bindValue(':from_date', $from);
-        $statement->bindValue(':to_date', $to);
-        $statement->execute();
+                                    WHERE {family:people} AND absences.end_date >= :from_date AND absences.start_date <= :to_date
+                                    ORDER BY absences.start_date ASC LIMIT 500", ['from_date' => $from, 'to_date' => $to]);
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
@@ -103,10 +100,7 @@ class Absence extends DbModel
         $change = \homeadmin\models\planning\Away::toggle($rows, $date, $slot);
 
         foreach ($change['delete'] as $id) {
-            $statement = self::prepare("DELETE absences FROM absences JOIN people ON people.id = absences.person_id WHERE absences.id = :id AND people.family_id = :family_id");
-            $statement->bindValue(':id', $id);
-            $statement->bindValue(':family_id', $family_id);
-            $statement->execute();
+            self::remove($family_id, (int) $id);
         }
         foreach ($change['insert'] as $row) {
             $statement = self::prepare("INSERT INTO absences (person_id, start_date, end_date, slot, note) VALUES (:person_id, :start_date, :end_date, :slot, :note)");
@@ -119,20 +113,26 @@ class Absence extends DbModel
     }
 
     /**
+     * Delete one absence, only if it is one of this family's people's
+     */
+    public static function remove(int $family_id, int $id): void
+    {
+        self::query($family_id, "DELETE absences FROM absences JOIN people ON people.id = absences.person_id WHERE absences.id = :id AND {family:people}", ['id' => $id]);
+    }
+
+    /**
      * Ones that have not finished yet, soonest first, with the person's name and colour
      *
      * @return     array  rows
      */
     public static function upcoming(int $family_id): array
     {
-        $statement = self::prepare("SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note,
+        $statement = self::query($family_id, "SELECT absences.id, absences.person_id, absences.start_date, absences.end_date, absences.slot, absences.note,
                                            people.name AS person_name, people.hue, people.photo
                                     FROM absences
                                     JOIN people ON people.id = absences.person_id
-                                    WHERE people.family_id = :family_id AND absences.end_date >= CURDATE()
+                                    WHERE {family:people} AND absences.end_date >= CURDATE()
                                     ORDER BY absences.start_date ASC LIMIT 100");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 }

@@ -12,12 +12,13 @@
 
 namespace homeadmin\models;
 
-use homeadmin\core\db\DbModel;
+use homeadmin\core\db\FamilyModel;
+use homeadmin\core\Input;
 
 /**
  * Someone who eats. Not a login: the child has none.
  */
-class Person extends DbModel
+class Person extends FamilyModel
 {
     public const HUES = ['rose' => 'Rose', 'teal' => 'Teal', 'sun' => 'Sun', 'sage' => 'Sage', 'plum' => 'Plum'];
     public const KINDS = ['adult' => 'Adult', 'child' => 'Child'];
@@ -67,6 +68,29 @@ class Person extends DbModel
     /**
      * Portion is a share of one adult: sensible bounds, and a default from the kind when blank
      */
+    /**
+     * Fill this person from a submitted form ( not the family ), then tidy it
+     *
+     * @param      array  $input  the form, as $_POST
+     */
+    public function fromForm(array $input): void
+    {
+        $this->name = Input::text($input, 'name', 60);
+        $this->kind = Input::text($input, 'kind', 5);
+        $this->serving = Input::text($input, 'serving', 5);
+        $this->hue = Input::text($input, 'hue', 5);
+        $this->eats = isset(Diet::LEVELS[Input::text($input, 'eats', 12)]) ? Input::text($input, 'eats', 12) : 'vegan';
+        foreach (array_keys(Diet::FLAGS) as $flag) {
+            $this->{'need_' . $flag} = (int) isset($input['flags'][$flag]);
+        }
+        // no alliums means no garlic, so a person who needs the first needs the second
+        if ($this->need_allium_free) {
+            $this->need_garlic_free = 1;
+        }
+        $this->active = (int) isset($input['active']);
+        $this->normalise();
+    }
+
     public function normalise(): void
     {
         $serving = (float) $this->serving;
@@ -92,11 +116,9 @@ class Person extends DbModel
      */
     public static function forFamily(int $family_id, bool $all = false): array
     {
-        $statement = self::prepare("SELECT id, user_id, name, kind, serving, hue, photo, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap, active FROM people
-                                    WHERE family_id = :family_id" . ($all ? '' : ' AND active = 1') . "
+        $statement = self::query($family_id, "SELECT id, user_id, name, kind, serving, hue, photo, eats, need_gluten_free, need_garlic_free, need_allium_free, need_low_fodmap, active FROM people
+                                    WHERE {family}" . ($all ? '' : ' AND active = 1') . "
                                     ORDER BY kind ASC, id ASC LIMIT 50");
-        $statement->bindValue(':family_id', $family_id);
-        $statement->execute();
         return $statement->fetchAll(\PDO::FETCH_ASSOC);
     }
 
@@ -105,11 +127,7 @@ class Person extends DbModel
      */
     public static function setPhoto(int $family_id, int $id, ?string $file): bool
     {
-        $statement = self::prepare("UPDATE people SET photo = :photo WHERE id = :id AND family_id = :family_id");
-        $statement->bindValue(':photo', $file, $file === null ? \PDO::PARAM_NULL : \PDO::PARAM_STR);
-        $statement->bindValue(':id', $id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "UPDATE people SET photo = :photo WHERE id = :id AND {family}", ['photo' => $file, 'id' => $id]);
     }
 
     /**
@@ -140,23 +158,17 @@ class Person extends DbModel
      */
     public static function addAvoid(int $family_id, int $person_id, int $ingredient_id): bool
     {
-        $statement = self::prepare("INSERT IGNORE INTO person_avoids (person_id, ingredient_id)
+        return (bool) self::query($family_id, "INSERT IGNORE INTO person_avoids (person_id, ingredient_id)
                                     SELECT p.id, i.id FROM people p JOIN ingredients i ON i.family_id = p.family_id
-                                    WHERE p.id = :person_id AND i.id = :ingredient_id AND p.family_id = :family_id");
-        $statement->bindValue(':person_id', $person_id);
-        $statement->bindValue(':ingredient_id', $ingredient_id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+                                    WHERE p.id = :person_id AND i.id = :ingredient_id AND {family:p}",
+                                  ['person_id' => $person_id, 'ingredient_id' => $ingredient_id]);
     }
 
     public static function removeAvoid(int $family_id, int $person_id, int $ingredient_id): bool
     {
-        $statement = self::prepare("DELETE pa FROM person_avoids pa JOIN people p ON p.id = pa.person_id
-                                    WHERE pa.person_id = :person_id AND pa.ingredient_id = :ingredient_id AND p.family_id = :family_id");
-        $statement->bindValue(':person_id', $person_id);
-        $statement->bindValue(':ingredient_id', $ingredient_id);
-        $statement->bindValue(':family_id', $family_id);
-        return $statement->execute();
+        return (bool) self::query($family_id, "DELETE pa FROM person_avoids pa JOIN people p ON p.id = pa.person_id
+                                    WHERE pa.person_id = :person_id AND pa.ingredient_id = :ingredient_id AND {family:p}",
+                                  ['person_id' => $person_id, 'ingredient_id' => $ingredient_id]);
     }
 
     /**
