@@ -85,10 +85,10 @@ final class Roller
     /**
      * One of the candidates, chosen at random with each one's weight
      *
-     * @param      int[]  $candidates  recipe ids
-     * @param      array  $weights     recipe id => weight
+     * @param      int[]  $candidates  ids ( recipes, or plates for PlateRoller )
+     * @param      array  $weights     id => weight
      */
-    private function weighted(array $candidates, array $weights): int
+    public function weighted(array $candidates, array $weights): int
     {
         $total = 0;
         foreach ($candidates as $id) {

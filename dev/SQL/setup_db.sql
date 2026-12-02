@@ -285,6 +285,8 @@ CREATE TABLE IF NOT EXISTS plates (
     family_id   INT UNSIGNED NOT NULL,
     name        VARCHAR(80)  NOT NULL,
     audience    ENUM('child','adult','any') NOT NULL DEFAULT 'child',
+    -- the most permissive diet that can eat it, the same words as recipes.animal ( Diet::ANIMAL ): a fish plate is never given to a vegan
+    animal      ENUM('vegan','vegetarian','pescatarian','meat') NOT NULL DEFAULT 'vegan',
     favourite   TINYINT(1)   NOT NULL DEFAULT 0,
     active      TINYINT(1)   NOT NULL DEFAULT 1,
     PRIMARY KEY (id),
@@ -302,6 +304,23 @@ CREATE TABLE IF NOT EXISTS plate_parts (
     KEY plate_parts_ingredient (ingredient_id),
     CONSTRAINT pp_plate_fk FOREIGN KEY (plate_id) REFERENCES plates (id) ON DELETE CASCADE,
     CONSTRAINT pp_ingredient_fk FOREIGN KEY (ingredient_id) REFERENCES ingredients (id)
+) ENGINE=InnoDB;
+
+-- The plate a person has for one planned meal ( the child line under the family meal ). plate_id NULL: they share the family meal.
+-- locked: chosen by hand, so a roll leaves it alone. Goes with its meal_plan row ( cascade ), so clearing a meal clears its plates.
+CREATE TABLE IF NOT EXISTS meal_plan_plates (
+    meal_plan_id INT UNSIGNED NOT NULL,
+    person_id    INT UNSIGNED NOT NULL,
+    family_id    INT UNSIGNED NOT NULL,
+    plate_id     INT UNSIGNED NULL,
+    locked       TINYINT(1) NOT NULL DEFAULT 0,
+    PRIMARY KEY (meal_plan_id, person_id),
+    KEY mpp_family (family_id),
+    KEY mpp_plate (plate_id),
+    CONSTRAINT mpp_meal_fk FOREIGN KEY (meal_plan_id) REFERENCES meal_plan (id) ON DELETE CASCADE,
+    CONSTRAINT mpp_person_fk FOREIGN KEY (person_id) REFERENCES people (id) ON DELETE CASCADE,
+    CONSTRAINT mpp_family_fk FOREIGN KEY (family_id) REFERENCES families (id),
+    CONSTRAINT mpp_plate_fk FOREIGN KEY (plate_id) REFERENCES plates (id) ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
 -- A shop: one trip's list and the days it covers. One is open at a time ( the list you are using ); finishing it closes it,
@@ -378,6 +397,7 @@ ALTER TABLE recipe_ingredients ADD COLUMN IF NOT EXISTS essential TINYINT(1) NOT
 ALTER TABLE recipes ADD COLUMN IF NOT EXISTS variant_of INT UNSIGNED NULL AFTER source;
 ALTER TABLE recipes ADD CONSTRAINT recipes_variant_fk FOREIGN KEY IF NOT EXISTS (variant_of) REFERENCES recipes (id) ON DELETE SET NULL;
 -- plates: a person who is given plates ( see the plates table ), and how often the roll may serve the same plate in a week ( spread out, not the same every day )
+ALTER TABLE plates ADD COLUMN IF NOT EXISTS animal ENUM('vegan','vegetarian','pescatarian','meat') NOT NULL DEFAULT 'vegan' AFTER audience;
 ALTER TABLE people ADD COLUMN IF NOT EXISTS plates TINYINT(1) NOT NULL DEFAULT 0 AFTER active;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS plate_max_per_week TINYINT UNSIGNED NOT NULL DEFAULT 2 AFTER repeat_gap;
 ALTER TABLE families ADD COLUMN IF NOT EXISTS week_start_day TINYINT UNSIGNED NOT NULL DEFAULT 1 AFTER repeat_gap;

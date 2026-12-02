@@ -14,6 +14,7 @@
 
 use homeadmin\core\Application;
 use homeadmin\core\Ui;
+use homeadmin\models\Diet;
 use homeadmin\models\Plate;
 
 $is_new = !$plate->id;
@@ -53,6 +54,11 @@ $row = function (array $line, int $i) {
                 <label class="lbl" for="audience">For</label>
                 <select class="field" id="audience" name="audience" data-search="off"><?php foreach (Plate::AUDIENCES as $value => $label) { ?><option value="<?= $value; ?>"<?= $plate->audience === $value ? ' selected' : ''; ?>><?= Ui::e($label); ?></option><?php } ?></select>
                 <p class="hint">The roll only gives it to people who are given plates and match.</p>
+            </div>
+            <div>
+                <label class="lbl" for="animal">Contains</label>
+                <select class="field" id="animal" name="animal" data-search="off"><?php foreach (Diet::ANIMAL as $value => $label) { ?><option value="<?= $value; ?>"<?= $plate->animal === $value ? ' selected' : ''; ?>><?= Ui::e($label); ?></option><?php } ?></select>
+                <p class="hint">The most meat or fish in it. A fish plate is never given to a vegetarian or vegan.</p>
             </div>
             <div class="switches">
                 <label class="switch"><input type="checkbox" name="favourite" value="1"<?= $plate->favourite ? ' checked' : ''; ?>><span>Favourite <small class="muted">( picked more often )</small></span></label>

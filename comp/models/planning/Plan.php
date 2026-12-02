@@ -17,6 +17,8 @@ use homeadmin\models\Diet;
 use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
 use homeadmin\models\MealPlan;
+use homeadmin\models\MealPlate;
+use homeadmin\models\Plate;
 use homeadmin\models\PlanWeek;
 use homeadmin\models\Person;
 use homeadmin\models\Recipe;
@@ -71,7 +73,7 @@ final class Plan
     /**
      * Everything the planner page draws for a date range
      *
-     * @return     array  people, dates, plan ( "date|slot" => row ), ingredients ( recipe id => [ ingredient id => line ] ), eating ( "date|slot" => [ person id => serving ] ), absences,
+     * @return     array  people, dates, plan ( "date|slot" => row ), plates ( "date|slot" => [ person id => [ plate_id, locked ] ] ), plate_list ( plate id => row ), ingredients ( recipe id => [ ingredient id => line ] ), eating ( "date|slot" => [ person id => serving ] ), absences,
      *                    person_needs ( person id => Diet need ), needs ( "date|slot" => the Diet need that meal must suit: everyone eating it, plus the week's extras )
      */
     public static function view(int $family_id, string $from, string $to): array
@@ -101,10 +103,20 @@ final class Plan
             $ingredients[$recipe_id] = array_column($lines, null, 'ingredient_id');
         }
 
+        // who has which plate, only when somebody is given plates ( one query fewer for a family without )
+        $plates = [];
+        $plate_list = [];
+        if (array_filter($people, fn($person) => $person['plates'])) {
+            $plates = MealPlate::between($family_id, $from, $to);
+            $plate_list = array_column(Plate::forFamily($family_id), null, 'id');
+        }
+
         return [
             'people' => $people,
             'dates' => $dates,
             'plan' => $plan,
+            'plates' => $plates,
+            'plate_list' => $plate_list,
             'ingredients' => $ingredients,
             'eating' => $eating,
             'absences' => $absences,
@@ -122,14 +134,14 @@ final class Plan
      *
      * @param      string|null  $only_slot  fill just lunch or dinner ( the re-roll of one slot )
      *
-     * @return     array  [ slots filled, slots left empty because no recipe suited them ]
+     * @return     array  [ slots filled, slots left empty because no recipe suited them, plates given ]
      */
     public static function roll(int $family_id, string $from, string $to, bool $redo, ?string $only_slot = null): array
     {
         // never today or earlier, whatever range was asked for
         $from = max($from, self::firstRollableDate());
         if ($to < $from) {
-            return [0, 0];
+            return [0, 0, 0];
         }
 
         if ($redo) {
@@ -171,7 +183,119 @@ final class Plan
             }
         }
 
-        return [$filled, $wanted - $filled];
+        // then a plate for each person who is given plates, for the meals that now exist ( a re-roll of one meal leaves the plates it has )
+        return [$filled, $wanted - $filled, self::plate($family_id, $from, $to, $only_slot)];
+    }
+
+    /**
+     * Give plates: for each person who is given plates and is eating a planned meal that has none, one that suits them.
+     * A plate someone already has ( chosen by hand, or rolled earlier ) is left alone: take it off first to deal another.
+     *
+     * @param      string|null  $only_slot    just lunch or dinner
+     * @param      int|null     $only_person  just this person
+     * @param      array        $avoid        person id => a plate not to give them first
+     *
+     * @return     int  plates given
+     */
+    public static function plate(int $family_id, string $from, string $to, ?string $only_slot = null, ?int $only_person = null, array $avoid = []): int
+    {
+        $view = self::view($family_id, $from, $to);
+        $people = array_filter($view['people'], fn($person) => $person['plates'] && ($only_person === null || (int) $person['id'] === $only_person));
+        if (!$people || !$view['plate_list']) {
+            return 0;
+        }
+
+        $slots = [];
+        foreach ($view['plan'] as $key => $row) {
+            if ($only_slot !== null && $row['slot'] !== $only_slot) {
+                continue;
+            }
+            foreach ($people as $person) {
+                $pid = (int) $person['id'];
+                if (isset($view['eating'][$key][$pid]) && !array_key_exists($pid, $view['plates'][$key] ?? [])) {
+                    $slots[] = ['key' => $key, 'week' => self::weekStart($row['plan_date']), 'person_id' => $pid];
+                }
+            }
+        }
+        if (!$slots) {
+            return 0;
+        }
+
+        $lines = Plate::linesFor(array_keys($view['plate_list']));
+        $options = [];
+        foreach ($people as $person) {
+            $options[(int) $person['id']] = array_map(fn($plate) => $plate['favourite'] ? Roller::FAVOURITE_WEIGHT : 1,
+                                                      self::suitable($view['plate_list'], $lines, $person, $view['person_needs'][(int) $person['id']]));
+        }
+
+        // plates already given this week count, so a plate is spread out ( the whole weeks the range touches )
+        $given = [];
+        $weeks_from = self::weekStart($from);
+        foreach (MealPlate::between($family_id, $weeks_from, date('Y-m-d', strtotime(self::weekStart($to) . ' +6 days'))) as $key => $by_person) {
+            foreach ($by_person as $pid => $row) {
+                if ($row['plate_id'] !== null) {
+                    $given[] = ['week' => self::weekStart(explode('|', $key)[0]), 'person_id' => $pid, 'plate_id' => $row['plate_id']];
+                }
+            }
+        }
+
+        $max = max(1, (int) (Family::current()->plate_max_per_week ?? 2));
+        $count = 0;
+        foreach ((new PlateRoller(new Roller()))->fill($slots, $options, $given, $max, $avoid) as $pick) {
+            $count += (int) MealPlate::give($family_id, (int) $view['plan'][$pick['key']]['id'], $pick['person_id'], $pick['plate_id'], false);
+        }
+        return $count;
+    }
+
+    /**
+     * The plates that suit a person: in the roll, for their kind of person, at their eating level, and without anything they avoid.
+     * Plates carry no gluten, garlic or FODMAP flags ( they are not recipes ): what keeps one safe is the person's avoid list, which already says it by ingredient.
+     * Also used by the plate picker, so what it offers is what the roll could give.
+     *
+     * @param      array  $plate_list  plate id => row ( audience, animal, active ... ), from Plate::forFamily()
+     * @param      array  $lines       plate id => [ ingredient id => line ], from Plate::linesFor()
+     * @param      array  $person      a row from Person::forFamily()
+     * @param      array  $need        the person's Diet need
+     *
+     * @return     array  plate id => row, favourites first as in $plate_list
+     */
+    public static function suitable(array $plate_list, array $lines, array $person, array $need): array
+    {
+        $unchecked = array_fill_keys(array_keys(Diet::FLAGS), 1);
+        return array_filter($plate_list, fn($plate) => $plate['active']
+            && in_array($plate['audience'], [$person['kind'], 'any'], true)
+            && Diet::meets($need, ['animal' => $plate['animal'], 'ingredients' => $lines[(int) $plate['id']] ?? []] + $unchecked));
+    }
+
+    /**
+     * Choose a plate by hand: it is kept through the next roll. Makes the meal's row first when there is none yet ( a meal nothing has been chosen for ).
+     * A null plate means the person shares the family meal.
+     */
+    public static function setPlate(int $family_id, string $date, string $slot, int $person_id, ?int $plate_id): bool
+    {
+        $row = MealPlan::between($family_id, $date, $date)[$date . '|' . $slot] ?? null;
+        if (!$row) {
+            // place() would blank a recipe, so it only runs when there is no row at all
+            MealPlan::place($family_id, $date, $slot, null, false);
+            $row = MealPlan::between($family_id, $date, $date)[$date . '|' . $slot] ?? null;
+        }
+        return $row ? MealPlate::give($family_id, (int) $row['id'], $person_id, $plate_id, true) : false;
+    }
+
+    /**
+     * Deal one person's plate for one meal again, never the same plate it had
+     *
+     * @return     int  plates given ( 0 or 1 )
+     */
+    public static function rerollPlate(int $family_id, string $date, string $slot, int $person_id): int
+    {
+        $row = MealPlan::between($family_id, $date, $date)[$date . '|' . $slot] ?? null;
+        if (!$row) {
+            return 0;
+        }
+        $had = MealPlate::between($family_id, $date, $date)[$date . '|' . $slot][$person_id]['plate_id'] ?? null;
+        MealPlate::remove($family_id, (int) $row['id'], $person_id);
+        return self::plate($family_id, $date, $date, $slot, $person_id, $had === null ? [] : [$person_id => $had]);
     }
 
     /**

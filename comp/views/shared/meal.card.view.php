@@ -10,7 +10,9 @@
  * One meal as a card: time, name ( opens the picker ), what does not suit anyone, and who is eating ( tap a picture to change it, on a later day ).
  * The planner and the Today page both include this, so a meal looks and behaves the same in both.
  *
- * Needs ( set by the page before it includes this ): $date, $slot, $slot_label, $plan, $eating, $needs, $person_needs, $ingredients, $people,
+ * Under it, one plate line for each person who is given plates ( $plates, $plate_list: the child line ); the card and its lines share one grid cell ( .meal-cell ).
+ *
+ * Needs ( set by the page before it includes this ): $date, $slot, $slot_label, $plan, $eating, $needs, $person_needs, $ingredients, $people, $plates, $plate_list,
  * $times ( MealTimes ), $now, $today, $csrf, $back ( where a tap on a picture returns to: planner or today ).
 
 ------------------------------------------------------------------------------*/
@@ -53,6 +55,7 @@ $shown_items = $lines ? array_slice($lines[0]['items'], 0, 3) : [];
 $more = $lines ? array_sum(array_map(fn($l) => count($l['items']), $lines)) - count($shown_items) : 0;
 ?>
 <?php // a card is compact and its size never changes: time, name ( room for two lines ) and who is eating. Anything to flag is a small badge whose detail shows on hover ?>
+<div class="meal-cell">
 <div class="meal<?= $has ? '' : ' is-empty'; ?><?= $past ? ' is-past' : ''; ?>" data-act="change" data-key="meal-<?= $key; ?>">
     <?= Ui::dish($dish); ?>
     <span class="m-text">
@@ -81,4 +84,39 @@ $more = $lines ? array_sum(array_map(fn($l) => count($l['items']), $lines)) - co
             </span>
         <?php } ?>
     </span>
+</div>
+<?php
+// the child line: a fixed row for each person given plates ( so every card is the same height, whoever is away or has no plate yet )
+$plate_people = array_filter($people, fn($person) => $person['plates']);
+if ($plate_people) { ?>
+    <div class="m-plates">
+        <?php foreach ($plate_people as $person) {
+            $pid = (int) $person['id'];
+            $in = isset($here[$pid]);
+            $given = $plates[$key][$pid] ?? null;
+            $plate = !empty($given['plate_id']) ? ($plate_list[$given['plate_id']] ?? null) : null;
+            $pick = '/planner/plate?' . http_build_query(['date' => $date, 'slot' => $slot, 'person_id' => $pid]); ?>
+            <div class="m-plate<?= $in ? '' : ' is-away'; ?>">
+                <?= Ui::pip($person, !$in); ?>
+                <span class="mp-text">
+                    <?php if (!$in) { ?>
+                        <span class="mp-name"><?= Ui::e($person['name']); ?> is away</span>
+                    <?php } else {
+                        $name = $plate ? $plate['name'] : ($given ? 'Shares the family meal' : 'No plate yet');
+                        echo $editable ? '<a class="mp-name" href="' . Ui::e($pick) . '">' . Ui::e($name) . '</a>' : '<span class="mp-name">' . Ui::e($name) . '</span>'; ?>
+                        <?php if ($plate && $plate['parts']) { ?><span class="mp-parts" title="<?= Ui::e($plate['parts']); ?>"><?= Ui::e($plate['parts']); ?></span><?php } ?>
+                    <?php } ?>
+                </span>
+                <?php if ($editable && $in) { ?>
+                    <form class="mp-actions" method="post" action="/planner/plate/reroll">
+                        <?= $csrf; ?><input type="hidden" name="date" value="<?= $date; ?>"><input type="hidden" name="slot" value="<?= $slot; ?>"><input type="hidden" name="person_id" value="<?= $pid; ?>">
+                        <button class="mp-btn" type="submit" aria-label="Another plate for <?= Ui::e($person['name']); ?>" title="Another plate"><?= Ui::icon('dice'); ?></button>
+                        <?php // the plate or family meal toggle waits for the "children can share" flag on recipes ( child meals, phase 3 ) ?>
+                        <button class="mp-btn" type="button" disabled aria-label="Share the family meal" title="Coming: share the family meal, for recipes marked as fine for children"><?= Ui::icon('people'); ?></button>
+                    </form>
+                <?php } ?>
+            </div>
+        <?php } ?>
+    </div>
+<?php } ?>
 </div>

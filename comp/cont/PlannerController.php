@@ -19,6 +19,8 @@ use homeadmin\models\DietNeeds;
 use homeadmin\models\Family;
 use homeadmin\models\PlanWeek;
 use homeadmin\models\MealPlan;
+use homeadmin\models\Person;
+use homeadmin\models\Plate;
 use homeadmin\models\planning\Plan;
 use homeadmin\models\Recipe;
 use homeadmin\models\Shop;
@@ -79,10 +81,10 @@ class PlannerController extends HomeController
             return $this->go('/planner?week=' . $from, null, 'Those days have gone. Today and earlier are never rolled, pick a later week.');
         }
 
-        [$filled, $unmatched] = Plan::roll($this->family(), $from, $to, $this->text('mode', 4) !== 'fill');   // the default deals the unlocked meals again, so rolling twice gives a new set; locked meals stay
+        [$filled, $unmatched, $plated] = Plan::roll($this->family(), $from, $to, $this->text('mode', 4) !== 'fill');   // the default deals the unlocked meals again, so rolling twice gives a new set; locked meals stay
         $left_alone = $from < $first ? ' Today and earlier days are left alone.' : '';
         $none = $unmatched ? ' ' . $unmatched . ' ' . ($unmatched === 1 ? 'meal has' : 'meals have') . ' no recipe that suits everyone eating it: switch an extra off above the week, or pick one by hand.' : '';
-        return $this->go('/planner?week=' . $from, 'Rolled ' . $filled . ' meal' . ($filled === 1 ? '' : 's') . '.' . $left_alone . $none, $unmatched && !$filled ? 'Nothing to roll: no recipe suits everyone eating those meals.' : null);
+        return $this->go('/planner?week=' . $from, 'Rolled ' . $filled . ' meal' . ($filled === 1 ? '' : 's') . ($plated ? ' and ' . $plated . ' plate' . ($plated === 1 ? '' : 's') : '') . '.' . $left_alone . $none, $unmatched && !$filled ? 'Nothing to roll: no recipe suits everyone eating those meals.' : null);
     }
 
     public function reroll(): string
@@ -103,6 +105,59 @@ class PlannerController extends HomeController
             }
         }
         return $this->go('/planner?week=' . $week);
+    }
+
+    /**
+     * Choose a plate for one person at one meal ( like change(), a page and with ?partial=1 a sheet ): the plates that suit them, one tap to pick
+     */
+    public function plate(): string
+    {
+        $date = $this->date('date');
+        $slot = $this->text('slot', 6);
+        $person = array_column(Person::forFamily($this->family()), null, 'id')[$this->int('person_id')] ?? null;
+        if (!$date || !isset(MealPlan::SLOTS[$slot]) || !$person || !$person['plates']) {
+            return $this->go('/planner');
+        }
+
+        $view = Plan::view($this->family(), $date, $date);
+        if ($this->text('partial', 1) === '1') {
+            $this->setLayout('partial');
+        }
+        return $this->render('planner/plate', [
+            'date' => $date,
+            'slot' => $slot,
+            'person' => $person,
+            'current' => $view['plates'][$date . '|' . $slot][(int) $person['id']]['plate_id'] ?? null,
+            'plates' => Plan::suitable($view['plate_list'], Plate::linesFor(array_keys($view['plate_list'])), $person, $view['person_needs'][(int) $person['id']]),
+        ]);
+    }
+
+    /**
+     * Set a person's plate for a meal by hand ( kept through the next roll ), or leave it to the roll with no plate_id
+     */
+    public function plateSet(): string
+    {
+        $this->guard();
+        $date = $this->date('date');
+        $slot = $this->text('slot', 6);
+        if ($date && isset(MealPlan::SLOTS[$slot]) && $this->int('person_id')) {
+            Plan::setPlate($this->family(), $date, $slot, $this->int('person_id'), $this->int('plate_id') ?: null);
+        }
+        return $this->go('/planner?week=' . Plan::weekStart($date) . '#day-' . $date);
+    }
+
+    public function plateReroll(): string
+    {
+        $this->guard();
+        $date = $this->date('date');
+        $slot = $this->text('slot', 6);
+        if ($date && $date < Plan::firstRollableDate()) {
+            return $this->go('/planner?week=' . Plan::weekStart($date), null, 'Today and earlier days are never rolled. Tap the plate to choose one by hand.');
+        }
+        if ($date && isset(MealPlan::SLOTS[$slot]) && $this->int('person_id')) {
+            Plan::rerollPlate($this->family(), $date, $slot, $this->int('person_id'));
+        }
+        return $this->go('/planner?week=' . Plan::weekStart($date) . '#day-' . $date);
     }
 
     public function set(): string
@@ -218,6 +273,8 @@ class PlannerController extends HomeController
             return $this->go('/planner', null, 'There is nothing to undo.');
         }
         $back = MealPlan::putBack($this->family(), $undo['rows']);
+        $days = array_column($undo['rows'], 'plan_date');
+        Plan::plate($this->family(), min($days), max($days));   // the plates went with the meals: deal them again
         return $this->go('/planner?week=' . Plan::weekStart((string) ($undo['week'] ?? '')), 'Put back ' . $back . ' meal' . ($back === 1 ? '' : 's') . '.');
     }
 }

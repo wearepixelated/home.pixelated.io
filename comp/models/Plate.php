@@ -31,6 +31,7 @@ class Plate extends FamilyModel
     public int $family_id = 0;
     public string $name = '';
     public string $audience = 'child';
+    public string $animal = 'vegan';   // the most permissive diet that can eat it: Diet::ANIMAL, also setup_db.sql plates.animal
     public int $favourite = 0;
     public int $active = 1;
 
@@ -41,7 +42,7 @@ class Plate extends FamilyModel
 
     public function attributes(): array
     {
-        return ['family_id', 'name', 'audience', 'favourite', 'active'];
+        return ['family_id', 'name', 'audience', 'animal', 'favourite', 'active'];
     }
 
     public function assigners(): array
@@ -51,7 +52,7 @@ class Plate extends FamilyModel
 
     public function labels(): array
     {
-        return ['name' => 'Plate name', 'audience' => 'For'];
+        return ['name' => 'Plate name', 'audience' => 'For', 'animal' => 'Contains'];
     }
 
     public function rules()
@@ -67,6 +68,8 @@ class Plate extends FamilyModel
         $this->name = Input::text($input, 'name', 80);
         $audience = Input::text($input, 'audience', 6);
         $this->audience = isset(self::AUDIENCES[$audience]) ? $audience : 'child';
+        $animal = Input::text($input, 'animal', 12);
+        $this->animal = isset(Diet::ANIMAL[$animal]) ? $animal : 'vegan';
         $this->favourite = (int) isset($input['favourite']);
         $this->active = (int) isset($input['active']);
     }
@@ -92,13 +95,13 @@ class Plate extends FamilyModel
     /**
      * @param      string|null  $audience  keep only plates for this audience ( or for anyone ); none: all
      *
-     * @return     array  rows ( id, name, audience, favourite, active, parts ) for the family: favourites first, then by name; parts is the part names in role order
+     * @return     array  rows ( id, name, audience, animal, favourite, active, parts ) for the family: favourites first, then by name; parts is the part names in role order
      */
     public static function forFamily(int $family_id, ?string $audience = null): array
     {
         $where = $audience !== null && isset(self::AUDIENCES[$audience]) ? "AND plates.audience IN (:audience, 'any')" : '';
         $params = $where ? ['audience' => $audience] : [];
-        $rows = self::query($family_id, "SELECT plates.id, plates.name, plates.audience, plates.favourite, plates.active,
+        $rows = self::query($family_id, "SELECT plates.id, plates.name, plates.audience, plates.animal, plates.favourite, plates.active,
                                                 GROUP_CONCAT(ingredients.name ORDER BY FIELD(plate_parts.role, 'main','side','veg','fruit','afters'), ingredients.name SEPARATOR ', ') AS parts
                                          FROM plates
                                          LEFT JOIN plate_parts ON plate_parts.plate_id = plates.id
@@ -134,6 +137,32 @@ class Plate extends FamilyModel
     public static function saveParts(int $plate_id, int $family_id, array $rows): array
     {
         return IngredientLines::save('plate_parts', 'plate_id', $plate_id, $family_id, 'role', 'main', $rows);
+    }
+
+    /**
+     * The parts of several plates with their amounts, so a plate can be checked against what a person avoids
+     *
+     * @param      int[]  $plate_ids  plates already known to be this family's ( from forFamily() )
+     *
+     * @return     array  plate id => [ ingredient id => [ name, quantity, unit, essential ] ]
+     */
+    public static function linesFor(array $plate_ids): array
+    {
+        $plate_ids = array_values(array_filter(array_map('intval', $plate_ids)));
+        if (!$plate_ids) {
+            return [];
+        }
+        $marks = implode(',', array_fill(0, count($plate_ids), '?'));
+        $statement = self::prepare("SELECT plate_parts.plate_id, ingredients.id AS ingredient_id, ingredients.name, plate_parts.quantity, plate_parts.unit
+                                    FROM plate_parts JOIN ingredients ON ingredients.id = plate_parts.ingredient_id
+                                    WHERE plate_parts.plate_id IN ($marks) LIMIT 2000");
+        $statement->execute($plate_ids);
+
+        $out = [];
+        foreach ($statement->fetchAll(\PDO::FETCH_ASSOC) as $row) {
+            $out[(int) $row['plate_id']][(int) $row['ingredient_id']] = ['name' => $row['name'], 'quantity' => $row['quantity'], 'unit' => $row['unit'], 'essential' => 0];
+        }
+        return $out;
     }
 
     public static function toggleFavourite(int $family_id, int $id): bool
